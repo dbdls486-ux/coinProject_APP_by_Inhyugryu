@@ -1,0 +1,672 @@
+{
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "asOf": "2026-11-29 08:40 KST",
+  "window": "최근 24시간 (11/28 08:30 → 11/29 08:30 KST)",
+  "title": "비트코인 -0.7% 속에 트럼프 일가 WLFI는 반토막 났다",
+  "regime": "하락장",
+  "tldr": [
+    "WLFI가 담보대출 방어용 ETH 매각 직후 바이낸스에서 15분 만에 40% 밀리며 사상 최저를 찍었다.",
+    "24시간 BTC -0.7%·전체 시총 -0.9%, 100위 안 상승은 13종목뿐이고 XMR +7%가 1위였다.",
+    "30일 17시 쿠코인 XMR 거래 종료와 12월 1일 ADGM 심리, 주초 ETF 11월 마감 집계를 본다."
+  ],
+  "keyMetrics": [
+    {
+      "label": "BTC (24시간)",
+      "value": "-0.7%, 8,067만원",
+      "basis": "29일 05시 CoinMarketCap 등락 · 29일 0시 업비트 가격",
+      "tone": "down",
+      "details": [
+        {
+          "label": "달러",
+          "value": "59,250달러, 29일 05시 CoinMarketCap"
+        },
+        {
+          "label": "28일 흐름",
+          "value": "낮 6만 달러 재돌파 뒤 밤 22시 42분 5만 9천 달러 아래로"
+        },
+        {
+          "label": "ETH",
+          "value": "24시간 -1.3%, 1,644달러 · 환산 220만원"
+        },
+        {
+          "label": "김치 프리미엄",
+          "value": "1.71%, 29일 0시 업비트·바이낸스"
+        },
+        {
+          "label": "시총 100위 안 상승 상위",
+          "value": "XMR +7.1% · MNT +6.1% · NIGHT +4.2% · STX +1.2% · BCH +0.8% · KITE +0.8% · CC +0.7% · BTT +0.6% · JST +0.5% · PAXG +0.3%"
+        },
+        {
+          "label": "시총 100위 안 하락 상위",
+          "value": "WLFI -54.9% · M -14.7% · PIEVERSE -7.4% · 币安人生 -6.3% · FIL -6.1% · ICP -5.9% · VET -5.8% · PYTH -5.8% · RENDER -5.5% · DOT -5.4%"
+        }
+      ]
+    },
+    {
+      "label": "WLFI (24시간)",
+      "value": "-52%, 23.4원",
+      "basis": "29일 08시 업비트 · CoinMarketCap -54.9%",
+      "tone": "down",
+      "details": [
+        {
+          "label": "사상 최저",
+          "value": "28일 15시 전 바이낸스 21원, 0.0158달러"
+        },
+        {
+          "label": "거래대금",
+          "value": "글로벌 8.3억 달러로 +1,506% · 업비트 1,313억원"
+        },
+        {
+          "label": "선물",
+          "value": "청산 1,689만 달러에 롱 90% · 미결제약정 -63%, 1.06억 달러"
+        },
+        {
+          "label": "USD1",
+          "value": "28일 16시 바이낸스에서 0.94달러까지 이탈 뒤 0.99달러대 복귀"
+        }
+      ]
+    },
+    {
+      "label": "BTC 현물 ETF",
+      "value": "11/27 거래일 -3.89억 달러",
+      "basis": "SoSoValue · 8거래일 연속 유출",
+      "tone": "down",
+      "details": [
+        {
+          "label": "종목별",
+          "value": "IBIT -3.27억 · GBTC -0.23억 · FBTC -0.21억 · BITB -0.12억 · ARKB -0.06억 달러"
+        },
+        {
+          "label": "11월 누적",
+          "value": "-57.8억 달러, 6월 -45.1억 달러를 넘어 월간 최대"
+        },
+        {
+          "label": "8거래일 누적",
+          "value": "11/17 이후 -34.4억 달러"
+        },
+        {
+          "label": "ETH 현물 ETF",
+          "value": "11/27 거래일 -0.69억 달러, 10거래일 연속"
+        }
+      ]
+    }
+  ],
+  "market": [
+    {
+      "label": "BTC",
+      "value": "24시간 -0.7%, 8,067만원",
+      "note": "29일 05시 59,250달러. 28일 낮 6만 달러를 다시 넘었다가 밤에 5만 9천 달러 아래로 밀렸다. 11월 한 달 -26%."
+    },
+    {
+      "label": "ETH",
+      "value": "24시간 -1.3%, 1,644달러",
+      "note": "환산 220만원. XRP -1.2%, SOL -2.2%, HYPE -2.6%, ZEC -3.2%로 메이저 전부 약세."
+    },
+    {
+      "label": "전체 시총",
+      "value": "24시간 -0.9%, 2.04조 달러",
+      "note": "CoinMarketCap 29일 05시. 24시간 거래대금 413억 달러로 -43%, 토요일 거래 위축."
+    },
+    {
+      "label": "BTC 도미넌스",
+      "value": "58.5%",
+      "note": "ETH 9.9%. 상위 89종목 중 71개 하락·18개 상승으로 하락 폭은 알트에 쏠렸다."
+    },
+    {
+      "label": "BTC 현물 ETF 순유출입(미국)",
+      "value": "11/27 거래일 -3.89억 달러",
+      "note": "8거래일 연속 유출, IBIT가 3.27억 달러. 11월 누적 -57.8억 달러로 월간 최대 기록."
+    },
+    {
+      "label": "ETH 현물 ETF 순유출입(미국)",
+      "value": "11/27 거래일 -0.69억 달러",
+      "note": "10거래일 연속 유출. 11월 누적은 11/25까지 -13.0억 달러."
+    },
+    {
+      "label": "전체 청산",
+      "value": "24시간 1.34억 달러, 롱 1.04억 달러",
+      "note": "CoinMarketCap 29일 05시 집계. 전체 미결제약정 2,415억 달러로 -7.7%, 주말이라 전날 4.78억 달러보다 크게 줄었다."
+    },
+    {
+      "label": "공포·탐욕 지수",
+      "value": "10, 극도의 공포",
+      "note": "alternative.me 29일 조회, 전날 12. CoinMarketCap 지수는 9로 연중 최저권."
+    },
+    {
+      "label": "스테이블코인",
+      "value": "USD1 28일 16시 0.94달러까지 이탈",
+      "note": "바이낸스 USD1/USDT 기준. 점프크립토가 4,326만 USD1을 빗고에서 1달러에 상환했고 2시간 뒤 0.997달러로 복귀."
+    },
+    {
+      "label": "국내",
+      "value": "업비트 WLFI -52%, O +29%",
+      "note": "업비트 거래대금 WLFI 1,313억원, 오원익스체인지 983억원. 빗썸 WLFI 23.18원 -52%."
+    },
+    {
+      "label": "원화 환산",
+      "value": "1달러 = 1,337.9원",
+      "note": "27일 서울 외환시장 마감, 주말 휴장으로 최신값. 원화 마켓 실제 가격과 다를 수 있음."
+    }
+  ],
+  "movers": [
+    {
+      "project": "World Liberty Financial",
+      "ticker": "WLFI",
+      "direction": "down",
+      "change": "-54.9%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-54.2%p",
+      "rank": 75,
+      "marketCap": "5.37억 달러",
+      "volume24h": "8.32억 달러",
+      "causeType": "확인된 원인",
+      "headline": "대출 청산 막으려 ETH 판 뒤 토큰이 하루 만에 반토막.",
+      "happened": [
+        "28일 새벽 전략준비금 지갑이 ETH 1.2만 개를 2,006만 달러에 팔아 돌로마이트 대출을 갚았다.",
+        "28일 13시 30분 바이낸스에서 15분 만에 46원 → 28원, 15시 전 사상 최저 21원."
+      ],
+      "reaction": [
+        "24시간 -52%, 업비트 48.6원 → 23.4원, 거래대금 1,313억원.",
+        "선물 청산 1,689만 달러에 롱 90%, 미결제약정 -63%, 글로벌 거래량 +1,506%."
+      ],
+      "watch": "29일 05시 인정한 ETH 매각 뒤 청산가 8.4원 유지 여부와 12월 1일 ADGM 심리, 바이낸스 체결 검토 결과.",
+      "caveat": "매각 손실 1,926만 달러 추정은 체인 분석 기준이고, 바이낸스 급락 15분 구간의 주문 주체는 확인되지 않았다.",
+      "flows": {
+        "openInterest": "1.06억 달러, 24시간 -63%",
+        "liquidations": "24시간 1,689만 달러, 롱 90%",
+        "perpToSpotVolume": "현물 2.13억 달러 · CMC 전체 8.32억 달러"
+      },
+      "confidence": "A"
+    },
+    {
+      "project": "MemeCore",
+      "ticker": "M",
+      "direction": "down",
+      "change": "-14.7%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-14.0%p",
+      "rank": 38,
+      "volume24h": "0.02억 달러",
+      "causeType": "원인 불명",
+      "headline": "거래량 164만 달러의 얇은 호가에서 100위 안 하락 2위.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "12월 2일·12일로 갈리는 다음 언락 전까지 공지는 없었다."
+      ],
+      "reaction": [
+        "24시간 -14.7%, 1,122원 → 957원.",
+        "거래량 164만 달러로 시총의 0.1% 수준, 7일 -30%대 하락 추세 연장."
+      ],
+      "watch": "12월 초 언락 물량과 거래량 1,000만 달러 회복 여부.",
+      "caveat": "거래량이 극히 적어 소수 매도로도 등락이 커지는 종목이라 시장 신호로 읽기 어렵다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Pieverse",
+      "ticker": "PIEVERSE",
+      "direction": "down",
+      "change": "-7.4%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-6.7%p",
+      "rank": 50,
+      "marketCap": "11.7억 달러",
+      "volume24h": "2.49억 달러",
+      "causeType": "원인 불명",
+      "headline": "30일 +296% 급등 뒤 사흘째 되돌림, 거래량은 평균의 2.8배.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "22일 고점 5.22달러 이후 조정이고 다음 언락은 12월 14일이다."
+      ],
+      "reaction": [
+        "24시간 -7.4%, 5,650원 → 5,231원.",
+        "28일 거래량 3.18억 달러로 30일 평균보다 181% 많다."
+      ],
+      "watch": "3.64달러 전일 저점과 7일선 3.58달러 지지 여부.",
+      "caveat": "RSI 72로 과열권이고 90일 +264%라 조정 폭으로는 아직 작다.",
+      "confidence": "C"
+    },
+    {
+      "project": "BinanceLife",
+      "ticker": "币安人生",
+      "direction": "down",
+      "change": "-6.3%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-5.6%p",
+      "rank": 83,
+      "marketCap": "4.37억 달러",
+      "volume24h": "0.04억 달러",
+      "causeType": "원인 불명",
+      "headline": "거래량 400만 달러 밈코인, 뉴스 없이 100위 안 하락 4위.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "28일 19시 CoinMarketCap 집계에서도 종목 고유 재료는 없었다."
+      ],
+      "reaction": [
+        "24시간 -6.3%, 611원 → 573원.",
+        "거래량 404만 달러로 시총의 1% 미만."
+      ],
+      "watch": "거래량이 시총의 1%를 넘는 날이 오는지.",
+      "caveat": "국내 미상장이고 유동성이 얇아 등락률 자체의 의미가 작다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Filecoin",
+      "ticker": "FIL",
+      "direction": "down",
+      "change": "-6.1%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-5.4%p",
+      "rank": 82,
+      "marketCap": "4.24억 달러",
+      "volume24h": "0.48억 달러",
+      "causeType": "원인 불명",
+      "headline": "90일 저점 0.49달러 바로 위, 발표 없는 이틀째 하락.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "27일 -3%에 이어 이틀째 하락이고 CoinMarketCap도 종목 고유 뉴스를 찾지 못했다."
+      ],
+      "reaction": [
+        "24시간 -6.1%, 719원 → 675원.",
+        "거래량 4,694만 달러로 30일 평균보다 38% 적고 RSI 26."
+      ],
+      "watch": "90일 저점 0.4906달러 이탈 여부.",
+      "caveat": "거래량이 평균보다 적어 투매라기보다 매수 공백에 가깝다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Internet Computer",
+      "ticker": "ICP",
+      "direction": "down",
+      "change": "-5.9%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-5.2%p",
+      "rank": 54,
+      "marketCap": "10.8억 달러",
+      "volume24h": "0.36억 달러",
+      "causeType": "원인 불명",
+      "headline": "22일 저점 1.86달러 재접근, 코인베이스 마켓 중단은 사흘 전 공지.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "25일 코인베이스가 ICP-BTC 등 일부 마켓 중단을 공지했으나 28일 새 소식은 없었다."
+      ],
+      "reaction": [
+        "24시간 -5.9%, 2,701원 → 2,542원.",
+        "거래량 3,638만 달러로 30일 평균보다 20% 적다."
+      ],
+      "watch": "22일 90일 저점 1.86달러 지지 여부.",
+      "caveat": "7일 기준으로는 +2.8%라 주간 범위 안의 되돌림이다.",
+      "confidence": "C"
+    },
+    {
+      "project": "VeChain",
+      "ticker": "VET",
+      "direction": "down",
+      "change": "-5.8%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-5.1%p",
+      "rank": 85,
+      "marketCap": "4.04억 달러",
+      "volume24h": "0.07억 달러",
+      "causeType": "원인 불명",
+      "headline": "거래량 평균 이하 속 장 시가가 고가인 하루.",
+      "happened": [
+        "확인된 개별 사건 없음."
+      ],
+      "reaction": [
+        "24시간 -5.8%, 6.65원 → 6.26원.",
+        "거래량 722만 달러로 30일 평균보다 23% 적고 종일 시가 아래."
+      ],
+      "watch": "90일 저점 0.0043달러와 30일선 0.0051달러 사이 어느 쪽을 먼저 건드리는지.",
+      "caveat": "RSI 38로 과매도는 아니고 7일 변동도 크지 않다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Pyth Network",
+      "ticker": "PYTH",
+      "direction": "down",
+      "change": "-5.8%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-5.1%p",
+      "rank": 88,
+      "marketCap": "3.61억 달러",
+      "volume24h": "0.09억 달러",
+      "causeType": "원인 불명",
+      "headline": "거래량 평균의 40%, 90일 저점 바로 위에서 미끄러짐.",
+      "happened": [
+        "확인된 개별 사건 없음."
+      ],
+      "reaction": [
+        "24시간 -5.8%, 64.9원 → 61.1원.",
+        "거래량 905만 달러로 30일 평균보다 59% 적고 30일 -24.7%."
+      ],
+      "watch": "90일 저점 0.0446달러 이탈 여부.",
+      "caveat": "거래량이 극히 적어 하락이 매도 압력보다 매수 부재에 가깝다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Render",
+      "ticker": "RENDER",
+      "direction": "down",
+      "change": "-5.5%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "-4.8%p",
+      "rank": 65,
+      "volume24h": "0.20억 달러",
+      "causeType": "원인 불명",
+      "headline": "RNP-025 투표 마감일에 전날 반등분 반납, 결과는 미확인.",
+      "happened": [
+        "29일 05시 4년차 보상 배분 RNP-025 투표가 마감됐으나 결과 공지는 확인되지 않았다.",
+        "투표안은 연 발행 456만 RENDER 안에서 노드 보상 +20% 배분이다."
+      ],
+      "reaction": [
+        "24시간 -5.5%, 1,868원 → 1,766원.",
+        "27일 +4.8% 반등을 하루 만에 되돌렸고 7일 +9.4%, 30일 -18.7%."
+      ],
+      "watch": "RNP-025 결과 공지와 1.30달러 지지 여부.",
+      "caveat": "투표 마감 전 하락이 진행돼 결과와의 연결은 확인되지 않았다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Monero",
+      "ticker": "XMR",
+      "direction": "up",
+      "change": "+7.1%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "+7.8%p",
+      "rank": 13,
+      "marketCap": "81.7억 달러",
+      "volume24h": "1.23억 달러",
+      "causeType": "원인 불명",
+      "headline": "이틀 -21% 뒤 반등, 쿠코인 거래 종료는 30일 17시.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "26일 공지된 쿠코인 4개 페어 거래 종료가 30일 17시, 출금은 12월 31일까지다."
+      ],
+      "reaction": [
+        "24시간 +7.1%, 53.4만원 → 57.2만원, 장중 저가 415달러.",
+        "거래량 1.23억 달러로 30일 평균보다 14% 적고 7일 -10%."
+      ],
+      "watch": "30일 17시 거래 종료 전후 쿠코인 물량 이동과 200일선 445달러 회복 여부.",
+      "caveat": "거래량이 평균 이하인 반등이라 숏 커버 규모는 확인하지 못했고 30일 -28%다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Mantle",
+      "ticker": "MNT",
+      "direction": "up",
+      "change": "+6.1%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "+6.8%p",
+      "rank": 48,
+      "marketCap": "12.9억 달러",
+      "volume24h": "0.71억 달러",
+      "causeType": "원인 불명",
+      "headline": "거래량 평균의 2.3배로 100위 안 상승 2위, 재료는 없었다.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "18일 GMO코인 상장과 ANTUSDx 출시는 열흘 전 재료다."
+      ],
+      "reaction": [
+        "24시간 +6.1%, 496원 → 526원.",
+        "거래량 7,412만 달러로 30일 평균보다 127% 많고 20일선 0.387달러 회복."
+      ],
+      "watch": "30일선 0.415달러 저항과 거래량 지속 여부.",
+      "caveat": "코인원 605원 +23%는 거래대금 151만원의 얇은 호가라 글로벌 가격과 무관하고, 30일 -18.5%다.",
+      "confidence": "C"
+    },
+    {
+      "project": "Midnight",
+      "ticker": "NIGHT",
+      "direction": "up",
+      "change": "+4.2%",
+      "changePeriod": "24시간",
+      "excessVsBtc": "+4.9%p",
+      "rank": 59,
+      "marketCap": "8.9억 달러",
+      "volume24h": "0.73억 달러",
+      "causeType": "원인 불명",
+      "headline": "28일 저녁 4시간 +9% 뒤 상승폭 절반 반납, 사흘째 상승.",
+      "happened": [
+        "확인된 개별 사건 없음.",
+        "27일 일본 결제 MOU 이후 새 발표는 없었다."
+      ],
+      "reaction": [
+        "24시간 +4.2%, 67원 → 70원, 28일 17시부터 4시간 +9%.",
+        "그 구간 1시간 숏 청산 3만 달러, 5일 +33%."
+      ],
+      "watch": "0.053~0.055달러 채널 상단 돌파 여부와 0.050달러 지지.",
+      "caveat": "RSI 69로 과열권이고 장중 고점 0.0551달러에서 0.0522달러로 밀렸다.",
+      "confidence": "C"
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "DOT",
+      "reason": "100위 안 하락 10위 -5.4%이나 종목 수 제한으로 제외. 11~20위 JUP·TIA·PEPE·ALGO·WLD·ENA·KAS·FET·NEAR·LINK는 -5.2%~-4.1%"
+    },
+    {
+      "ticker": "STX·BCH·KITE·CC·BTT·JST·PAXG",
+      "reason": "100위 안 상승 4~10위이나 +1.2% 이하로 시장 범위 안의 움직임이라 종목 수 제한으로 제외"
+    },
+    {
+      "ticker": "O",
+      "reason": "업비트 +29%, 1,169원, 거래대금 983억원. 글로벌 시총 300위 밖"
+    },
+    {
+      "ticker": "BLUR·MMT",
+      "reason": "업비트 BLUR -31%, 빗썸 MMT -24%. 시총 300위 밖"
+    }
+  ],
+  "watchNext": [
+    "30일 17시 쿠코인 XMR 4개 페어 거래 종료, 같은 날 레이어제로 Zero 메인넷",
+    "12월 1일 ADGM 법원 WLFI 동결 심리와 바이낸스의 WLFI 선물 체결 검토 결과, 같은 날 MSCI에서 스트래티지 제외",
+    "12월 1~2일 Farside 11/30 거래일 집계로 BTC ETF 11월 유출 57.8억 달러 확정",
+    "12월 4일 미 11월 고용지표, 12월 9일 FOMC"
+  ],
+  "highlight": "비트코인이 -0.7%로 조용한 토요일에 WLFI는 혼자 반토막 났고, 사건의 순서가 분명하다. 28일 새벽 프로젝트가 돌로마이트 대출 청산을 피하려 ETH 1.2만 개를 손실 1,926만 달러에 팔았고, 그 뒤 13시 30분 바이낸스에서 15분 만에 40%가 빠지며 미결제약정 63%가 사라졌다. 같은 날 하락 2~9위인 M·PIEVERSE·FIL·ICP·VET·PYTH·RENDER는 거래량이 30일 평균 이하거나 재료가 없어 원인 불명으로 남는다. 상승 쪽도 XMR +7%는 이틀 -21% 뒤 평균 이하 거래량의 반등이라, 오늘 숫자로 설명되는 움직임은 WLFI 하나다.",
+  "sources": [
+    {
+      "title": "CoinMarketCap — Gainers & Losers, Top 100 24h (11/29 08:35 KST 조회, 시총 2.04조 달러·도미넌스·공포탐욕 9)",
+      "url": "https://coinmarketcap.com/gainers-losers/"
+    },
+    {
+      "title": "블록미디어 — [뉴욕 코인시황] 증시 반등에도 비트코인 6만달러 하회…추수감사절 반등분 반납 (11/29 05:51, BTC·ETH·시총·청산·OI)",
+      "url": "https://www.blockmedia.co.kr/archives/1171825"
+    },
+    {
+      "title": "블록미디어 — 트럼프 일가 WLFI, 하루 새 54% 하락⋯ 바이낸스 선물 거래 조사 (11/29 04:22, 시총 5.37억 달러·거래량 +1,506%)",
+      "url": "https://www.blockmedia.co.kr/archives/1171815"
+    },
+    {
+      "title": "블록미디어 — 최신 뉴스 목록 (11/28 22:42 BTC 5만 9천 달러 하회, 11/28 13:09 6만 달러 재돌파)",
+      "url": "https://www.blockmedia.co.kr/"
+    },
+    {
+      "title": "IT타임스 — 비트코인 전일비 0.69% 하락…김치 프리미엄 1.71% 기록 (11/29 00:10, 업비트 8,067만원)",
+      "url": "https://www.ittimes.com/news/articleView.html?idxno=88222"
+    },
+    {
+      "title": "디지털애셋 — [아침코인] 11월 29일 O 30%↑ PARTI 23%↑ 등 (11/29 08:30, 업비트 WLFI 23.4원 -51.85%·거래대금 1,313억원, 코인원 MNT 605.5원)",
+      "url": "https://www.digitalasset.works/news/articleView.html?idxno=44646"
+    },
+    {
+      "title": "아시아경제 — 원·달러 환율, 4.8원 내린 1337.9원 (11/27 15:39 마감)",
+      "url": "https://view.asiae.co.kr/article/2026112715394199343"
+    },
+    {
+      "title": "alternative.me — Crypto Fear & Greed Index (11/29 조회, 10 극도의 공포·전날 12)",
+      "url": "https://alternative.me/crypto/fear-and-greed-index/"
+    },
+    {
+      "title": "Bloomingbit — US Spot Bitcoin ETFs See $389 Million in Net Outflows (11/27 거래일, SoSoValue, 종목별·8거래일 연속·11월 누적 57.8억 달러)",
+      "url": "https://en.bloomingbit.io/feed/news/125429"
+    },
+    {
+      "title": "BigGo — US Spot Bitcoin ETFs Bleed for Eighth Straight Session; November Outflows Hit Record $5.78 Billion (11/28 05:35 UTC)",
+      "url": "https://finance.biggo.com/news/627a634c-87f0-43bc-a27b-cf0e2b8dd6c4"
+    },
+    {
+      "title": "KuCoin News — Ethereum spot ETFs recorded a $69.27 million net outflow on November 27, 10th consecutive day",
+      "url": "https://www.kucoin.com/news/flash/ethereum-spot-etfs-record-69-27m-net-outflow-on-nov-27-10th-consecutive-day-of-outflows"
+    },
+    {
+      "title": "CryptoTicker — Crypto news: Ether -4% to $1,659, Fear & Greed at 10 (11/28 07:01 UTC)",
+      "url": "https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/"
+    },
+    {
+      "title": "Eurasia Business News — Crypto Market Today, November 28, 2026 (11/28 12:42 UTC, 27일 범위 58,700~62,100달러)",
+      "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/"
+    },
+    {
+      "title": "The Block — WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO (11/28 15:33 ET, 타임라인·OI·청산·USD1)",
+      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+    },
+    {
+      "title": "Altcoin Buzz — WLFI Plunges 50% to Record Low After World Liberty Sells $20M in ETH (11/28 11:07 UTC, 청산 1,689만 달러 롱 90%·OI -63%·현물 2.13억 달러)",
+      "url": "https://www.altcoinbuzz.io/wlfi-plunges-50-to-record-low-after-world-liberty-sells-20m-in-eth"
+    },
+    {
+      "title": "CoinDesk — Trump-linked crypto token WLFI plunges 50% to record lows (11/28 09:32 UTC, ETH 12,121개·2,006만 달러·손실 1,926만 달러)",
+      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+    },
+    {
+      "title": "디지털투데이 — 트럼프의 WLFI, 하루 만에 반토막…사상 최저치 (11/29 08:06)",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719013"
+    },
+    {
+      "title": "위키트리 — 저스틴 선, WLFI·USD1 상장폐지 요구 (11/29 02:06, 14분 -40%·USD1 0.9487달러)",
+      "url": "https://wikitree.co.kr/articles/1178663"
+    },
+    {
+      "title": "TokenPost — World Liberty Financial Falls 52.95% as Crypto Decliners Lead (11/28 20:04 UTC, 상위 89종목 중 71개 하락·M -15.2%)",
+      "url": "https://www.tokenpost.com/news/investing/64275"
+    },
+    {
+      "title": "TokenPost — Three Altcoins Gain Sharply as Broader Crypto Market Weakens (11/28 18:04 UTC, NIGHT 5일 +33%·PIEVERSE 채널)",
+      "url": "https://tokenpost.com/news/investing/64251"
+    },
+    {
+      "title": "TokenPost — Midnight (NIGHT) Jumps 9.1% in Four Hours to $0.05512 (11/28 12:05 UTC, 숏 청산 3만 달러·시총 8.94억 달러)",
+      "url": "https://www.tokenpost.com/news/investing/64158"
+    },
+    {
+      "title": "토큰포스트 — 밈코어 24시간 상승률 9.79~14.36%…12월 해제일은 2·12일로 갈려",
+      "url": "https://www.tokenpost.kr/news/cryptocurrency/445038"
+    },
+    {
+      "title": "The Industry Spread — MemeCore unlock puts 56.11 million M into a thin book (11/1 언락 배경)",
+      "url": "https://theindustryspread.com/memecore-unlock-puts-supply-into-a-thin-book/"
+    },
+    {
+      "title": "DiarioBitcoin — PIEVERSE bajo presión: balance técnico y niveles clave para el 28 de noviembre de 2026 (거래량 30일 평균 대비 +181%, 시총 11.7억 달러)",
+      "url": "https://www.diariobitcoin.com/analisis/pieverse-bajo-presion-balance-tecnico-y-niveles-clave-para-el-28-de-noviembre-de-2026/"
+    },
+    {
+      "title": "DiarioBitcoin — Pieverse retrocede ante señales de sobreextensión y un desbloqueo de tokens el 27 de noviembre (정정: 다음 언락 12/14, 90일 +264%)",
+      "url": "https://www.diariobitcoin.com/analisis/pieverse-pieverse-retrocede-ante-senales-de-sobreextension-y-un-desbloqueo-de-tokens-el-27-de-noviembre-de-2026/"
+    },
+    {
+      "title": "CoinMarketCap — 币安人生 Drops 3.57% Amid Broad Crypto Market Selloff (11/28 10:04 UTC, 거래량 278만 달러·시총 4.37억 달러)",
+      "url": "https://coinmarketcap.com/top-stories/6b0aa72fa4fac528ed93168c/"
+    },
+    {
+      "title": "DiarioBitcoin — Filecoin (FIL) cae con el mercado y queda bajo sus promedios el 28 de noviembre de 2026 (거래량 30일 평균 대비 -38%, RSI 26)",
+      "url": "https://diariobitcoin.com/analisis/filecoin-fil-cae-con-el-mercado-y-queda-bajo-sus-promedios-el-28-de-noviembre-de-2026"
+    },
+    {
+      "title": "DiarioBitcoin — ICP cae y enfrenta presión de mercado el 28 de noviembre de 2026 (거래량 -20%, 코인베이스 11/25 마켓 중단 공지, 90일 저점 1.86달러)",
+      "url": "https://www.diariobitcoin.com/analisis/icp-cae-y-enfrenta-presion-de-mercado-el-28-de-noviembre-de-2026/"
+    },
+    {
+      "title": "DiarioBitcoin — VeChain (VET) cae 5,07% el 28 de noviembre de 2026 (거래량 -23%, 시총 4.04억 달러)",
+      "url": "https://www.diariobitcoin.com/analisis/vechain-vet-cae-507-el-28-de-noviembre-de-2026-y-enfrenta-una-prueba-tecnica/"
+    },
+    {
+      "title": "DiarioBitcoin — Pyth (PYTH) el 28 de noviembre de 2026: presión vendedora (거래량 -59%, 30일 -24.7%, 시총 3.61억 달러)",
+      "url": "https://www.diariobitcoin.com/analisis/pyth-pyth-el-28-de-noviembre-de-2026-presion-vendedora-y-senales-de-estabilizacion/"
+    },
+    {
+      "title": "CoinMarketCap — Render latest updates (RNP-025 투표 11/28 20:00 UTC 마감, 7일 +9.42%·30일 -18.72%)",
+      "url": "https://coinmarketcap.com/cmc-ai/render/latest-updates/"
+    },
+    {
+      "title": "KuCoin News — TokenInsight fact check on RNP-025 (4.56M RENDER 배분 투표, 토요일 12pm PT 마감)",
+      "url": "https://www.kucoin.com/news/insight/SOL/6b09a48dfe5fdf0007d5a33c"
+    },
+    {
+      "title": "DiarioBitcoin — Monero XMR el 28 de noviembre de 2026: rebote diario con el riesgo de KuCoin en foco (11/28 23:12 UTC, 거래량 -14%·시총 81.7억 달러·쿠코인 11/30 08:00 UTC)",
+      "url": "https://www.diariobitcoin.com/regulacion/monero-xmr-el-28-de-noviembre-de-2026-rebote-diario-con-el-riesgo-de-kucoin-en-foco/"
+    },
+    {
+      "title": "TokenPost — XMR 태그 (11/27 KuCoin Will Delist Monero Trading Pairs Starting Nov. 30, 출금 12/31까지)",
+      "url": "https://www.tokenpost.com/tag/xmr"
+    },
+    {
+      "title": "DiarioBitcoin — MNT: análisis del rebote y los riesgos de Mantle para el 28 de noviembre de 2026 (11/28 23:25 UTC, 거래량 +127%·시총 12.9억 달러)",
+      "url": "https://www.diariobitcoin.com/analisis/mnt-analisis-del-rebote-y-los-riesgos-de-mantle-para-el-28-de-noviembre-de-2026/"
+    },
+    {
+      "title": "CoinMarketCap — Mantle (MNT) Surges 3.61% on GMO Coin Listing and RWA Narrative (11/22, 11/18 GMO코인 상장·ANTUSDx)",
+      "url": "https://coinmarketcap.com/top-stories/6b0285f241b2a8639463f115/"
+    }
+  ],
+  "terms": [
+    {
+      "term": "담보대출 청산가",
+      "meaning": "맡긴 코인 가치가 빌린 돈 대비 일정 비율 아래로 떨어지면 담보가 강제 매각되는 가격. 담보를 더 넣거나 빚을 갚으면 낮아진다"
+    },
+    {
+      "term": "청산",
+      "meaning": "빌린 돈으로 건 선물 포지션이 증거금 부족으로 강제 정리되는 것"
+    },
+    {
+      "term": "미결제약정",
+      "meaning": "아직 청산되지 않은 선물 계약 총액. 줄면 레버리지가 빠진 것"
+    },
+    {
+      "term": "디페그",
+      "meaning": "1달러에 고정돼야 할 스테이블코인 가격이 그 값에서 벗어나는 것"
+    },
+    {
+      "term": "자동 디레버리징",
+      "meaning": "청산 물량을 받아줄 상대가 없을 때 거래소가 반대편 수익 포지션을 강제로 닫는 장치. ADL이라고 부른다"
+    },
+    {
+      "term": "숏 청산",
+      "meaning": "가격이 오르자 하락에 건 숏 포지션이 강제 정리되며 매수가 더해지는 것"
+    },
+    {
+      "term": "공포·탐욕 지수",
+      "meaning": "가격 변동성·거래량 등을 0~100으로 묶은 투자 심리 지표. 25 이하는 극도의 공포"
+    },
+    {
+      "term": "김치 프리미엄",
+      "meaning": "국내 원화 마켓 가격이 해외 가격보다 비싼 정도"
+    },
+    {
+      "term": "상장폐지",
+      "meaning": "거래소가 특정 코인의 거래 지원을 끝내는 것. 거래 종료 뒤 출금 기간이 따로 주어진다"
+    },
+    {
+      "term": "언락",
+      "meaning": "팀·투자자에게 잠겨 있던 토큰이 풀려 시장에 나올 수 있게 되는 것"
+    },
+    {
+      "term": "30일 평균 거래량",
+      "meaning": "최근 30일 하루 거래대금의 평균. 이보다 적은 거래량의 등락은 신호로서 약하다"
+    },
+    {
+      "term": "RSI",
+      "meaning": "최근 상승폭과 하락폭의 비율로 과열·과매도를 보는 지표. 70 위는 과열, 30 아래는 과매도로 본다"
+    },
+    {
+      "term": "ADGM",
+      "meaning": "아부다비 글로벌 마켓. 바이낸스 해킹 자금 동결 명령을 내린 아부다비 금융특구 법원"
+    },
+    {
+      "term": "RNP",
+      "meaning": "렌더 네트워크 거버넌스 제안. 토큰 보유자 투표로 발행량·보상 배분을 정한다"
+    }
+  ]
+}
