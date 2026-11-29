@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-11-30-kntq",
+    "date": "2026-11-30",
+    "slot": "new_listing",
+    "project": "Kinetiq",
+    "ticker": "KNTQ",
+    "question": "Kinetiq가 KNTQ를 사서 태우는 속도는 2026년 11월 27일부터 매달 풀리는 팀·투자자 물량의 몇 %일까?",
+    "oneLiner": "Kinetiq는 하이퍼리퀴드의 HYPE를 대신 스테이킹해 주고 kHYPE라는 영수증 토큰을 주는 서비스이며, 스테이킹 보상의 10%를 수수료로 떼어 그중 70%로 KNTQ를 사서 하이퍼리퀴드 지원 기금 주소로 보내 유통에서 뺀다.",
+    "sector": "Liquid Staking · Hyperliquid (HyperEVM) · L2 (Elysium)"
+  },
+  {
     "id": "2026-11-27-aero",
     "date": "2026-11-27",
     "slot": "top100",
