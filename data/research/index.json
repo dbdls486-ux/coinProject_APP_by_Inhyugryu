@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T14:33:37+09:00",
+  "updatedAt": "2026-11-29T09:04:24+09:00",
   "sources": [
     {
       "id": "tiger",
       "name": "타이거리서치",
       "home": "https://reports.tiger-research.com/s/korean/archive",
       "method": "page",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "feed·archive 직접 가져오기는 승인 미응답으로 차단, WebSearch 결과와 글 내 Recent Episodes 링크로 수집. 11/24 이후 신규 글 없음, 미수집 과거 글 6건 보충(2023~2026).",
+      "note": "feed·archive·상세 모두 승인 미응답으로 차단. 검색 결과 10건은 모두 기수록, 신규 글 미확인.",
       "count": 61
     },
     {
@@ -17,9 +17,9 @@
       "home": "https://xangle.io/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-28",
-      "note": "목록·sitemap·2602 상세는 승인 미응답으로 차단, 검색 결과 상세 5건(Weekly Xangle 2~8월) 보충. 연관 리서치에서 최신 2603(11/27 Weekly Xangle)을 발견했으나 페이지가 열리지 않아 미수록.",
-      "count": 75
+      "lastOk": "2026-11-29",
+      "note": "목록·sitemap·2602/2599 상세는 차단. 검색 결과 상세 8건 확인 + 연관 리서치로 최신 2603(11/27 Weekly Xangle) 수록. 파트너 리서치 재게시(KIF 1898·1940, HOR 1715)는 제외.",
+      "count": 84
     },
     {
       "id": "despread",
@@ -28,7 +28,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-20",
-      "note": "/ko/rss/·/rss/·/ko/ 모두 승인 미응답으로 차단, 개별 글은 robots 확인 실패. 열린 후보(market-commentary-11-22·di-03·berachain-monitoring)는 제목·게시일이 렌더링되지 않아 검증 불가로 보류.",
+      "note": "/ko/·/rss/는 승인 미응답·robots 확인 실패로 차단. di-06은 열렸으나 제목·게시일이 렌더링되지 않아 보류.",
       "count": 21
     },
     {
@@ -37,9 +37,9 @@
       "home": "https://research.4pillars.io/ko/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-28",
-      "note": "목록·sitemap 차단, WebSearch 결과와 글 하단 추천 리서치 링크로 수집. 11/27 신규 1건(디지털자산 기본법) 포함 13건 추가, 각 페이지 열어 제목·날짜 확인.",
-      "count": 92
+      "lastOk": "2026-11-29",
+      "note": "/ko/research 목록 1~3페이지 정상 읽음(11월 글은 모두 기수록). 검색 결과 과거 글 4건 + 11/24 베리에이셔널 1건 추가, 각 페이지 열어 제목·날짜 확인. /ko/data/content/ 코멘트는 수집 대상 아님.",
+      "count": 97
     },
     {
       "id": "digitalx",
@@ -57,8 +57,8 @@
       "home": "https://hashedopenresearch.com/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-28",
-      "note": "/research 목록 정상 읽음(한국어 31건), 11월 신규 보고서 없음. 미수집 한국어 과거 글 9건은 상세 페이지 승인 미응답으로 날짜 확인 불가해 이번에도 추가 못함.",
+      "lastOk": "2026-11-29",
+      "note": "/research 목록 정상 읽음(한국어 33건), 11월 신규 보고서 없음. 미수집 한국어 과거 글 9건은 상세 페이지 승인 미응답으로 날짜 확인 불가해 이번에도 추가 못함.",
       "count": 22
     },
     {
@@ -68,7 +68,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-24",
-      "note": "모바일 목록은 클라이언트 렌더링으로 비어 있고 PC 목록·1090 상세는 차단. WebSearch에서 1090 이후 신규 조사·연구 글 없음.",
+      "note": "모바일 목록은 클라이언트 렌더링으로 비어 있고 1090 상세는 승인 미응답. 검색에서 1090 이후 신규 조사·연구 글 없음.",
       "count": 18
     },
     {
@@ -76,9 +76,9 @@
       "name": "자본시장연구원",
       "home": "https://www.kcmi.re.kr/report/report_list",
       "method": "page",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "report_list·pub_list는 승인 미응답으로 차단, 홈 최신보고서·ZOOM-IN 목록으로 확인. 10~11월 신규 디지털자산 보고서 없음, 6월 자본시장포커스 ZOOM-IN PDF 1건 보충.",
+      "note": "제도동향 목록은 읽었으나 링크가 노출되지 않아 신규 후보(토큰 증권 관련 개정안 2026-04호) URL 미확보, 최신보고서 목록은 리다이렉트 루프. 신규 추가 없음.",
       "count": 32
     },
     {
@@ -96,9 +96,9 @@
       "name": "한국은행",
       "home": "https://www.bok.or.kr/portal/bbs/B0000232/list.do?menuNo=200706",
       "method": "page",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "게시판 목록·view.do 상세는 차단되거나 다른 글이 반환돼 검증 불가, 홈 최신 보고서 목록으로 확인. 이슈노트 2026-22호(달러 스테이블코인과 외환시장, 9/3)는 상세 페이지 미확인으로 보류, 신규 추가 없음.",
+      "note": "검색만 수행. 신규 후보 없음(이슈해설 영상 제외, 원화 스테이블코인 보고서는 기수록 동일 제목).",
       "count": 12
     },
     {
@@ -106,9 +106,9 @@
       "name": "증권사 리서치",
       "home": "https://consensus.hankyung.com/analysis/list?search_text=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0",
       "method": "pdf",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "한경컨센서스 3개 URL 모두 차단, WebSearch로 키움·삼성·하나·미래에셋·iM·신한 PDF/페이지 15건 확인해 보충. 11월 신규 리포트(iM 11/26·신한 11/27 디지털자산기본법)는 뉴스로만 확인되고 원문 URL 미확보.",
+      "note": "한경컨센서스 차단, 검색 결과(미래에셋·삼성·하나 PDF)는 모두 기수록. 11월 신규 리포트 원문 URL 미확보.",
       "count": 61
     }
   ],
@@ -121,6 +121,17 @@
       "publishedAt": "2026-11-27",
       "summary": "한국의 디지털자산 법안이 공개됐습니다.",
       "collectedAt": "2026-11-28T14:33:37+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2603",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 비트코인 6만달러 회복에도 주간 약세…美 비트코인 ETF서 19억달러 순유출",
+      "url": "https://xangle.io/research/detail/2603",
+      "publishedAt": "2026-11-27",
+      "summary": "2026년 11월 넷째 주 비트코인은 27일 오전 9시 기준 6만495달러로 전주 대비 2.27% 하락했다. 이더리움은 3.84% 내린 1688달러에 거래됐다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -178,6 +189,17 @@
       "pdf": false,
       "lang": "ko",
       "collectedAt": "2026-11-26T08:56:17+09:00"
+    },
+    {
+      "id": "fourpillars:variational-robinhood-with-a-citadel-inside",
+      "source": "fourpillars",
+      "title": "베리에이셔널: 로빈후드와 시타델을 합치다",
+      "url": "https://research.4pillars.io/ko/research/variational-robinhood-with-a-citadel-inside",
+      "publishedAt": "2026-11-24",
+      "summary": "베리에이셔널은 개인 투자자의 주문을 직접 체결하는 마켓메이킹 데스크를 구축했고, 이제 스왑(swap)의 가격 경쟁력을 앞세워 로빈후드 같은 기존 브로커와 리테일 고객을 두고 경쟁하는 것을 목표로 합니다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
     },
     {
       "id": "fourpillars:the-making-of-a-commodity-market-for-compute",
@@ -1297,6 +1319,17 @@
       "lang": "ko"
     },
     {
+      "id": "fourpillars:tokenized-money-for-banks",
+      "source": "fourpillars",
+      "title": "은행을 위한 토큰화 화폐",
+      "url": "https://research.4pillars.io/ko/research/tokenized-money-for-banks",
+      "publishedAt": "2026-08-12",
+      "summary": "본 보고서는 은행이 선택할 수 있는 대응을 세 가지 상품군으로 제안합니다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "tiger:2026-korea-exodus-kor",
       "source": "tiger",
       "title": "해외로 향한 700조, 한국이 놓친 디지털자산 시장",
@@ -1646,6 +1679,17 @@
       "publishedAt": "2026-07-20",
       "summary": "한국은 글로벌 시장의 일반적인 구조와 정반대다.",
       "collectedAt": "2026-11-28T14:33:37+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2514",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 물가 둔화가 되살린 위험선호, 유가 리스크는 상단을 제한",
+      "url": "https://xangle.io/research/detail/2514",
+      "publishedAt": "2026-07-20",
+      "summary": "2026년 7월 셋째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -2652,6 +2696,17 @@
       "lang": "ko"
     },
     {
+      "id": "fourpillars:a-week-in-stablecoin-regulation",
+      "source": "fourpillars",
+      "title": "스테이블코인 규제의 한 주: 미국 지니어스 액트 규정안과 홍콩 첫 라이선스 [FP Weekly 15]",
+      "url": "https://research.4pillars.io/ko/research/a-week-in-stablecoin-regulation",
+      "publishedAt": "2026-04-13",
+      "summary": "지난주 주요 소식을 살펴봅니다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "kif:361163",
       "source": "kif",
       "title": "바람직한 디지털화폐 생태계의 모색",
@@ -2659,6 +2714,16 @@
       "publishedAt": "2026-04-11",
       "summary": "스테이블코인은 혁신적 디지털 지급결제 기능에도 불구하고 중개기관 없이 실시간 P2P 방식으로 청산·결제를 완료하는데 한계가 있어, 디지털 방식의 지급 및 청산·결제 완결성을 충족하지 못한다는 한계가 있다.장기적 관점에서 CBDC, 예금토큰 및 스테이블코인을 병행 발행하여, 상호 보완적 기능을 통해 지급·청산·결제의 모든 절차가 디지털 방식으로 완결되는 미래의 디지털화폐 시스템을 구축하는 것이 바람직하다.우선 스테이블코인의 교환 및 환매 과정에서 발생하는 청산·결제를 예금토큰을 이용하여 실시간 디지털 청산·결제방식으로 완료함으로써, ",
       "collectedAt": "2026-11-11T10:00:00+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:usdh-the-path-to-10b",
+      "source": "fourpillars",
+      "title": "USDH: 100억 달러로 가는 길",
+      "url": "https://research.4pillars.io/ko/research/usdh-the-path-to-10b",
+      "publishedAt": "2026-04-10",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -3405,6 +3470,17 @@
       "publishedAt": "2025-12-15",
       "summary": "포필러스 포뇨의 2026년도 관점에 대해 소개합니다.",
       "collectedAt": "2026-11-12T09:14:27+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:2026-outlook-restructuring-steves-perspective",
+      "source": "fourpillars",
+      "title": "2026 Outlook: Restructuring - 스티브의 관점",
+      "url": "https://research.4pillars.io/ko/research/2026-outlook-restructuring-steves-perspective",
+      "publishedAt": "2025-12-15",
+      "summary": "포필러스 스티브의 2026년도 관점에 대해 소개합니다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -4344,6 +4420,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2250",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 차익 실현 매물에 소폭 조정",
+      "url": "https://xangle.io/research/detail/2250",
+      "publishedAt": "2025-06-05",
+      "summary": "2025년 6월 첫째 주 가상자산 시장은 사상 최고가 경신 이후 일부 차익 실현 매물이 출회되며 소폭 조정을 보였다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "hor:334e6434-c594-80c9-baca-d09354762bfe",
       "source": "hor",
       "title": "글로벌 가상자산 도입지수 1위 인도의 웹3 산업 향방",
@@ -4604,6 +4691,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2174",
+      "source": "xangle",
+      "title": "[Weekly Xangle] AI 모멘텀과 관세 이슈 교차 속 크립토 시장은 혼조세",
+      "url": "https://xangle.io/research/detail/2174",
+      "publishedAt": "2025-02-21",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "digitalx:117",
       "source": "digitalx",
       "title": "기관 자금 동향: 정책 변화가 가져온 시장 재편",
@@ -4800,6 +4897,17 @@
       "publishedAt": "2024-11-15",
       "summary": "제 47대 미국 대통령으로 트럼프가 재선에 성공하면서 유세 당시 약속한 ‘crypto president’로서의 역할을 통해 가상자산 시장에 큰 변화를 가져올 것으로 기대되고 있다. 트럼프 행정부의 재출범은 미국 정부의 정책 전반을 재편할 가능성이 높아 이러한 변화가 가상자산 시장 전반에도 중요한 영향을 미칠 것으로 보인다. 특히 이번 선거로 공화당이 상원과 하원 모두를 장악할 가능성이 높아지면서 법안 통과 과정이 신속해질 가능성이 커졌고, 공화당의 가상자산 친화적인 정책이 시장에 긍정적 영향을 미칠 수 있다. 따라서 이러한 정치적 ",
       "collectedAt": "2026-11-11T09:55:00+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2127",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 트황~ 믿고 있었다구!",
+      "url": "https://xangle.io/research/detail/2127",
+      "publishedAt": "2024-11-08",
+      "summary": "11월 첫째 주 가상자산 시장은 트럼프 당선 확정 소식으로 인해 크게 상승했다.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -5500,6 +5608,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:1131",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 아비트럼 AIP-1, Eigenlayer 테스트넷, OK캐시백 NFT, Opensea Pro 출시 등",
+      "url": "https://xangle.io/research/detail/1131",
+      "publishedAt": "2023-04-07",
+      "summary": "이번주 가상자산 시장은 비트코인이 횡보세를 보이는 가운데 알트코인의 가격 강세가 돋보임.",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "digitalx:55",
       "source": "digitalx",
       "title": "비트코인 4번째 상승장의 서막",
@@ -5599,6 +5718,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:1007",
+      "source": "xangle",
+      "title": "STO, 증권형 토큰 시장이 열리다",
+      "url": "https://xangle.io/research/detail/1007",
+      "publishedAt": "2023-01-19",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "kif:316064",
       "source": "kif",
       "title": "準화폐적 스테이블코인과 민간의 화폐발행",
@@ -5640,6 +5769,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:934",
+      "source": "xangle",
+      "title": "[온체인데이터 Weekly] 스테이블코인 현황",
+      "url": "https://xangle.io/research/detail/934",
+      "publishedAt": "2022-11-22",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "upbitcare:399",
       "source": "upbitcare",
       "title": "롤업, 확장성의 열쇠",
@@ -5676,6 +5815,16 @@
       "publishedAt": "2022-11-11",
       "summary": "주말 사이에 불거진 Alameda Research / FTX의 유동성 사태로 가상자산 업계는 다시 한번 혼란의 소용돌이 속에 놓이게 되었다. 불과 몇 개월 전까지 가상자산업계의 JP Morgan이라고 불리며 업계 내에서 막강한 영향력을 행사하던 Alameda Research / FTX 창업자 Sam Bankman-Fried의 급격한 몰락이라는 면에서 시장에 큰 충격을 주고 있다. 특히 국내 일부 시장 참여자들은 또 하나의 대규모 손실이 발생했던 테라/루나 사태와 비교하며 업계에 미칠 여파에 주목하고 있다. 당사는 이전과 같이 번외편",
       "collectedAt": "2026-11-11T09:55:00+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:919",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 알라메다발 FTX 유동성 위기, 솔라나 급락, LBRY 패소 등 가상자산 뉴스 모음",
+      "url": "https://xangle.io/research/detail/919",
+      "publishedAt": "2022-11-11",
+      "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
       "lang": "ko"
     },
