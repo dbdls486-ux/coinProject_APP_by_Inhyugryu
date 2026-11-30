@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-30T09:11:09+09:00",
+  "updatedAt": "2026-12-01T08:59:09+09:00",
   "sources": [
     {
       "id": "tiger",
       "name": "타이거리서치",
       "home": "https://reports.tiger-research.com/s/korean/archive",
       "method": "page",
-      "status": "stale",
-      "lastOk": "2026-11-28",
-      "note": "feed·archive는 승인 미응답으로 차단. 검색 결과 19건은 모두 기수록, 신규 글 미확인.",
-      "count": 61
+      "status": "ok",
+      "lastOk": "2026-12-01",
+      "note": "한국어 아카이브 12건 정상 읽음(11/24 이후 신규 없음). 검색으로 과거 글 1건 추가(상세 확인, 2025-12-26).",
+      "count": 62
     },
     {
       "id": "xangle",
@@ -17,9 +17,9 @@
       "home": "https://xangle.io/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-30",
-      "note": "목록·sitemap은 차단. 저자 페이지(쟁글 리서치팀) 목록으로 Weekly Xangle 과거분 10건 추가(상세 확인). 5건은 rate limit로 다음 실행에 수집.",
-      "count": 94
+      "lastOk": "2026-12-01",
+      "note": "목록·sitemap은 차단. 저자 페이지(쟁글 리서치팀) 1페이지 + 상세 5건 열어 Weekly Xangle 과거분 5건 추가. 11/27 이후 신규 글 없음(관련 리서치 최고 id 2603).",
+      "count": 99
     },
     {
       "id": "despread",
@@ -28,7 +28,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-20",
-      "note": "/ko/ 는 robots 조회 실패(ROBOTS_UNREACHABLE)로 차단. 검색 결과 상세는 열지 못해 보류.",
+      "note": "/ko/ 는 robots 조회 실패(ROBOTS_UNREACHABLE)로 차단. 검색 결과는 모두 기수록.",
       "count": 21
     },
     {
@@ -37,9 +37,9 @@
       "home": "https://research.4pillars.io/ko/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-30",
-      "note": "/ko/research 목록 1~4페이지 정상 읽음(11월 글 모두 기수록). 10월 말 글 3건 추가, 각 페이지 열어 확인. /ko/data/ 데이터 코멘트는 제외.",
-      "count": 100
+      "lastOk": "2026-12-01",
+      "note": "/ko/research 목록 1~2페이지 정상 읽음. 12/1 FP Weekly 49 1건 추가(글 열어 확인). /ko/data/ 데이터 코멘트는 대상 외.",
+      "count": 101
     },
     {
       "id": "digitalx",
@@ -57,8 +57,8 @@
       "home": "https://hashedopenresearch.com/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-30",
-      "note": "/research 목록 정상 읽음(한국어 31건), 11월 신규 보고서 없음. 미수집 과거 한국어 글 9건은 상세 승인 미응답으로 날짜 확인 불가해 보류.",
+      "lastOk": "2026-12-01",
+      "note": "/research 목록 정상 읽음(한국어 31건), 11~12월 신규 보고서 없음. 미수집 과거 한국어 글 9건은 상세 승인 미응답(PROVENANCE_REQUIRED)으로 날짜 확인 불가해 보류.",
       "count": 22
     },
     {
@@ -68,7 +68,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-24",
-      "note": "모바일 목록은 클라이언트 렌더링으로 비어 있음. 검색에서 1090 이후 신규 조사·연구 글 없음.",
+      "note": "조사·연구 목록은 클라이언트 렌더링으로 비어 있음. 검색에서 1090 이후 신규 조사·연구 글 없음.",
       "count": 18
     },
     {
@@ -76,9 +76,9 @@
       "name": "자본시장연구원",
       "home": "https://www.kcmi.re.kr/report/report_list",
       "method": "page",
-      "status": "stale",
-      "lastOk": "2026-11-28",
-      "note": "제도동향 목록은 읽었으나 항목 링크가 노출되지 않아 신규 URL 미확보. 검색 결과 보고서는 모두 기수록(동일 제목).",
+      "status": "ok",
+      "lastOk": "2026-12-01",
+      "note": "발간물 목록(11/23 OPINION)과 토큰화 검색 결과 읽음. 디지털자산 관련 신규 보고서 없음(모두 기수록). 11/12 토큰증권의 미래 심포지엄은 세미나라 대상 외.",
       "count": 32
     },
     {
@@ -98,7 +98,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "게시글 1건과 관련 자료 링크 확인. 신규 후보 없음(영문판·만달라 프로젝트는 대상 외).",
+      "note": "list.do 미조회, 검색 결과 12건은 모두 기수록(이슈해설 영상·지급결제보고서는 대상 외). 신규 후보 없음.",
       "count": 12
     },
     {
@@ -107,12 +107,22 @@
       "home": "https://consensus.hankyung.com/analysis/list?search_text=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0",
       "method": "pdf",
       "status": "ok",
-      "lastOk": "2026-11-30",
-      "note": "한경컨센서스·미래에셋 목록은 읽히지 않음. 검색 결과 키움 PDF 2건 추가(원문 확인). 삼성 PDF는 client_error.",
-      "count": 63
+      "lastOk": "2026-12-01",
+      "note": "한경컨센서스 미조회. 검색 결과의 미래에셋 디지털자산 Bi-weekly PDF 2건은 기수록, 키움 갤럭시 디지털(GLXY) 분석 1건 추가(원문 PDF 확인). 키움 12월 Monthly는 검색에 미노출.",
+      "count": 64
     }
   ],
   "items": [
+    {
+      "id": "fourpillars:asia-takes-the-stage-fp-weekly-49",
+      "source": "fourpillars",
+      "title": "이번 주의 주인공은 아시아 [FP Weekly 49]",
+      "url": "https://research.4pillars.io/ko/research/asia-takes-the-stage-fp-weekly-49",
+      "publishedAt": "2026-12-01",
+      "summary": "지난주 주요 소식을 살펴봅니다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
+      "lang": "ko"
+    },
     {
       "id": "fourpillars:koreas-new-crypto-bill-what-would-change",
       "source": "fourpillars",
@@ -1323,6 +1333,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2544",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 국채 바이백·규제 완화가 순환매를 지지",
+      "url": "https://xangle.io/research/detail/2544",
+      "publishedAt": "2026-08-28",
+      "summary": "2026년 8월 넷째 주 가상자산 시장은 자산별로 엇갈린 흐름을 보였다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "xangle:2543",
       "source": "xangle",
       "title": "Miden: 기관용 운영 레이어",
@@ -1342,6 +1362,16 @@
       "collectedAt": "2026-11-20T09:20:38+09:00",
       "lang": "ko",
       "pdf": false
+    },
+    {
+      "id": "xangle:2538",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 장기금리 변동성에도 정책 기대가 이끈 가상자산 강세",
+      "url": "https://xangle.io/research/detail/2538",
+      "publishedAt": "2026-08-21",
+      "summary": "2026년 8월 셋째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
+      "lang": "ko"
     },
     {
       "id": "xangle:2536",
@@ -1372,6 +1402,16 @@
       "summary": "삼성증권 · 제도권 편입은 지속, 규제 확정은 아직: 과거 규제의 초점이 가상자산을 기존 금융과 분리해 위험을 통제하는 데에 있었다면, 최근에는 은행·증권·결제 등 기존 금융 인프라 안에서 디지털자산을 어떤 규칙으로 수용할지가 핵심 과제로 부상하고 있습니다.",
       "collectedAt": "2026-11-24T10:24:45+09:00",
       "pdf": true,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2531",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 물가 안도에도 금리·유가 리스크가 반등을 제한",
+      "url": "https://xangle.io/research/detail/2531",
+      "publishedAt": "2026-08-14",
+      "summary": "2026년 8월 둘째 주 가상자산 시장은 전반적으로 약세를 보였다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
       "lang": "ko"
     },
     {
@@ -1933,6 +1973,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2505",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 고용 둔화와 유가 안정이 가상자산 위험선호를 지지",
+      "url": "https://xangle.io/research/detail/2505",
+      "publishedAt": "2026-07-03",
+      "summary": "2026년 7월 첫째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "brokers:kiwoom-rfBC1381",
       "source": "brokers",
       "title": "Digital Asset Monthly: 6월 비트코인, 연저점 경신",
@@ -2110,6 +2160,16 @@
       "publishedAt": "2026-06-20",
       "collectedAt": "2026-11-11T10:00:00+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2492",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 매파적 FOMC와 유가 안정 사이에서 이어진 선별 장세",
+      "url": "https://xangle.io/research/detail/2492",
+      "publishedAt": "2026-06-19",
+      "summary": "2026년 6월 셋째 주 가상자산 시장은 자산별로 엇갈린 흐름을 보였다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
       "lang": "ko"
     },
     {
@@ -3554,6 +3614,16 @@
       "lang": "ko"
     },
     {
+      "id": "tiger:2026-crypto-market-outlook-kor",
+      "source": "tiger",
+      "title": "2026년 암호화폐 시장의 10가지 변화",
+      "url": "https://reports.tiger-research.com/p/2026-crypto-market-outlook-kor",
+      "publishedAt": "2025-12-26",
+      "summary": "암호화폐 산업은 제도권 편입과 함께 기관이 시장의 주요 참여자로 자리 잡고 있습니다.",
+      "collectedAt": "2026-12-01T08:59:09+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "despread:report-story-2",
       "source": "despread",
       "title": "스토리 (Story) — 프로그래머블 IP 블록체인의 1년 회고",
@@ -4476,6 +4546,17 @@
       "summary": "키움증권 · 미국 하원이 7월 14일(현지시간) 시작되는 주간을 Crypto Week로 지정했다. ▲디지털자산 시장 구조법(CLARITY Act) ▲CBDC 금지법(Anti-CBDC Act) ▲스테이블코인 규제안(GENIUS Act) 3건의 법안을 본회의 표결에 부칠 예정이다.",
       "collectedAt": "2026-11-28T14:33:37+09:00",
       "pdf": true,
+      "lang": "ko"
+    },
+    {
+      "id": "brokers:kiwoom-rfCC1035",
+      "source": "brokers",
+      "title": "갤럭시 디지털 (GLXY.US): 줄게 내 갤럭시",
+      "url": "https://bbn.kiwoom.com/rfCC1035",
+      "publishedAt": "2025-07-11",
+      "summary": "키움증권 · 5월 나스닥에 상장된 디지털 자산 시장에 특화된 통합 금융 서비스 기업",
+      "pdf": true,
+      "collectedAt": "2026-12-01T08:59:09+09:00",
       "lang": "ko"
     },
     {
