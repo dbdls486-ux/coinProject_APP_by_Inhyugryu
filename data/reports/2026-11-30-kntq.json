@@ -61,19 +61,19 @@
         },
         {
           "text": "스테이킹 계약에 HYPE를 넣고 그 시점 교환비율로 kHYPE를 받는다.",
-          "detail": "StakingManager 0x393D0B87Ed38fc779FD9611144aE649BA6082109의 stake()가 네이티브 HYPE를 받는다. 받을 kHYPE 수량은 StakingAccountant 0x9209648Ec9D448EF57116B73A2f081835643dc7A의 HYPEToKHYPE 함수로 계산한다. 2026-09-07 기준 whitelistEnabled 값은 false라 누구나 발행할 수 있고, kHYPE의 MINTER·BURNER 역할은 스테이킹 계약만 가진다. 같은 날 교환비율은 1 kHYPE = 1.0243 HYPE였다."
+          "detail": "StakingManager 0x393D0B87Ed38fc779FD9611144aE649BA6082109의 stake()가 네이티브 HYPE를 받는다. 받을 kHYPE 수량은 StakingAccountant 0x9209648Ec9D448EF57116B73A2f081835643dc7A의 HYPEToKHYPE 함수로 계산한다. 2026년 9월 7일 기준 whitelistEnabled 값은 false라 누구나 발행할 수 있고, kHYPE의 MINTER·BURNER 역할은 스테이킹 계약만 가진다. 같은 날 교환비율은 1 kHYPE = 1.0243 HYPE였다."
         },
         {
           "text": "보상은 kHYPE 개수가 아니라 1개당 바꿀 수 있는 HYPE가 늘어나는 식으로 쌓이고, 그중 10%는 Kinetiq가 떼어 간다.",
-          "detail": "교환비율은 관리자가 입력하는 값이 아니라 StakingAccountant의 kHYPEToHYPE 함수가 온체인 잔고에서 계산한다. 하이퍼리퀴드 L1은 보상을 매분 적립해 매일 지급하고 같은 검증인에게 자동 재위임한다. 2026-09-07 기준 totalRewards 547,445 HYPE, totalSlashing 0이었고, 순 담보 13,073,033 HYPE 대 실제 보유 13,074,341 HYPE로 약 1,300 HYPE 차이 안에서 맞았다."
+          "detail": "교환비율은 관리자가 입력하는 값이 아니라 StakingAccountant의 kHYPEToHYPE 함수가 온체인 잔고에서 계산한다. 하이퍼리퀴드 L1은 보상을 매분 적립해 매일 지급하고 같은 검증인에게 자동 재위임한다. 2026년 9월 7일 기준 totalRewards 547,445 HYPE, totalSlashing 0이었고, 순 담보 13,073,033 HYPE 대 실제 보유 13,074,341 HYPE로 약 1,300 HYPE 차이 안에서 맞았다."
         },
         {
           "text": "기다리는 동안 kHYPE를 대출 담보로 넣거나, Earn 금고에 맡기거나, DEX에서 팔 수 있다.",
-          "detail": "2026-09-07 기준 HyperLend 약 3.22억 달러, Morpho 약 1.68억 달러의 kHYPE가 담보로 예치돼 있었다. Earn은 Veda 인프라 위에서 Seven Seas가 운용하며 수익의 20%를 성과보수로 뗀다. kHYPE DEX 유동성은 80개 풀 합계 약 1,260만 달러였다."
+          "detail": "2026년 9월 7일 기준 HyperLend 약 3.22억 달러, Morpho 약 1.68억 달러의 kHYPE가 담보로 예치돼 있었다. Earn은 Veda 인프라 위에서 Seven Seas가 운용하며 수익의 20%를 성과보수로 뗀다. kHYPE DEX 유동성은 80개 풀 합계 약 1,260만 달러였다."
         },
         {
           "text": "되돌릴 때는 7일 대기열, 36시간 빠른 출금, 즉시 언스테이크 풀 세 가지 중 고르며 출금 수수료는 0이다.",
-          "detail": "queueWithdrawal 함수로 출금 ID를 받고 withdrawalDelay 값 604,800초가 지나면 confirmWithdrawal 함수로 HYPE를 받는다. 2026-04-07 업그레이드로 quickWithdrawalDelay 값 129,600초의 빠른 출금과 InstantUnstakePool 0x665b67793594fc5C251a3C95cbEb4B6245Cd2123이 추가됐고, 즉시 풀의 잔고는 2026-09-07 기준 31,971 HYPE로 용량 제한이 있다. unstakeFeeRate 값은 0이다. 요청은 취소할 수 없고 요청 즉시 보상이 멈춘다. kHYPE가 요청 시점에 소각되는지 확정 시점에 소각되는지는 사용자 문서와 통합 가이드의 설명이 다르다."
+          "detail": "queueWithdrawal 함수로 출금 ID를 받고 withdrawalDelay 값 604,800초가 지나면 confirmWithdrawal 함수로 HYPE를 받는다. 2026년 4월 7일 업그레이드로 quickWithdrawalDelay 값 129,600초의 빠른 출금과 InstantUnstakePool 0x665b67793594fc5C251a3C95cbEb4B6245Cd2123이 추가됐고, 즉시 풀의 잔고는 2026년 9월 7일 기준 31,971 HYPE로 용량 제한이 있다. unstakeFeeRate 값은 0이다. 요청은 취소할 수 없고 요청 즉시 보상이 멈춘다. kHYPE가 요청 시점에 소각되는지 확정 시점에 소각되는지는 사용자 문서와 통합 가이드의 설명이 다르다."
         }
       ]
     },
@@ -82,15 +82,15 @@
       "steps": [
         {
           "text": "모인 HYPE를 CoreWriter로 HyperCore에 넣고 검증인에게 위임한다.",
-          "detail": "CoreWriter 0x3333333333333333333333333333333333333333에 Staking deposit 액션 4와 Token delegate 액션 3을 보낸다. 검증인별 위임은 1일 잠금 뒤 언제든 해제할 수 있다. 2026-09-07 기준 14개 검증인에 12,718,254 HYPE를 위임해 네트워크 스테이크의 약 2.89%였고, HyperStake에 32.69%, Kinetiq가 직접 운영하는 Kinetiq x Hyperion 검증인에 25.00%, 나머지 12곳에 각 3.5~3.9%를 나눴다. Hyper Foundation 검증인에는 0%였다."
+          "detail": "CoreWriter 0x3333333333333333333333333333333333333333에 Staking deposit 액션 4와 Token delegate 액션 3을 보낸다. 검증인별 위임은 1일 잠금 뒤 언제든 해제할 수 있다. 2026년 9월 7일 기준 14개 검증인에 12,718,254 HYPE를 위임해 네트워크 스테이크의 약 2.89%였고, HyperStake에 32.69%, Kinetiq가 직접 운영하는 Kinetiq x Hyperion 검증인에 25.00%, 나머지 12곳에 각 3.5~3.9%를 나눴다. Hyper Foundation 검증인에는 0%였다."
         },
         {
           "text": "StakeHub가 신뢰성·보안·경제성·거버넌스·운영 기간 다섯 항목으로 검증인을 점수 매기고 위임을 옮긴다.",
-          "detail": "점수가 임계치 위인 검증인에게만 위임하고 큰 점수 변화가 있을 때 재배분하며 긴급 재배분 절차가 있다고 문서는 적는다. 가중치·임계치 수치와 검증인 수 상한은 읽은 문서에 없다. 점수 갱신은 OPERATOR 역할을 가진 EOA 0x23A4604cDFe8e9e2e9Cf7C10D7492B0F3f4B4038가 generatePerformance와 updateValidatorMetrics 함수를 호출해 처리하며, 2026-09-07 기준 이 주소의 nonce는 15,580이었다. ValidatorManager 0x4b797A93DfC3D18Cf98B7322a2b142FA8007508f와 OracleManager 0x192826e470bd65FDC2CB472eDd834D096233049b가 검증인 성과 데이터를 담는다."
+          "detail": "점수가 임계치 위인 검증인에게만 위임하고 큰 점수 변화가 있을 때 재배분하며 긴급 재배분 절차가 있다고 문서는 적는다. 가중치·임계치 수치와 검증인 수 상한은 읽은 문서에 없다. 점수 갱신은 OPERATOR 역할을 가진 EOA 0x23A4604cDFe8e9e2e9Cf7C10D7492B0F3f4B4038가 generatePerformance와 updateValidatorMetrics 함수를 호출해 처리하며, 2026년 9월 7일 기준 이 주소의 nonce는 15,580이었다. ValidatorManager 0x4b797A93DfC3D18Cf98B7322a2b142FA8007508f와 OracleManager 0x192826e470bd65FDC2CB472eDd834D096233049b가 검증인 성과 데이터를 담는다."
         },
         {
           "text": "스테이킹 보상의 10%를 떼어 70%는 KNTQ 매입, 30%는 재무 멀티시그로 보낸다.",
-          "detail": "KIP-2로 정한 비율이다. DefiLlama 손익표 기준 kHYPE 성과보수는 2026년 2분기 44.65만 달러, 3분기 49.58만 달러로 2분기부터 잡히기 시작했다. 재무 멀티시그는 Safe 0x64bD77698Ab7C3Fd0a1F54497b228ED7a02098E3로 서명자 7명 중 4명이 승인한다. DefiLlama는 2026-11-16 기준 재무 잔고를 1,033만 달러로 집계하며 그중 스테이블코인이 1,031만 달러다."
+          "detail": "KIP-2로 정한 비율이다. DefiLlama 손익표 기준 kHYPE 성과보수는 2026년 2분기 44.65만 달러, 3분기 49.58만 달러로 2분기부터 잡히기 시작했다. 재무 멀티시그는 Safe 0x64bD77698Ab7C3Fd0a1F54497b228ED7a02098E3로 서명자 7명 중 4명이 승인한다. DefiLlama는 2026년 11월 16일 기준 재무 잔고를 1,033만 달러로 집계하며 그중 스테이블코인이 1,031만 달러다."
         },
         {
           "text": "Kinetiq가 운영하는 검증인은 커미션의 절반을 프로토콜에 넘기고, 그 돈은 전부 KNTQ 매입에 쓴다.",
@@ -98,15 +98,15 @@
         },
         {
           "text": "Markets·Launch·Elysium에서 생기는 수입도 정해진 비율만큼 KNTQ 매입에 넣는다.",
-          "detail": "Markets는 배포자 몫의 최소 10%와 빌더 코드 수입 전부, Launch는 배포자 몫의 10%, Elysium은 시퀀서 수수료의 50%다. Elysium 나머지는 빌더 25%, 운영 25%다. DefiLlama 손익표 기준 2026년 3분기 빌더 코드 수수료 중 Kinetiq 몫은 17.05만 달러, HIP-3 배포자 수수료 중 Kinetiq 몫은 2.02만 달러였다. 2026-11-07에는 DEX Oku가 Elysium 순거래수수료의 40%로 KNTQ를 사서 태우겠다고 약속했지만 금액과 일정은 없다."
+          "detail": "Markets는 배포자 몫의 최소 10%와 빌더 코드 수입 전부, Launch는 배포자 몫의 10%, Elysium은 시퀀서 수수료의 50%다. Elysium 나머지는 빌더 25%, 운영 25%다. DefiLlama 손익표 기준 2026년 3분기 빌더 코드 수수료 중 Kinetiq 몫은 17.05만 달러, HIP-3 배포자 수수료 중 Kinetiq 몫은 2.02만 달러였다. 2026년 11월 7일에는 DEX Oku가 Elysium 순거래수수료의 40%로 KNTQ를 사서 태우겠다고 약속했지만 금액과 일정은 없다."
         },
         {
           "text": "산 KNTQ는 하이퍼리퀴드 지원 기금 주소로 보내 유통에서 뺀다.",
-          "detail": "KIP-5가 2026-09-15 즉시 발효됐다. 그 전 다섯 달 동안 산 5,391,458 KNTQ는 평균 0.15달러에 사서 sKNTQ 스테이커에게 나눠 줬고 당시 sKNTQ 수익률은 연 13% 안팎이었다. 이후 구매분은 0xfefefefefefefefefefefefefefefefefefefefe로 보낸다. 매입을 실행하는 지갑과 주기는 공식 자료에 없고, 2차 자료는 2026-09-17부터 10-02까지 422,476 KNTQ가 이 주소로 들어간 것을 추적했다."
+          "detail": "KIP-5가 2026년 9월 15일 즉시 발효됐다. 그 전 다섯 달 동안 산 5,391,458 KNTQ는 평균 0.15달러에 사서 sKNTQ 스테이커에게 나눠 줬고 당시 sKNTQ 수익률은 연 13% 안팎이었다. 이후 구매분은 0xfefefefefefefefefefefefefefefefefefefefe로 보낸다. 매입을 실행하는 지갑과 주기는 공식 자료에 없고, 2차 자료는 2026년 9월 17일부터 10월 2일까지 422,476 KNTQ가 이 주소로 들어간 것을 추적했다."
         },
         {
           "text": "거버넌스 멀티시그는 타임락 없이 계약을 업그레이드하고 출금을 멈추거나 지연 기간을 바꿀 수 있다.",
-          "detail": "Safe 0x18A82c968b992D28D4D812920eB7b4305306f8F1, 서명자 8명 중 4명, 모듈·가드 없음. kHYPE·StakingPool·PauserRegistry·StakingAccountant의 ProxyAdmin을 모두 이 멀티시그가 소유한다. 스테이킹 계약의 pauseWithdrawal·pauseStaking·setWithdrawalDelay·setUnstakeFeeRate·executeEmergencyWithdrawal·rescueToken 함수를 부를 수 있다. 2026-04-07에 스테이킹 계약을 다이아몬드 패싯 구조로 업그레이드했다. 계약 소스는 익스플로러에 검증돼 있지만 GitHub에 공개돼 있지 않다."
+          "detail": "Safe 0x18A82c968b992D28D4D812920eB7b4305306f8F1, 서명자 8명 중 4명, 모듈·가드 없음. kHYPE·StakingPool·PauserRegistry·StakingAccountant의 ProxyAdmin을 모두 이 멀티시그가 소유한다. 스테이킹 계약의 pauseWithdrawal·pauseStaking·setWithdrawalDelay·setUnstakeFeeRate·executeEmergencyWithdrawal·rescueToken 함수를 부를 수 있다. 2026년 4월 7일에 스테이킹 계약을 다이아몬드 패싯 구조로 업그레이드했다. 계약 소스는 익스플로러에 검증돼 있지만 GitHub에 공개돼 있지 않다."
         }
       ]
     },
@@ -653,10 +653,10 @@
       "matters": "제목 질문의 답을 15% 위로 끌어올릴 수 있는 유일한 큰 재원이다."
     },
     {
-      "item": "2026-11-27 기여자·투자자 첫 트랜치의 실제 지급 여부와 수량",
+      "item": "2026년 11월 27일 기여자·투자자 첫 트랜치의 실제 지급 여부와 수량",
       "status": "온체인 확인 대기",
       "tried": "Kinetiq 문서·DropsTab·TokenToria·Cryptolaxy를 봤다. 베스팅 계약 주소는 공개돼 있지 않고 2차 추적 저장소도 지갑 라벨을 추정으로 붙인다.",
-      "howToVerify": "KNTQ 토큰의 Transfer 로그 중 제네시스 때 기여자·투자자 몫을 받은 주소에서 2026-11-27 전후로 나간 건, 또는 Kinetiq 재단에 베스팅 계약 주소 요청",
+      "howToVerify": "KNTQ 토큰의 Transfer 로그 중 제네시스 때 기여자·투자자 몫을 받은 주소에서 2026년 11월 27일 전후로 나간 건, 또는 Kinetiq 재단에 베스팅 계약 주소 요청",
       "matters": "유통량 집계가 3.24억에서 3.76억 개로 뛴 것이 첫 트랜치 때문인지 확인돼야 월간 언락 1,292만 개 가정이 선다."
     },
     {
