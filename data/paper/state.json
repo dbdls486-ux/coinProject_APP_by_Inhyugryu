@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T23:09Z",
- "today": "2026-11-29",
+ "updatedAt": "2026-11-30T00:06Z",
+ "today": "2026-11-30",
  "startedAt": "2026-11-11",
  "initialCash": 10000.0,
  "equity": 10000.0,
@@ -8,15 +8,15 @@
  "returnPct": 0.0,
  "mdd": 0.0,
  "exposure": 0.0,
- "btcReturnPct": -0.20512027862523285,
+ "btcReturnPct": -0.19066281487081183,
  "playbookAsof": "2026-11-11",
  "market": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "state": "DOWN",
-  "btc_rsi": 25.7,
-  "btc_d50": -0.1963,
+  "btc_rsi": 28.8,
+  "btc_d50": -0.1826,
   "mkt_brk": 0.0,
-  "names": 168,
+  "names": 164,
   "stateLabel": "BTC 50일선 아래",
   "note": "BTC 종가가 50일선 아래"
  },
@@ -40,8 +40,8 @@
   "positions": [],
   "majors": {},
   "pending": [],
-  "openDone": "2026-11-29",
-  "closeDone": "2026-11-28",
+  "openDone": "2026-11-30",
+  "closeDone": "2026-11-29",
   "equity": [
    [
     "2026-11-11",
@@ -186,6 +186,14 @@
     0,
     0,
     0.0
+   ],
+   [
+    "2026-11-29",
+    10000.0,
+    10000.0,
+    0,
+    0,
+    0.0
    ]
   ],
   "trades": [],
@@ -194,12 +202,12 @@
   "peak": 10000.0,
   "decisions": [],
   "market": {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "state": "DOWN",
-   "btc_rsi": 25.7,
-   "btc_d50": -0.1963,
+   "btc_rsi": 28.8,
+   "btc_d50": -0.1826,
    "mkt_brk": 0.0,
-   "names": 168
+   "names": 164
   },
   "bench": {
    "btc0": 74078.0
