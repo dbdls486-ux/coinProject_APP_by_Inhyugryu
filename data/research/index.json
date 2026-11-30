@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:04:24+09:00",
+  "updatedAt": "2026-11-30T09:11:09+09:00",
   "sources": [
     {
       "id": "tiger",
@@ -8,7 +8,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "feed·archive·상세 모두 승인 미응답으로 차단. 검색 결과 10건은 모두 기수록, 신규 글 미확인.",
+      "note": "feed·archive는 승인 미응답으로 차단. 검색 결과 19건은 모두 기수록, 신규 글 미확인.",
       "count": 61
     },
     {
@@ -17,9 +17,9 @@
       "home": "https://xangle.io/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-29",
-      "note": "목록·sitemap·2602/2599 상세는 차단. 검색 결과 상세 8건 확인 + 연관 리서치로 최신 2603(11/27 Weekly Xangle) 수록. 파트너 리서치 재게시(KIF 1898·1940, HOR 1715)는 제외.",
-      "count": 84
+      "lastOk": "2026-11-30",
+      "note": "목록·sitemap은 차단. 저자 페이지(쟁글 리서치팀) 목록으로 Weekly Xangle 과거분 10건 추가(상세 확인). 5건은 rate limit로 다음 실행에 수집.",
+      "count": 94
     },
     {
       "id": "despread",
@@ -28,7 +28,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-20",
-      "note": "/ko/·/rss/는 승인 미응답·robots 확인 실패로 차단. di-06은 열렸으나 제목·게시일이 렌더링되지 않아 보류.",
+      "note": "/ko/ 는 robots 조회 실패(ROBOTS_UNREACHABLE)로 차단. 검색 결과 상세는 열지 못해 보류.",
       "count": 21
     },
     {
@@ -37,9 +37,9 @@
       "home": "https://research.4pillars.io/ko/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-29",
-      "note": "/ko/research 목록 1~3페이지 정상 읽음(11월 글은 모두 기수록). 검색 결과 과거 글 4건 + 11/24 베리에이셔널 1건 추가, 각 페이지 열어 제목·날짜 확인. /ko/data/content/ 코멘트는 수집 대상 아님.",
-      "count": 97
+      "lastOk": "2026-11-30",
+      "note": "/ko/research 목록 1~4페이지 정상 읽음(11월 글 모두 기수록). 10월 말 글 3건 추가, 각 페이지 열어 확인. /ko/data/ 데이터 코멘트는 제외.",
+      "count": 100
     },
     {
       "id": "digitalx",
@@ -57,8 +57,8 @@
       "home": "https://hashedopenresearch.com/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-11-29",
-      "note": "/research 목록 정상 읽음(한국어 33건), 11월 신규 보고서 없음. 미수집 한국어 과거 글 9건은 상세 페이지 승인 미응답으로 날짜 확인 불가해 이번에도 추가 못함.",
+      "lastOk": "2026-11-30",
+      "note": "/research 목록 정상 읽음(한국어 31건), 11월 신규 보고서 없음. 미수집 과거 한국어 글 9건은 상세 승인 미응답으로 날짜 확인 불가해 보류.",
       "count": 22
     },
     {
@@ -68,7 +68,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-24",
-      "note": "모바일 목록은 클라이언트 렌더링으로 비어 있고 1090 상세는 승인 미응답. 검색에서 1090 이후 신규 조사·연구 글 없음.",
+      "note": "모바일 목록은 클라이언트 렌더링으로 비어 있음. 검색에서 1090 이후 신규 조사·연구 글 없음.",
       "count": 18
     },
     {
@@ -78,7 +78,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "제도동향 목록은 읽었으나 링크가 노출되지 않아 신규 후보(토큰 증권 관련 개정안 2026-04호) URL 미확보, 최신보고서 목록은 리다이렉트 루프. 신규 추가 없음.",
+      "note": "제도동향 목록은 읽었으나 항목 링크가 노출되지 않아 신규 URL 미확보. 검색 결과 보고서는 모두 기수록(동일 제목).",
       "count": 32
     },
     {
@@ -98,7 +98,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "검색만 수행. 신규 후보 없음(이슈해설 영상 제외, 원화 스테이블코인 보고서는 기수록 동일 제목).",
+      "note": "게시글 1건과 관련 자료 링크 확인. 신규 후보 없음(영문판·만달라 프로젝트는 대상 외).",
       "count": 12
     },
     {
@@ -106,10 +106,10 @@
       "name": "증권사 리서치",
       "home": "https://consensus.hankyung.com/analysis/list?search_text=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0",
       "method": "pdf",
-      "status": "stale",
-      "lastOk": "2026-11-28",
-      "note": "한경컨센서스 차단, 검색 결과(미래에셋·삼성·하나 PDF)는 모두 기수록. 11월 신규 리포트 원문 URL 미확보.",
-      "count": 61
+      "status": "ok",
+      "lastOk": "2026-11-30",
+      "note": "한경컨센서스·미래에셋 목록은 읽히지 않음. 검색 결과 키움 PDF 2건 추가(원문 확인). 삼성 PDF는 client_error.",
+      "count": 63
     }
   ],
   "items": [
@@ -709,6 +709,17 @@
       "lang": "ko"
     },
     {
+      "id": "fourpillars:agentic-stablecoin-payments-linchpin-relationship-interoperability",
+      "source": "fourpillars",
+      "title": "스테이블코인 에이전트 결제의 전제, 관계 상호운용성",
+      "url": "https://research.4pillars.io/ko/research/agentic-stablecoin-payments-linchpin-relationship-interoperability",
+      "publishedAt": "2026-10-28",
+      "summary": "관계 상호운용성의 관점에서 스테이블코인 기반 에이전틱 페이먼트는 기존 플랫폼 연동, 카드망 연동, 블록체인 네이티브라는 세 가지 경로로 살펴볼 수 있습니다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "tiger:banks-that-do-not-wait-for-regulation-kor",
       "source": "tiger",
       "title": "규제를 기다리지 않는 은행들: 유럽 MiCA가 제시하는 스테이블코인 실행 기준",
@@ -716,6 +727,28 @@
       "publishedAt": "2026-10-27",
       "summary": "규제 완성을 기다리며 관망하던 금융사들이 뒤늦게 진입을 계산하는 사이, 선제적으로 사업 구조를 짠 은행들은 기업 결제망을 확보하며 후발 주자가 넘기 힘든 격차를 벌려놓았다.",
       "collectedAt": "2026-11-10T02:30:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:the-fourth-delay-of-koreas-crypto-tax-asa-news-32",
+      "source": "fourpillars",
+      "title": "한국 가상자산 과세의 네 번째 유예 (ASA News #32)",
+      "url": "https://research.4pillars.io/ko/research/the-fourth-delay-of-koreas-crypto-tax-asa-news-32",
+      "publishedAt": "2026-10-27",
+      "summary": "한국의 가상자산 과세가 다시 유예될 전망이다. 정부는 아직 가상자산에서 발생하는 손익을 구분할 기준을 마련하지 못했고, 자산 분류를 포함하는 디지털자산기본법도 통과되지 않았으며, 해외 거래소에서 거래자 데이터를 확보할 시스템도 없다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:cryptos-ai-exodus-fp-weekly-44",
+      "source": "fourpillars",
+      "title": "크립토의 AI 엑소더스 [FP Weekly 44]",
+      "url": "https://research.4pillars.io/ko/research/cryptos-ai-exodus-fp-weekly-44",
+      "publishedAt": "2026-10-27",
+      "summary": "지난주 주요 소식을 살펴봅니다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
       "lang": "ko"
     },
     {
@@ -1098,6 +1131,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2560",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 연준의 매파적 인상에 눌린 시장",
+      "url": "https://xangle.io/research/detail/2560",
+      "publishedAt": "2026-09-18",
+      "summary": "2026년 9월 셋째 주 가상자산 시장은 전반적으로 약세를 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "tiger:maroo-a-korean-chain-built-in-korea-kor",
       "source": "tiger",
       "title": "한국에서 태어난 한국의 체인, 마루",
@@ -1172,6 +1216,17 @@
       "pdf": false
     },
     {
+      "id": "xangle:2554",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 에너지발 물가 압력과 장기금리 상승에 위험자산 선호 약화",
+      "url": "https://xangle.io/research/detail/2554",
+      "publishedAt": "2026-09-11",
+      "summary": "2026년 9월 둘째 주 가상자산 시장은 전반적으로 약세를 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "fourpillars:korea-expands-token-securities-as-global-banks-form-a-stablecoin-consortium-asa-news-30",
       "source": "fourpillars",
       "title": "한국, 토큰증권 적용 범위 확대…글로벌 은행권은 스테이블코인 회사 설립 추진 (ASA 뉴스 #30)",
@@ -1201,6 +1256,17 @@
       "publishedAt": "2026-09-04",
       "summary": "토큰화 주식 시장은 2026년 들어 빠르게 성장했다.",
       "collectedAt": "2026-11-10T02:30:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2547",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 미 고용 둔화와 로빈후드체인 성장에 순환매 확산",
+      "url": "https://xangle.io/research/detail/2547",
+      "publishedAt": "2026-09-04",
+      "summary": "2026년 9월 첫째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
       "lang": "ko"
     },
     {
@@ -1491,6 +1557,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2524",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 매파적 동결과 유가 변동성 속 위험자산 선별 반등",
+      "url": "https://xangle.io/research/detail/2524",
+      "publishedAt": "2026-07-31",
+      "summary": "2026년 7월 다섯째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "xangle:2520",
       "source": "xangle",
       "title": "[Xangle RWA Series] 지갑 인프라",
@@ -1562,6 +1639,17 @@
       "publishedAt": "2026-07-24",
       "summary": "2025년 크립토 시장을 대표하는 내러티브를 하나 꼽으라면, 단연 인포파이(InfoFi)를 빼놓고 이야기할 수 없을 것이다.",
       "collectedAt": "2026-11-28T14:33:37+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2519",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 유가 충격과 금리 경계 사이, 비트코인 중심 반등 지속",
+      "url": "https://xangle.io/research/detail/2519",
+      "publishedAt": "2026-07-24",
+      "summary": "2026년 7월 넷째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -1758,6 +1846,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2511",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 금리 경계와 유가 변동성 속 비트코인 중심의 선별 매수세",
+      "url": "https://xangle.io/research/detail/2511",
+      "publishedAt": "2026-07-10",
+      "summary": "2026년 7월 둘째 주 가상자산 시장은 자산별로 엇갈린 흐름을 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "xangle:2506",
       "source": "xangle",
       "title": "ETHGas, 기관용 블록스페이스",
@@ -1941,6 +2040,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2498",
+      "source": "xangle",
+      "title": "[Weekly Xangle] ETF 자금 유출과 금리 부담이 가상자산 약세 주도",
+      "url": "https://xangle.io/research/detail/2498",
+      "publishedAt": "2026-06-26",
+      "summary": "2026년 6월 넷째 주 가상자산 시장은 전반적으로 약세를 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "xangle:2496",
       "source": "xangle",
       "title": "[Xangle RWA Series] 토큰화 주식",
@@ -2063,6 +2173,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2487",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 중동 리스크 완화에 반등한 가상자산, 물가·금리 경계는 잔존",
+      "url": "https://xangle.io/research/detail/2487",
+      "publishedAt": "2026-06-12",
+      "summary": "2026년 6월 둘째 주 가상자산 시장은 상승 흐름을 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
       "id": "xangle:2480",
       "source": "xangle",
       "title": "카이아가 설계하는 아시아의 온체인 자본시장",
@@ -2103,6 +2224,17 @@
       "publishedAt": "2026-06-05",
       "summary": "신한투자증권 · 최근 비트코인이 급락하면서 투자자들의 관심은 한 기업에 집중됐습니다. 바로 세계 최대 비트코인 보유 상장사인 스트래티지(구 마이크로스트래티지)입니다.",
       "collectedAt": "2026-11-28T14:33:37+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2481",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 중동발 유가 불안과 세일러 매도 이슈로 가상자산 약세",
+      "url": "https://xangle.io/research/detail/2481",
+      "publishedAt": "2026-06-05",
+      "summary": "2026년 6월 첫째 주 가상자산 시장은 전반적으로 약세를 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -2186,6 +2318,17 @@
       "publishedAt": "2026-05-29",
       "summary": "2024년 1월, 미국에서 비트코인 현물 ETF가 승인되었다. 출시 이후 약 2년이 지난 2026년 4월 기준, 미국 11개 비트코인 현물 ETF의 총 운용자산(AUM)은 약 1,000억 달러에 이르고",
       "collectedAt": "2026-11-12T09:14:27+09:00",
+      "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2477",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 금리 경로와 중동 리스크가 가상자산 위험선호를 제한",
+      "url": "https://xangle.io/research/detail/2477",
+      "publishedAt": "2026-05-29",
+      "summary": "2026년 5월 넷째 주 가상자산 시장은 전반적으로 약세를 보였다.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
       "pdf": false,
       "lang": "ko"
     },
@@ -3686,6 +3829,17 @@
       "publishedAt": "2025-11-20",
       "summary": "미래에셋증권 · 지난 3주 간 비트코인은 심리적 지지선인 10만 달러를 이탈했고, 전체 가상자산 시가총액은 고점 대비 25% 이상 증발했습니다.",
       "collectedAt": "2026-11-24T10:24:45+09:00",
+      "pdf": true,
+      "lang": "ko"
+    },
+    {
+      "id": "brokers:kiwoom-rfBC1349",
+      "source": "brokers",
+      "title": "[#가상자산] 19. 변동성 장세, 탈중앙화 스테이블코인 주목",
+      "url": "https://bbn.kiwoom.com/rfBC1349",
+      "publishedAt": "2025-11-20",
+      "summary": "키움증권 · 가상자산 시장, 10월 대규모 포지션 청산 이후 금리 인하 기대감 약화, 기관 및 기업 자금 유입 둔화 등의 이유로 변동성 확대",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
       "pdf": true,
       "lang": "ko"
     },
@@ -6237,6 +6391,16 @@
       "publishedAt": "2019-01-29",
       "collectedAt": "2026-11-27T08:56:22+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "brokers:kiwoom-rfBC1270",
+      "source": "brokers",
+      "title": "[#STO] 26. 음악 비금전신탁수익증권 밸류에이션 방법론",
+      "url": "https://bbn.kiwoom.com/rfBC1270",
+      "summary": "키움증권 · 음악 산업의 지속적인 성장이 기대되는 가운데, 국내는 음악 조각투자 플랫폼 뮤직카우 존재.",
+      "collectedAt": "2026-11-30T09:11:09+09:00",
+      "pdf": true,
       "lang": "ko"
     }
   ]
