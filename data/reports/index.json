@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-02-kmno",
+    "date": "2026-12-02",
+    "slot": "outside_top100",
+    "project": "Kamino",
+    "ticker": "KMNO",
+    "question": "Kamino Lend가 이자에서 떼는 11~20% 스프레드는 KMNO 보유자에게 얼마나 돌아올까?",
+    "oneLiner": "Kamino는 솔라나에서 가장 큰 담보대출 시장을 운영하고, 차입자가 낸 이자의 11~20%를 떼어 재단이 관리하는 수수료 금고에 쌓는다. 지금 그 돈이 KMNO 보유자에게 가는 경로는 없다.",
+    "sector": "Lending · RWA Collateral (Solana)"
+  },
+  {
     "id": "2026-11-30-kntq",
     "date": "2026-11-30",
     "slot": "new_listing",

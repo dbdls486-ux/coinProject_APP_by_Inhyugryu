@@ -1,0 +1,931 @@
+{
+  "id": "2026-12-02-kmno",
+  "date": "2026-12-02",
+  "slot": "outside_top100",
+  "project": "Kamino",
+  "ticker": "KMNO",
+  "question": "Kamino Lend가 이자에서 떼는 11~20% 스프레드는 KMNO 보유자에게 얼마나 돌아올까?",
+  "oneLiner": "Kamino는 솔라나에서 가장 큰 담보대출 시장을 운영하고, 차입자가 낸 이자의 11~20%를 떼어 재단이 관리하는 수수료 금고에 쌓는다. 지금 그 돈이 KMNO 보유자에게 가는 경로는 없다.",
+  "meta": {
+    "sector": "Lending · RWA Collateral (Solana)",
+    "krwMarkets": [
+      "빗썸 2025-09-19 (KRW)",
+      "업비트 2026-08-07 (KRW)"
+    ],
+    "rank": "CoinGecko #177 · 시총 약 1.66억 달러 (2026-12-02)",
+    "launched": "Kamino Lend 2023-10 가동 (DefiLlama TVL 집계 기준) · 신규 앱·Kamino ONE 2026-11-16 공개"
+  },
+  "tldr": [
+    "최근 30일 Kamino Lend 수수료 373만 달러 중 프로토콜 몫은 약 52만 달러이고, KMNO 보유자 몫으로 집계된 돈은 0이다.",
+    "차입 이자의 11~20%가 각 자산 금고의 수수료 계정에 쌓였다가 재단이 지정한 수취 주소로 빠져나가며, 바이백은 재단이 검토만 하는 단계다.",
+    "12월 30일 풀리는 약 2.29억 KMNO를 받을 매입 재원이 생기는지와 재단이 바이백을 공식 정책으로 바꾸는지가 판단을 바꾼다."
+  ],
+  "who": {
+    "lead": "SOL과 스테이블코인을 가진 사람은 팔지 않고 현금을 빌리거나 이자를 받으려고 Kamino를 쓰고, 기관은 실물자산 토큰을 담보로 쓰는 전용 시장을 열려고 Kamino를 쓴다.",
+    "glossary": [
+      {
+        "term": "KMNO",
+        "meaning": "Kamino의 유일한 토큰. 스테이킹하면 보상 배율이 올라가지만 프로토콜 수익이 자동으로 분배되지는 않는다"
+      },
+      {
+        "term": "kv토큰",
+        "meaning": "렌딩 볼트에 USDC 등을 맡기고 받는 지분 토큰. kvUSDC처럼 표기하며 이자가 쌓일수록 1개로 돌려받는 금액이 는다"
+      },
+      {
+        "term": "RWA 토큰",
+        "meaning": "PRIME·ONyc·wYLDS처럼 미국 주택담보대출·보험 수익 같은 오프체인 자산을 토큰으로 만든 것. Kamino에서 담보로 쓰인다"
+      }
+    ],
+    "body": [
+      "SOL을 가진 사람이 세금이나 가격 기대 때문에 팔고 싶지 않을 때 Kamino에 SOL을 맡기고 USDC를 빌린다. 2026년 9월 말 기준 전체 부채 10.4억 달러 가운데 7.2억 달러가 스테이블코인 차입이고, 그 담보의 중심은 SOL과 SOL 스테이킹 토큰이다. 같은 달 차입자가 낸 이자는 472만 달러였다.",
+      "반대편에는 이자를 받으려고 USDC나 PYUSD를 맡기는 예치자가 있다. 이들은 자산 금고에 직접 맡기거나, 큐레이터라고 부르는 운용자가 여러 금고에 나눠 넣어 주는 렌딩 볼트에 맡긴다. 2025년 말 기준 PYUSD 예치의 약 3분의 2, USDC 예치의 약 43%가 볼트를 거쳐 들어왔다.",
+      "세 번째 사용자는 기관이다. Figure 계열의 주택담보대출 토큰 PRIME, 보험 수익 토큰 ONyc, Maple의 syrupUSDC 같은 실물자산 토큰을 담보로 받는 전용 시장이 Prime·OnRe·Maple이라는 이름으로 따로 열려 있다. 2026년 9월 말 이런 RWA 담보는 전체 공급의 20.4%인 5.4억 달러였다."
+    ]
+  },
+  "money": {
+    "lead": "예치금과 담보는 전부 솔라나 위 Kamino Lend 프로그램의 자산 금고에 있고, 이자 스프레드와 청산 수수료만 따로 떼어져 재단이 지정한 수취 주소로 간다.",
+    "overview": [
+      "Kamino Lend는 시장과 자산 금고라는 두 층으로 돼 있다. 시장은 서로 격리된 대출 창구이고, 주력인 SOL/BTC 마켓 외에 JLP·Altcoins·Prime·Ethena·OnRe 같은 시장이 각자 담보 목록과 위험 한도를 따로 갖는다. 한 시장의 담보로 다른 시장에서 빌릴 수 없고, 2026년 9월 말 SOL/BTC 마켓 하나가 전체 공급의 43.2%였다.",
+      "각 시장 안에는 자산마다 금고가 하나씩 있다. 예치자가 USDC를 넣으면 금고는 cToken이라는 영수증 토큰을 주고, 차입자는 담보를 맡긴 뒤 그 금고에서 USDC를 꺼내 간다. 차입자가 내는 이자 가운데 자산별로 11~20%가 프로토콜 몫으로 금고 안 수수료 계정에 따로 쌓이고, 나머지가 cToken의 교환비율을 올리는 방식으로 예치자에게 돌아간다.",
+      "쌓인 프로토콜 몫은 두 단계를 거쳐 밖으로 나간다. 먼저 금고의 수수료 계정에서 수수료 보관 계좌로 옮겨지고, 다음에 전역 설정에 적힌 수수료 수취 주소로 인출된다. 이 수취 주소를 누가 어떤 지갑으로 정해 두었는지는 공개 문서에 없고, 2026년 11월 2일 CEO 서한은 모든 수익이 Kamino 재단에 귀속된다고 밝혔다. 재단에는 별도 주주가 없고 KMNO가 유일한 토큰이라는 설명도 함께 있었다."
+    ],
+    "userFlow": {
+      "title": "예치자와 차입자가 Kamino Lend를 쓰고 빠져나오는 과정",
+      "steps": [
+        {
+          "text": "USDC를 가진 사람이 SOL/BTC 마켓의 USDC 금고에 직접 맡기거나, 큐레이터가 운용하는 렌딩 볼트에 맡긴다.",
+          "detail": "직접 예치하면 금고의 cToken을 받는다. 볼트에 맡기면 kvUSDC 같은 볼트 지분을 받고, 큐레이터가 여러 시장의 금고에 비중을 정해 나눠 넣는다. 볼트 예치 수수료는 없고, 큐레이터가 수익의 일정 비율인 성과 수수료와 연 운용 수수료를 뗀다. 요율과 Kamino 몫은 문서에 없다."
+        },
+        {
+          "text": "SOL을 가진 사람은 담보로 맡기고 최대 LTV 안에서 USDC를 빌린다. 같은 계열 자산끼리는 eMode로 더 높은 비율까지 빌릴 수 있다.",
+          "detail": "문서의 예시 값은 표준 SOL/USDC 최대 LTV 약 75%, eMode의 JitoSOL/SOL 약 90%다. 차입 자산마다 Borrow Factor가 붙어 위험한 자산을 빌리면 부채가 더 크게 계산된다. 신규 차입·예치·출금 수수료는 없고 차입자는 이자와 청산 비용만 낸다."
+        },
+        {
+          "text": "차입 금리는 금고의 활용률에 따라 자동으로 정해지고, 이자의 11~20%는 프로토콜이, 나머지는 예치자가 가져간다.",
+          "detail": "SOL/BTC 마켓에서 SOL은 11%, USDC·USDT·LST·wETH·tBTC는 15%, JLP와 Altcoins 마켓의 USDC는 20%가 프로토콜 스프레드다. 예치 APY는 차입 금리 × 활용률 × (1 − 스프레드)로 계산된다. 활용률이 목표 구간을 넘으면 금리가 급등하며, 2025년 10월 10일에는 USDC 차입 금리가 45%까지 올랐다."
+        },
+        {
+          "text": "담보 가치가 떨어져 LTV가 청산 기준을 넘으면 누구나 부채의 20%씩 갚아 주고 담보를 보너스와 함께 가져간다.",
+          "detail": "종료 비율은 회당 20%이고 LTV가 보통 95%인 지급불능 기준을 넘으면 100%가 된다. 청산 보너스는 청산 LTV를 얼마나 넘었는지에 따라 자산별 최소값에서 최대값 사이에서 정해지며, 문서 예시는 최소 2%·최대 8%다. 2025년 한 해 평균 보너스는 0.42%로 보고됐고 유예 기간은 없다. 금고 설정에는 보너스 중 프로토콜이 떼는 몫을 정하는 값이 있지만 실제 비율은 공개 문서에 없다."
+        },
+        {
+          "text": "예치자는 금고에 남은 USDC가 있으면 언제든 cToken을 돌려주고 원금과 이자를 찾는다. 볼트는 5~10%의 대기 자금 안에서 즉시 내주고, 더 큰 금액은 금고에서 회수해 준다.",
+          "detail": "활용률이 100%에 가까우면 차입자가 갚을 때까지 출금이 지연될 수 있다. 2026년 9월 말 SOL/BTC 마켓 USDC 활용률이 95.1%까지 올라 차입 금리가 15.3%가 된 적이 있다. 볼트에는 출금액의 일부를 남은 예치자에게 돌려주는 출금 페널티가 있을 수 있다."
+        },
+        {
+          "text": "KMNO를 가진 사람은 스테이킹해 두면 시즌 보상의 배율이 올라간다. 투표나 수익 분배는 없다.",
+          "detail": "시즌 5 안내에 따르면 스테이킹 부스트는 기본 3%에서 하루 0.1%씩 오르고, 스테이킹한 1 KMNO가 포지션 1달러를 보장한다. 10만 달러 포지션에 2.5만 KMNO를 스테이킹하고 부스트가 50%면 실효 부스트는 12.5%다. DefiLlama의 토큰 권리 항목은 거버넌스·수수료 스위치·바이백·배당을 모두 없음으로 적는다."
+        }
+      ]
+    },
+    "issuerFlow": {
+      "title": "Kamino 재단·큐레이터·시장 소유자가 시장을 열고 돈을 거두는 과정",
+      "steps": [
+        {
+          "text": "Kamino 팀이 Kamino Lend 프로그램을 만들고, 시장마다 시장 소유자 계정이 위험 한도와 수수료율을 정한다.",
+          "detail": "프로그램 주소는 KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD이다. 시장 계정에는 lending_market_owner, emergency_council, proposer_authority, permissioning_authority 네 가지 권한이 있다. 소유자는 종료 비율·eMode·자동 디레버리지 설정을 바꾸고 immutable 플래그로 설정을 영구 잠글 수 있으며, 금고별로는 LTV·청산 기준·스프레드·차입 한도·오라클을 바꾼다. 주력 시장의 소유자가 몇 명 중 몇 명이 서명하는 Squads 멀티시그인지, 변경에 대기 시간이 있는지는 공개 문서에 없다."
+        },
+        {
+          "text": "비상 위원회는 시장을 비상 모드로 바꿔 거래를 제한할 수 있다.",
+          "detail": "emergency_mode가 켜지면 금고 갱신 때 가격 업데이트를 건너뛰고 운영이 제한된다. 2025년 10월 10일과 2026년 2월 5~6일 급락 때는 Allez Labs 보고서 기준으로 매개변수 변경이나 중단 조치가 없었다. 위원회 구성원은 공개되지 않았다."
+        },
+        {
+          "text": "Scope라는 자체 오라클이 Chainlink와 Pyth 가격을 교차 검증해 모든 금고가 읽는 가격 계정 하나에 쓴다.",
+          "detail": "문서는 신선도·편차·제공자 간 일치 검사를 통과한 가격만 쓰고, 한쪽이 멈추면 다른 쪽으로 자동 전환한다고 설명한다. 수치 기준과 Scope 설정 변경 권한자는 문서에 없다. Scope는 Offside Labs가 2023년 12월 8일, OtterSec가 2023년 12월 16일, Sec3가 2024년 12월 16일 감사했다."
+        },
+        {
+          "text": "Gauntlet·Steakhouse·Allez 같은 큐레이터가 볼트를 열고 예치금을 여러 금고에 배분한다. 배분 결정에는 거버넌스 절차가 없다.",
+          "detail": "볼트 관리자는 금고별 비중과 상한을 바꾸고 성과·운용 수수료를 설정하며 쌓인 수수료를 인출한다. 어떤 금고에 넣을 수 있는지는 Kamino 전역 관리자가 화이트리스트로 정한다. 관리자 교체는 pending admin이 수락해야 끝나지만 대기 시간은 없다. Gauntlet의 매개변수 변경은 Kamino 리스크 위원회가 검토한다고 2025년 11월 11일 글은 적는다."
+        },
+        {
+          "text": "큐레이터는 자기 자본을 보험 풀에 넣어 볼트가 손실을 보면 예치자를 먼저 보전할 수 있다. 의무는 아니다.",
+          "detail": "큐레이터가 볼트 지분을 전용 보험 풀에 넣으면 30일 쿨다운 동안 뺄 수 없다. 볼트에 부실 채권이 생기면 손실이 먼저 전체 예치자에게 나뉘고, 그 뒤 보험 풀로 보상한다. 풀의 규모와 보상 결정 주체는 문서에 없다."
+        },
+        {
+          "text": "재단은 수수료 수취 주소로 들어온 스프레드와 청산 수수료를 받고, 2026년 11월 2일 서한에서 2년간 최소 2,000만 달러를 제품·자산 확대에 쓰겠다고 밝혔다.",
+          "detail": "CEO Michael Weisz는 2026년 9월 15일 취임했다. 서한은 팀·임원의 KMNO가 FDV 10억·20억·30억·50억·100억 달러를 유지할 때만 풀리도록 바꿨다고 밝혔지만 구간별 비율과 유지 기간은 보도에 없다. 바이백이나 소각은 재단 재정이 허용하면 검토할 수 있다는 조건부 표현이었다. 2030년까지 대출 잔액 500억 달러가 목표다."
+        }
+      ]
+    },
+    "example": [
+      "가령 SOL/BTC 마켓의 USDC 금고에 1,000 USDC를 맡겼고 활용률이 70%, 차입 금리가 연 10%라고 하자. 1년간 차입자들이 낸 이자는 맡긴 돈 기준 70 USDC다. 이 중 스프레드 15%인 10.5 USDC가 프로토콜 몫으로 금고의 수수료 계정에 남고, 59.5 USDC가 cToken 교환비율에 반영돼 예치자에게 간다. 예치자의 수익률은 5.95%이고, 10.5 USDC는 뒤에 수수료 수취 주소로 인출된다. KMNO 보유자가 받는 몫은 0이다.",
+      "가령 SOL 1만 달러어치를 담보로 7,000 USDC를 빌려 LTV가 70%이고 청산 LTV가 75%라고 하자. SOL이 10% 떨어지면 담보는 9,000달러, LTV는 77.8%가 돼 청산 대상이 된다. 청산인은 부채의 20%인 1,400 USDC를 대신 갚고, 청산 LTV를 넘은 폭 2.8%를 보너스로 더한 약 1,439달러어치 SOL을 가져간다. 그래도 LTV가 기준 위에 있으면 다음 회차가 이어진다."
+    ],
+    "mix": {
+      "asOf": "2026-09-30",
+      "source": "Allez Labs · Kamino Lend Monthly Risk Insights September 2026, 2026-10-06 게시 / DefiLlama · Kamino Lend, 페이지 기준일 2026-11-28",
+      "headers": [
+        "구분",
+        "항목",
+        "금액"
+      ],
+      "rows": [
+        [
+          "전체",
+          "공급 총액 · 부채 총액",
+          "26.4억 · 10.4억 달러"
+        ],
+        [
+          "공급 자산별",
+          "스테이블코인 · LST",
+          "10.36억 달러 39.2% · 6.02억 달러 22.8%"
+        ],
+        [
+          "공급 자산별",
+          "RWA · SOL · BTC",
+          "5.38억 달러 20.4% · 3.13억 달러 11.9% · 0.87억 달러 3.3%"
+        ],
+        [
+          "부채 자산별",
+          "스테이블코인 · SOL · RWA",
+          "7.25억 · 2.88억 · 0.20억 달러"
+        ],
+        [
+          "시장별 공급",
+          "SOL/BTC · Ethena · OnRe",
+          "11.40억 달러 43.2% · 4.56억 · 2.71억 달러"
+        ],
+        [
+          "시장별 공급",
+          "Prime · Maple · Huma",
+          "1.88억 · 1.34억 · 0.75억 달러"
+        ],
+        [
+          "9월 한 달",
+          "차입자 지급 이자 · 실효 차입 금리",
+          "472만 달러 · 5.57%"
+        ],
+        [
+          "9월 한 달",
+          "청산 건수 · 압류 담보",
+          "725건 · 43.6만 달러"
+        ],
+        [
+          "DefiLlama 2026-11-28",
+          "TVL · 대출 잔액",
+          "11.23억 · 7.71억 달러"
+        ],
+        [
+          "DefiLlama 2026-11-28",
+          "TVL 고점 (2025-10-07)",
+          "33.73억 달러"
+        ]
+      ]
+    },
+    "trust": [
+      "시장 소유자 — 주력 시장의 LTV·청산 기준·스프레드·오라클을 바꾸는 권한은 시장 소유자 계정에 있고, 문서는 Squads 멀티시그 사용을 권장하지만 실제 서명자 수와 임계치, 변경 대기 시간은 공개하지 않았다. 한도를 잘못 올리거나 오라클을 잘못 지정하면 그 금고의 예치자가 먼저 손실을 본다.",
+      "오라클 — 모든 청산 판단은 Scope가 쓰는 가격 하나에 달려 있다. Scope는 Chainlink와 Pyth를 교차 검증하지만 설정을 바꾸는 권한자가 문서에 없다. 가격이 잘못되면 멀쩡한 차입자가 청산당하거나, 반대로 청산이 늦어 예치자에게 부실이 남는다.",
+      "큐레이터 — 볼트 예치자는 큐레이터가 어느 시장에 얼마를 넣을지 통제할 수 없고, 배분에는 거버넌스 절차가 없다. 큐레이터가 넣은 금고에 부실이 생기면 손실은 볼트 예치자 전체에 먼저 나뉘고 보험 풀이 있을 때만 보전된다.",
+      "RWA 발행사 — PRIME·ONyc·wYLDS 같은 담보의 가치는 Figure·OnRe 같은 오프체인 발행사의 상환 능력에 달려 있다. 2026년 9월 말 이런 담보가 공급의 20.4%였고, Allez Labs는 RWA 순자산가치가 10% 떨어지는 경우를 따로 스트레스 테스트한다.",
+      "재단 — 스프레드와 청산 수수료는 재단이 받는다. 재단이 바이백을 하지 않기로 하면 KMNO 보유자는 아무 현금도 받지 못하며, 이 결정에 보유자가 투표로 개입할 장치는 공개 자료에 없다."
+    ],
+    "security": [
+      "감사 — 공식 감사 목록은 15건이다. Kamino Lend는 RX Security 2023년 7월 3일, OtterSec 2023년 9월 6일, Sec3 2025년 2월 6일에 감사했고, 형식 검증은 Certora가 2025년 5월 13일, OtterSec가 2025년 10월 6일에 끝냈다. 볼트는 OtterSec 2024년 12월 9일, Sec3 2025년 2월 6일, Offside Labs 2025년 4월 12일 감사와 Certora 2025년 6월 27일 형식 검증을 거쳤다. 깃허브 릴리스는 버전마다 Certora 감사를 받았다고 적으며 최신 정식 버전은 2026년 10월 19일의 v1.27.0이다.",
+      "퍼징·바운티 — Ackee Blockchain이 2025년 9월 22일 퍼징 보고서를 냈다. 버그 바운티는 감사 문서에 Sherlock 최대 100만 USDC로 적혀 있고, 깃허브 감사 저장소는 Immunefi로 안내해 두 자료가 다르다.",
+      "사고 이력 — 문서는 3년간 사고 없음, 부실 채권 0달러를 주장한다. 2025년 10월 10일 급락에서는 8,000건 넘는 청산으로 2,000만 달러의 담보가 압류됐고, 2026년 2월 5~6일에는 55,649건에 1,936만 달러가 압류됐으나 두 번 모두 부실 채권은 0으로 보고됐다.",
+      "자동 디레버리지 — 문서는 한 번도 발동된 적이 없다고 적지만, Allez Labs의 2025년 연간 보고서는 2025년 12월 Adrena 시장에서 약 10만 달러 규모의 첫 자동 디레버리지가 있었다고 적는다. 두 자료가 어긋난다."
+    ],
+    "body": [
+      "가장 가까운 비교 대상은 Aave다. Aave는 떼어 둔 스프레드가 DAO 재무로 가고 토큰 보유자가 투표로 그 돈의 쓰임을 정하며, 안전 모듈에 스테이킹한 토큰이 부실을 먼저 떠안는 대신 보상을 받는다. Kamino는 스프레드가 재단으로 가고 보유자 투표가 없으며, KMNO 스테이킹은 손실을 떠안지도 수익을 받지도 않고 시즌 보상의 배율만 올린다. 대신 Kamino는 시장을 격리하고 큐레이터 볼트와 RWA 전용 시장을 붙이는 쪽으로 구조를 키웠다."
+    ]
+  },
+  "usage": {
+    "lead": "예치 자산은 2025년 10월 고점의 3분의 1로 줄었고, 최근 30일 수수료 373만 달러 중 프로토콜에 남은 돈은 약 52만 달러, 보유자 몫은 0이다.",
+    "usageMetrics": [
+      {
+        "label": "예치 자산 TVL · 대출 잔액",
+        "value": "11.23억 달러 · 대출 7.71억 달러 (2026-11-28)",
+        "source": "DefiLlama · Kamino Lend",
+        "meaning": "DefiLlama의 TVL은 공급에서 대출을 뺀 순예치에 가깝다. 2025년 10월 7일 고점 33.73억 달러의 33%이고, 30일 사이 11.5% 더 줄었다."
+      },
+      {
+        "label": "공급 총액 · 부채 총액",
+        "value": "26.4억 달러 · 10.4억 달러 (2026-09-30)",
+        "source": "Allez Labs · 2026년 9월 리스크 보고",
+        "meaning": "Allez Labs는 담보와 예치를 합친 공급 기준으로 센다. 2025년 9월 말 45.1억 달러였던 공급이 1년 만에 41% 줄었다."
+      },
+      {
+        "label": "활성 주소 · 거래 수",
+        "value": "24시간 932개 주소 · 9,817건 (2026-11-28)",
+        "source": "DefiLlama · Kamino Lend",
+        "meaning": "2025년 1월 약 3.5만 개였던 월간 예치 지갑이 12월 약 9천 개로 줄었다고 연간 보고서는 적는다. 이용자 수보다 큰 포지션의 규모가 TVL을 움직인다."
+      },
+      {
+        "label": "시장 집중도",
+        "value": "SOL/BTC 마켓 43.2% · 상위 2개 시장 60.4% (2026-09-30)",
+        "source": "Allez Labs · 2026년 9월 리스크 보고",
+        "meaning": "시장이 격리돼 있어도 수수료의 바탕은 주력 시장 하나에 쏠려 있다. 9월 말 이 시장의 USDC 활용률이 95.1%까지 올랐다."
+      }
+    ],
+    "revenueMetrics": [
+      {
+        "label": "30일 수수료 · 프로토콜 매출",
+        "value": "373만 달러 · 51.9만 달러 (2026-11-28)",
+        "source": "DefiLlama · Kamino Lend",
+        "meaning": "수수료는 차입자가 낸 이자와 청산 비용 전체이고, 매출은 그중 스프레드와 청산 수수료 일부다. 매출 비중은 13.9%로 스프레드 11~20%와 맞는다(계산)."
+      },
+      {
+        "label": "30일 보유자 몫",
+        "value": "0달러 (2026-11-28)",
+        "source": "DefiLlama · Kamino Lend",
+        "meaning": "DefiLlama는 2023년 4분기부터 매 분기 토큰 보유자 순이익을 0으로 집계한다. 수수료 스위치 꺼짐, 바이백·배당·소각 없음으로 표기한다."
+      },
+      {
+        "label": "분기 매출 추이",
+        "value": "2025년 1분기 1,101만 → 2026년 3분기 190만 달러",
+        "source": "DefiLlama · KMNO 토큰 페이지",
+        "meaning": "같은 기간 총수수료는 3,569만 달러에서 1,388만 달러로 줄었다. 매출이 수수료보다 더 빨리 줄어 2026년 3분기 매출 비중은 13.7%다(계산)."
+      },
+      {
+        "label": "누적 수수료 · 누적 매출",
+        "value": "2.22억 달러 · 4,505만 달러 (2026-11-28)",
+        "source": "DefiLlama · Kamino Lend",
+        "meaning": "가동 이후 재단 쪽으로 간 돈의 상한선이다. 이 돈이 어느 지갑에 얼마나 남아 있는지는 공개되지 않았다."
+      }
+    ],
+    "valueQuestion": "Kamino Lend 사용이 늘면 KMNO 보유자에게도 수익이 돌아가나?",
+    "valueAnswer": [
+      "예치자가 먼저 받는다. 차입 이자의 80~89%가 cToken 교환비율로 예치자에게 가고, 볼트 예치자는 거기서 큐레이터 수수료를 뺀 만큼 받는다. 청산 보너스는 청산인이 가져간다.",
+      "프로토콜에 남는 것은 이자의 11~20%와 청산 수수료 일부다. 최근 30일 기준 약 52만 달러이며, 이 돈은 금고의 수수료 계정에서 수수료 수취 주소로 인출돼 재단에 귀속된다.",
+      "KMNO 보유자에게 자동으로 오는 것은 없다. 스테이킹은 시즌 보상의 배율만 올리고, 바이백은 재단이 재정 여건에 따라 검토할 수 있다는 단계다. 보유자가 받은 것은 시즌마다 재단이 나눠 준 KMNO 자체이고, 이는 수익 분배가 아니라 새 물량의 배포다."
+    ],
+    "policies": [
+      {
+        "name": "프로토콜 스프레드 11~20%",
+        "approved": "공식 문서에 자산별 요율로 게시",
+        "executed": "집행 중 — 금고마다 이자에서 떼어 수수료 계정에 적립",
+        "note": "SOL 11%, 주요 자산 15%, JLP·Altcoins 마켓 USDC 20%. 요율 변경은 시장 소유자가 금고 설정으로 바꾼다."
+      },
+      {
+        "name": "시즌 4 보상 베스팅",
+        "approved": "2025년 11월 13일 포럼 공지",
+        "executed": "집행 — 8,838만 KMNO가 15,279명에게 6개월 베스팅으로 지급 시작",
+        "note": "즉시 청구하면 10%만 받고 나머지는 포기하며, 포기분은 끝까지 기다린 사람에게 나뉜다. 선택별 인원과 총포기량은 공개되지 않았다."
+      },
+      {
+        "name": "시즌 5 보상 최대 1억 KMNO",
+        "approved": "2025년 11월 7일 포럼 공지",
+        "executed": "집행 — 3개월간 볼트 예치와 SOL·cbBTC 담보 USDC 차입에 주당 최대 648만 KMNO 이상 배정",
+        "note": "이후 시즌 6 공지는 포럼에서 찾지 못했다. 보상은 매출이 아니라 토큰 배분에서 나온다."
+      },
+      {
+        "name": "팀·임원 KMNO를 FDV 마일스톤에 연동",
+        "approved": "2026년 11월 2일 CEO 서한",
+        "executed": "선언 — 베스팅 계약 변경의 온체인 근거와 구간별 비율은 공개되지 않음",
+        "note": "FDV 10억·20억·30억·50억·100억 달러를 유지할 때 풀린다. 유지 기간의 정의가 없다."
+      },
+      {
+        "name": "재단 2년간 최소 2,000만 달러 투자",
+        "approved": "2026년 11월 2일 CEO 서한",
+        "executed": "미집행 — 집행 내역 공개 없음",
+        "note": "제품·자산·배포망 확대가 용도이며 바이백과는 별개다."
+      },
+      {
+        "name": "KMNO 바이백·소각",
+        "approved": "미승인 — 재단 재정이 허용하면 검토한다는 조건부 언급",
+        "executed": "미집행 — DefiLlama 토큰 권리 항목에 바이백·소각 없음",
+        "note": "공식 정책으로 바뀌는지가 이번 질문의 답을 바꾼다."
+      }
+    ],
+    "tokenomics": {
+      "circulating": "유통 60.07억 / 총공급 100억 KMNO, 유통률 약 60%, CoinGecko 2026년 12월 2일 기준 · 시총 1.66억 달러, FDV 2.76억 달러, 고점 0.2478달러 대비 -88.9%. 배분은 주요 이해관계자·자문 35%, 핵심 기여자 20%, 커뮤니티·그랜트 18.5%, 유동성·재무 10%, 초기 커뮤니티 7.5%, 시즌 2~5 합계 9%.",
+      "nextUnlock": "2026년 12월 30일 약 2.29억 KMNO가 주요 이해관계자·자문과 핵심 기여자 몫으로 풀린다. 유통량의 3.8%이고 Tokenomist가 0.023달러 기준으로 계산한 가치는 약 537만 달러로, 최근 30일 프로토콜 매출의 약 10배다(계산).",
+      "valuePath": "스프레드와 청산 수수료는 수수료 수취 주소를 거쳐 재단으로 가고, 보유자에게는 현금도 소각도 없다. 스테이킹은 시즌 보상 배율만 올린다.",
+      "valueCapture": "none"
+    }
+  },
+  "risks": {
+    "lead": "가장 큰 변수는 매출이 재단에 머무르는 구조 자체와, 그 매출보다 훨씬 큰 물량이 계속 풀린다는 점이다.",
+    "items": [
+      {
+        "risk": "수익 비귀속 구조 (토큰)",
+        "why": "스프레드는 재단으로 가고 보유자 투표가 없어, 재단이 바이백을 하지 않는 한 사용이 늘어도 KMNO 보유자가 받는 현금은 0이다. 재단이 수익을 제품 확대에 쓰기로 했으므로 바이백 재원은 그만큼 줄어든다.",
+        "indicator": "DefiLlama 보유자 몫 매출 / 재단의 바이백 공시 / 수수료 수취 주소의 KMNO 매입 거래"
+      },
+      {
+        "risk": "언락 물량 대비 매출 (토큰)",
+        "why": "12월 30일 한 번에 유통량의 3.8%가 풀리고, 이해관계자·기여자 몫 55%의 베스팅이 2027년까지 이어진다. 매입 재원이 없으면 새 물량을 시장이 받아야 하고 그 가격 부담은 기존 보유자가 진다.",
+        "indicator": "Tokenomist 언락 일정 / CoinGecko 유통량 변화 / FDV 마일스톤 연동 베스팅의 온체인 계약 공개 여부"
+      },
+      {
+        "risk": "관리자 권한 비공개 (보안)",
+        "why": "시장 소유자가 LTV·오라클·스프레드를 바꿀 수 있고 비상 위원회가 시장을 멈출 수 있는데, 서명자 수·임계치·대기 시간이 공개되지 않았다. 키가 탈취되거나 잘못된 설정이 들어가면 예치자가 빠져나갈 시간이 없다.",
+        "indicator": "주력 시장 계정의 lending_market_owner 주소와 그 Squads 설정 / 프로그램 업그레이드 권한 주소 / immutable 플래그 적용 여부"
+      },
+      {
+        "risk": "주력 시장 집중과 대형 포지션 (시장)",
+        "why": "SOL/BTC 마켓이 공급의 43%이고, 9월 말 dSOL 담보로 스테이블코인을 빌린 두 포지션 1.08억 달러가 담보 위험의 대부분을 차지했다. Allez Labs의 테스트에서 가격이 60% 떨어지면 부실 채권 2,420만 달러가 생기며, 이 손실은 해당 금고 예치자에게 먼저 간다.",
+        "indicator": "Allez Labs 월간 보고의 청산 거리별 노출 / SOL/BTC 마켓 USDC 활용률 / 상위 포지션 규모"
+      },
+      {
+        "risk": "RWA 담보와 큐레이터 배분 (신용)",
+        "why": "RWA 담보 5.4억 달러의 가치는 발행사의 오프체인 상환에 달려 있고, 볼트 예치자는 큐레이터의 배분을 통제하지 못한다. 발행사가 상환을 못 하면 그 시장의 예치자와 그 시장에 배분한 볼트가 손실을 나눠 지고, 보험 풀의 규모는 공개되지 않았다.",
+        "indicator": "시장별 RWA 담보 비중 / 각 볼트의 보험 풀 잔액 / Prime·OnRe 시장 활용률"
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "indicator": "DefiLlama 30일 프로토콜 매출과 보유자 몫",
+      "why": "재단이 쓸 수 있는 돈의 크기와 보유자에게 간 돈을 한 번에 보여 준다",
+      "signal": "매출이 52만 달러 아래로 더 내려가는지, 보유자 몫이 0에서 벗어나는지"
+    },
+    {
+      "indicator": "재단의 바이백·소각 공시",
+      "why": "질문의 답을 0에서 바꿀 수 있는 유일한 경로다",
+      "signal": "조건부 검토가 금액과 주기가 있는 정책으로 바뀌는지, 수수료 수취 주소에서 KMNO 매입이 보이는지"
+    },
+    {
+      "indicator": "12월 30일 언락 이후 유통량",
+      "why": "매입이 상쇄해야 할 새 물량의 크기다",
+      "signal": "유통량이 62.4억 개 안팎으로 느는지, 이해관계자 몫의 다음 일정이 FDV 연동으로 실제 바뀌는지"
+    },
+    {
+      "indicator": "주력 시장 소유자 계정의 설정 변경",
+      "why": "LTV·스프레드·오라클을 바꾸는 권한의 실체다",
+      "signal": "멀티시그 서명자·임계치가 공개되는지, immutable 플래그나 타임락이 추가되는지"
+    },
+    {
+      "indicator": "Allez Labs 월간 보고의 스트레스 테스트",
+      "why": "예치자가 손실을 볼 수 있는 가격 구간을 보여 준다",
+      "signal": "가격 30% 하락 시 부실 채권이 10만 달러를 넘어 커지는지, RWA 담보 비중이 20%를 넘어 더 오르는지"
+    }
+  ],
+  "verdict": "Kamino Lend가 떼는 11~20% 스프레드는 지금 KMNO 보유자에게 한 푼도 돌아가지 않는다. 그 돈은 금고의 수수료 계정에서 재단이 정한 수취 주소로 나가고, 보유자가 받은 것은 시즌마다 배포된 새 KMNO뿐이며 스테이킹은 그 배포의 배율만 올린다. 재단이 조건부로 언급한 바이백을 금액이 있는 정책으로 바꾸고 그 규모가 12월 30일부터 풀리는 물량에 견줄 만해지는지가 판단을 바꿀 조건이다.",
+  "terms": [
+    {
+      "term": "프로토콜 스프레드",
+      "key": "protocol-spread",
+      "aliases": [
+        "스프레드",
+        "Protocol Spread",
+        "프로토콜 테이크 레이트"
+      ],
+      "meaning": "차입자가 낸 이자 가운데 예치자에게 주지 않고 프로토콜이 떼어 두는 비율",
+      "role": "Kamino Lend에서는 SOL 11%, USDC·USDT·LST 15%, JLP·Altcoins 마켓 USDC 20%를 금고마다 떼어 수수료 계정에 쌓는다. 이 돈이 재단으로 가는 출발점이다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Fees & Interest Rates",
+          "url": "https://docs.kamino.com/products/borrow/fees.md"
+        },
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Fee Structure",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/6-fee-structure"
+        }
+      ]
+    },
+    {
+      "term": "수수료 수취 주소",
+      "key": "fee-collector",
+      "aliases": [
+        "fee collector",
+        "fee_collector",
+        "수수료 수취 계정"
+      ],
+      "meaning": "프로토콜이 모은 수수료가 최종적으로 인출되는, 전역 설정에 적힌 지갑 주소",
+      "role": "Kamino Lend의 금고별 수수료 계정에 쌓인 스프레드는 수수료 보관 계좌를 거쳐 전역 설정의 수수료 수취 주소로 인출된다. CEO 서한은 이 수익이 재단에 귀속된다고 밝혔고 주소 자체는 공개 문서에 없다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Fee Structure",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/6-fee-structure"
+        },
+        {
+          "title": "Solana Compass – Kamino CEO letter: KMNO is the only token",
+          "url": "https://solanacompass.com/news/kamino-ceo-michael-weisz-says-kmno-is-kaminos-only-token-and-commits-at-least-20m-in-first-letter-to-holders"
+        }
+      ]
+    },
+    {
+      "term": "시장 소유자",
+      "key": "lending-market-owner",
+      "aliases": [
+        "lending_market_owner",
+        "렌딩 마켓 오너",
+        "시장 소유자 계정"
+      ],
+      "meaning": "대출 시장의 위험 한도·수수료·오라클 설정을 바꿀 수 있는 관리자 계정",
+      "role": "Kamino Lend의 각 시장에는 소유자 계정이 있어 LTV·청산 기준·스프레드·오라클과 종료 비율을 바꾸고 설정을 영구 잠글 수 있다. 주력 시장 소유자의 서명자 수와 임계치는 공개되지 않았다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Lending Market",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/2.1-lending-market"
+        },
+        {
+          "title": "GitHub – klend-sdk Kamino Manager Guidelines",
+          "url": "https://github.com/Kamino-Finance/klend-sdk/blob/master/README_KAMINO_MANAGER.md"
+        }
+      ]
+    },
+    {
+      "term": "비상 위원회",
+      "key": "emergency-council",
+      "aliases": [
+        "emergency_council",
+        "Emergency Council",
+        "비상 모드"
+      ],
+      "meaning": "위급할 때 프로토콜의 거래를 제한하는 비상 모드를 켜고 끌 수 있는 권한자",
+      "role": "Kamino Lend 시장 계정의 emergency_council은 비상 모드를 켜 운영을 제한하고 가격 갱신을 멈출 수 있다. 구성원과 임계치는 공개되지 않았고, 2025년 10월과 2026년 2월 급락 때는 쓰이지 않았다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Lending Market",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/2.1-lending-market"
+        },
+        {
+          "title": "Kamino Forum – Risk Event Analysis Feb 5-6, 2026",
+          "url": "https://gov.kamino.finance/t/kamino-risk-event-analysis-feb-5-6-2026/868"
+        }
+      ]
+    },
+    {
+      "term": "큐레이터",
+      "key": "curator",
+      "aliases": [
+        "Curator",
+        "볼트 큐레이터",
+        "렌딩 볼트"
+      ],
+      "meaning": "예치자 돈을 여러 대출 금고에 나눠 넣는 전략을 정하고 수수료를 받는 운용자",
+      "role": "Kamino에서는 Gauntlet·Steakhouse·Allez 같은 큐레이터가 렌딩 볼트를 열어 USDC·PYUSD 예치금을 여러 시장 금고에 배분하고 성과·운용 수수료를 뗀다. 배분 결정에 거버넌스 절차는 없다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Curators & Fees",
+          "url": "https://docs.kamino.com/products/lending-vaults/curators.md"
+        },
+        {
+          "title": "Kamino Forum – Introducing Gauntlet as Official Vault Curators",
+          "url": "https://gov.kamino.finance/t/introducing-gauntlet-as-official-vault-curators/856"
+        }
+      ]
+    },
+    {
+      "term": "보험 풀",
+      "key": "insurance-pool",
+      "aliases": [
+        "Insurance Pool",
+        "인슈어런스 풀"
+      ],
+      "meaning": "손실이 났을 때 예치자를 보전하려고 운용자가 자기 자본을 잠가 두는 장치",
+      "role": "Kamino 렌딩 볼트에서는 큐레이터가 볼트 지분을 30일 쿨다운이 걸린 보험 풀에 넣어 둔다. 볼트에 부실이 생기면 손실이 먼저 예치자 전체에 나뉘고 그 뒤 이 풀로 보상한다. 규모는 공개되지 않았다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Insurance Pool",
+          "url": "https://docs.kamino.com/products/lending-vaults/insurance-pool.md"
+        }
+      ]
+    },
+    {
+      "term": "cToken",
+      "key": "ctoken",
+      "aliases": [
+        "c토큰",
+        "collateral token",
+        "영수증 토큰"
+      ],
+      "meaning": "대출 금고에 자산을 맡겼다는 증표로 받는 토큰. 이자가 쌓이면 1개로 돌려받는 양이 는다",
+      "role": "Kamino Lend에서 USDC를 금고에 넣으면 cToken을 받고, 스프레드를 뺀 이자가 cToken의 교환비율로 예치자에게 돌아간다. 차입자의 담보도 cToken 형태로 금고에 잡힌다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Reserves",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/2.2-reserves"
+        }
+      ]
+    },
+    {
+      "term": "eMode",
+      "key": "elevation-group",
+      "aliases": [
+        "Elevation Group",
+        "엘리베이션 그룹",
+        "E-Mode"
+      ],
+      "meaning": "가격이 함께 움직이는 자산끼리는 더 높은 비율까지 빌릴 수 있게 묶어 둔 설정",
+      "role": "Kamino에서는 JitoSOL 담보로 SOL을 빌리는 조합이 eMode로 약 90% LTV까지 허용되고, 이것이 Multiply 상품의 바탕이다. 문서는 SOL/BTC 마켓의 일부 조합에만 지원한다고 적는다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Borrow Concepts",
+          "url": "https://docs.kamino.com/products/borrow/concepts.md"
+        },
+        {
+          "title": "Kamino Docs – Markets",
+          "url": "https://docs.kamino.com/products/borrow/markets.md"
+        }
+      ]
+    },
+    {
+      "term": "Scope",
+      "key": "scope-oracle",
+      "aliases": [
+        "Scope 오라클",
+        "Scope Aggregator",
+        "스코프"
+      ],
+      "meaning": "여러 가격 제공자의 값을 모아 검증한 뒤 하나의 온체인 가격으로 내보내는 Kamino의 오라클 프로그램",
+      "role": "Kamino Lend와 볼트의 모든 금고는 Scope가 Chainlink와 Pyth를 교차 검증해 쓴 가격 계정 하나를 읽는다. 청산 판단이 이 값에 달려 있고, 설정 변경 권한자는 문서에 없다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Scope Aggregator",
+          "url": "https://docs.kamino.com/security/oracles"
+        }
+      ]
+    },
+    {
+      "term": "청산 보너스",
+      "key": "liquidation-bonus",
+      "aliases": [
+        "Liquidation Bonus",
+        "청산 인센티브"
+      ],
+      "meaning": "청산인이 부채를 대신 갚아 주는 대가로 담보를 시장가보다 싸게 가져가는 할인 폭",
+      "role": "Kamino에서는 청산 LTV를 넘은 폭만큼 보너스가 정해지고 자산별 최소·최대값 사이에 묶인다. 2025년 연평균은 0.42%였으며, 금고 설정에는 보너스 중 프로토콜이 떼는 몫을 정하는 값이 있다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Liquidations",
+          "url": "https://docs.kamino.com/products/borrow/liquidations.md"
+        },
+        {
+          "title": "Kamino Forum – Kamino Lend 2025 Year-in-Review",
+          "url": "https://gov.kamino.finance/t/kamino-lend-2025-year-in-review/866"
+        }
+      ]
+    },
+    {
+      "term": "종료 비율",
+      "key": "close-factor",
+      "aliases": [
+        "Close Factor",
+        "클로즈 팩터",
+        "부분 청산"
+      ],
+      "meaning": "한 번의 청산에서 갚을 수 있는 부채의 최대 비율",
+      "role": "Kamino Lend에서는 회당 부채의 20%까지만 청산되고, LTV가 보통 95%인 지급불능 기준을 넘으면 100%가 된다. 시장 소유자가 이 값을 바꾼다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Docs – Liquidations",
+          "url": "https://docs.kamino.com/products/borrow/liquidations.md"
+        },
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Liquidations",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/3.4-liquidations"
+        }
+      ]
+    },
+    {
+      "term": "자동 디레버리지",
+      "key": "auto-deleverage",
+      "aliases": [
+        "Auto-Deleverage",
+        "ADL",
+        "오토 디레버리지"
+      ],
+      "meaning": "청산인이 부족하거나 한도가 깨졌을 때 프로토콜이 큰 포지션을 강제로 줄이는 최후 장치",
+      "role": "Kamino Lend에서는 금고의 예치·차입 한도가 깨지면 유예 기간 뒤 LTV 기준이 매일 내려가며 포지션이 줄어든다. 문서는 발동 이력이 없다고 하지만 Allez Labs는 2025년 12월 Adrena 시장에서 첫 발동이 있었다고 적는다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "DeepWiki – Kamino-Finance/klend Liquidations",
+          "url": "https://deepwiki.com/Kamino-Finance/klend/3.4-liquidations"
+        },
+        {
+          "title": "Kamino Forum – Kamino Lend 2025 Year-in-Review",
+          "url": "https://gov.kamino.finance/t/kamino-lend-2025-year-in-review/866"
+        }
+      ]
+    },
+    {
+      "term": "스테이킹 부스트",
+      "key": "staking-boost",
+      "aliases": [
+        "Staking Boost",
+        "부스트"
+      ],
+      "meaning": "토큰을 스테이킹한 사람의 보상 지급률을 올려 주는 배율",
+      "role": "Kamino에서는 KMNO를 스테이킹하면 부스트가 기본 3%에서 하루 0.1%씩 오르고, 스테이킹한 1 KMNO가 포지션 1달러를 보장한다. 프로토콜 수익이 아니라 시즌 보상의 배율만 바뀐다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Forum – Introducing: Kamino Season 5",
+          "url": "https://gov.kamino.finance/t/introducing-kamino-season-5/854"
+        }
+      ]
+    },
+    {
+      "term": "시즌",
+      "key": "rewards-season",
+      "aliases": [
+        "Season",
+        "시즌 보상",
+        "시즌 4",
+        "시즌 5"
+      ],
+      "meaning": "정해진 기간 동안 사용 실적에 따라 토큰을 나눠 주는 보상 프로그램의 회차",
+      "role": "Kamino는 시즌 4에서 8,838만 KMNO를 15,279명에게 6개월 베스팅으로 나눴고, 시즌 5는 최대 1억 KMNO를 볼트 예치와 USDC 차입에 배정했다. 보유자가 받은 KMNO는 이 배포에서 나온 것이다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Kamino Forum – Kamino: Season 4 Vesting & Retrospective",
+          "url": "https://gov.kamino.finance/t/kamino-season-4-vesting-retrospective/857"
+        },
+        {
+          "title": "Kamino Forum – Introducing: Kamino Season 5",
+          "url": "https://gov.kamino.finance/t/introducing-kamino-season-5/854"
+        }
+      ]
+    },
+    {
+      "term": "멀티시그",
+      "key": "multisig",
+      "aliases": [
+        "Squads 멀티시그",
+        "다중 서명",
+        "Multisig"
+      ],
+      "meaning": "정해진 수 이상의 서명자가 승인해야 실행되는 지갑",
+      "role": "Kamino 문서는 시장과 볼트의 소유권을 Squads 멀티시그로 옮기라고 안내한다. 주력 시장 소유자와 재단 지갑의 서명자 수·임계치는 공개되지 않았다.",
+      "inline": false,
+      "sources": [
+        {
+          "title": "GitHub – klend-sdk Kamino Manager Guidelines",
+          "url": "https://github.com/Kamino-Finance/klend-sdk/blob/master/README_KAMINO_MANAGER.md"
+        },
+        {
+          "title": "yieldwire – Kamino Lend Security Review",
+          "url": "https://yieldwire.xyz/blog/kamino-lend-security-review"
+        }
+      ]
+    },
+    {
+      "term": "LTV",
+      "key": "ltv",
+      "aliases": [
+        "담보 대비 부채 비율",
+        "Loan-to-Value"
+      ],
+      "meaning": "담보 가치에 대한 부채 가치의 비율. 이 값이 청산 기준을 넘으면 청산된다",
+      "inline": false
+    },
+    {
+      "term": "활용률",
+      "key": "utilization",
+      "aliases": [
+        "Utilization",
+        "이용률"
+      ],
+      "meaning": "금고에 예치된 자산 중 빌려 나간 비율. 높을수록 금리가 오르고 출금이 어려워진다",
+      "inline": false
+    },
+    {
+      "term": "TVL",
+      "key": "tvl",
+      "aliases": [
+        "예치 자산"
+      ],
+      "meaning": "프로토콜 계약에 맡겨진 자산의 총가치",
+      "inline": false
+    },
+    {
+      "term": "FDV",
+      "key": "fdv",
+      "aliases": [
+        "완전 희석 시가총액"
+      ],
+      "meaning": "총공급 전체가 지금 가격으로 유통된다고 가정한 시가총액",
+      "inline": false
+    },
+    {
+      "term": "LST",
+      "key": "liquid-staking-token",
+      "aliases": [
+        "유동 스테이킹 토큰",
+        "JitoSOL"
+      ],
+      "meaning": "스테이킹한 자산을 대신해 받는, 거래할 수 있는 토큰",
+      "inline": false
+    }
+  ],
+  "openItems": [
+    {
+      "item": "수수료 수취 주소와 재단이 지금까지 인출한 스프레드 누계",
+      "status": "온체인 확인 대기",
+      "tried": "공식 문서의 수수료·보안 페이지, DeepWiki의 klend 수수료 구조, CEO 서한 보도를 확인했다. 주소와 인출 내역은 어디에도 없다.",
+      "howToVerify": "프로그램 KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD의 GlobalConfig 계정에서 fee_collector 값을 읽고, withdraw_protocol_fees 명령의 기록을 합산한다.",
+      "matters": "누적 매출 4,505만 달러가 실제로 어디에 얼마나 남아 있는지가 바이백 여력이다."
+    },
+    {
+      "item": "주력 시장 소유자 멀티시그의 서명자 수·임계치와 프로그램 업그레이드 권한",
+      "status": "온체인 확인 대기",
+      "tried": "공식 보안 문서, Kamino Manager 안내, yieldwire 보안 리뷰를 확인했다. Squads 사용 권장만 있고 수치는 없다. 프로그램 주소 문서 페이지는 이번 실행에서 열지 못했다.",
+      "howToVerify": "주력 시장 계정 7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF의 lending_market_owner 주소를 읽어 Squads에서 멤버와 threshold를 확인하고, KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD의 upgrade authority를 확인한다.",
+      "matters": "11억 달러 예치금의 한도와 오라클을 바꾸는 권한의 실체다."
+    },
+    {
+      "item": "렌딩 볼트 수수료 중 Kamino 몫과 큐레이터별 요율",
+      "status": "미공시",
+      "tried": "공식 문서의 Curators & Fees 페이지와 Gauntlet 큐레이터 공지를 확인했다. 수수료 종류와 수취인은 있지만 요율과 Kamino 배분은 없다. DefiLlama 분기 집계에는 볼트 수수료 항목이 따로 있다.",
+      "howToVerify": "각 볼트 계정의 performance_fee_bps·management_fee_bps 값과 Kamino 재단 쪽 수취 설정을 읽거나, 큐레이터 계약 조건 문서를 요청한다."
+    },
+    {
+      "item": "CEO·팀 KMNO의 FDV 마일스톤별 해제 비율과 유지 기간 정의",
+      "status": "접근 실패",
+      "tried": "서한 원문이 있는 kamino.com 블로그와 공식 KMNO 문서 페이지는 이번 실행에서 열지 못했다. Solana Compass·TokenPost·Crypto Briefing 보도에는 구간만 있고 비율이 없다.",
+      "howToVerify": "kamino.com/blog/one-kamino-one-kmno 원문과 docs.kamino.com/kmno 페이지의 베스팅 표를 확인하고, 베스팅 계약 주소가 있으면 잠금 일정을 읽는다.",
+      "matters": "12월 30일 이후 이해관계자 물량이 실제로 줄어드는지 결정한다."
+    },
+    {
+      "item": "주요 볼트의 보험 풀 잔액",
+      "status": "온체인 확인 대기",
+      "tried": "공식 문서의 Insurance Pool 페이지와 Allez Labs 9월 보고를 확인했다. 문서는 온체인에서 볼 수 있다고만 적고 수치는 없다.",
+      "howToVerify": "Ethena PYUSD Prime·Sentora PYUSD 등 상위 볼트 계정에 연결된 보험 풀 계정의 잠긴 지분 수량을 읽는다.",
+      "matters": "볼트 예치자가 부실 때 보전받을 수 있는 상한이다."
+    },
+    {
+      "item": "청산 보너스 중 프로토콜이 떼는 비율의 실제 값",
+      "status": "온체인 확인 대기",
+      "tried": "공식 청산 문서와 DeepWiki 수수료 구조를 확인했다. protocol_liquidation_fee_pct 필드만 있고 값은 없다.",
+      "howToVerify": "주력 시장의 SOL·USDC 금고 계정에서 config.protocol_liquidation_fee_pct 값을 읽는다."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinGecko – Kamino (KMNO)",
+      "url": "https://www.coingecko.com/en/coins/kamino",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "DefiLlama – Kamino Lend (페이지 기준일 2026-11-28)",
+      "url": "https://defillama.com/protocol/kamino-lend",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "DefiLlama – KMNO 토큰 권리·분기 손익",
+      "url": "https://defillama.com/token/KMNO",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Tokenomist – Kamino (KMNO) 언락 일정",
+      "url": "https://tokenomist.ai/kamino",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Fees & Interest Rates",
+      "url": "https://docs.kamino.com/products/borrow/fees.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Liquidations",
+      "url": "https://docs.kamino.com/products/borrow/liquidations.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Borrow Concepts",
+      "url": "https://docs.kamino.com/products/borrow/concepts.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Markets",
+      "url": "https://docs.kamino.com/products/borrow/markets.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Lending Vaults: How It Works",
+      "url": "https://docs.kamino.com/products/lending-vaults/how-it-works.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Curators & Fees",
+      "url": "https://docs.kamino.com/products/lending-vaults/curators.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Insurance Pool",
+      "url": "https://docs.kamino.com/products/lending-vaults/insurance-pool.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Security",
+      "url": "https://docs.kamino.com/security.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Security Audits",
+      "url": "https://docs.kamino.com/security/audits.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Docs – Scope Aggregator",
+      "url": "https://docs.kamino.com/security/oracles",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "DeepWiki – Kamino-Finance/klend (Lending Market · Reserves · Liquidations · Fee Structure)",
+      "url": "https://deepwiki.com/Kamino-Finance/klend",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "GitHub – Kamino-Finance/klend Releases (v1.26.0–v1.28.0)",
+      "url": "https://github.com/Kamino-Finance/klend/releases",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "GitHub – klend-sdk Kamino Manager Guidelines",
+      "url": "https://github.com/Kamino-Finance/klend-sdk/blob/master/README_KAMINO_MANAGER.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "GitHub – Kamino-Finance/audits",
+      "url": "https://github.com/Kamino-Finance/audits",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Kamino Lend Monthly Risk Insights, September 2026 (Allez Labs, 2026-10-06)",
+      "url": "https://gov.kamino.finance/t/kamino-lend-monthly-risk-insights-september-2026/893",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Kamino Lend 2025 Year-in-Review (Allez Labs, 2026-02-03)",
+      "url": "https://gov.kamino.finance/t/kamino-lend-2025-year-in-review/866",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Kamino Risk Event Analysis: Feb 5-6, 2026 (Allez Labs, 2026-02-09)",
+      "url": "https://gov.kamino.finance/t/kamino-risk-event-analysis-feb-5-6-2026/868",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Kamino Lend, Risk Event Analysis: 10th of October 2025 (Allez Labs, 2025-10-11)",
+      "url": "https://gov.kamino.finance/t/kamino-lend-risk-event-analysis-10th-of-october-2025/847/1",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Introducing: Kamino Season 5 (2025-11-07)",
+      "url": "https://gov.kamino.finance/t/introducing-kamino-season-5/854",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Kamino: Season 4 Vesting & Retrospective (2025-11-13)",
+      "url": "https://gov.kamino.finance/t/kamino-season-4-vesting-retrospective/857",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Introducing Gauntlet as Official Vault Curators (2025-11-11)",
+      "url": "https://gov.kamino.finance/t/introducing-gauntlet-as-official-vault-curators/856",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – Kamino: The Next Chapter (2025-12-12)",
+      "url": "https://gov.kamino.finance/t/kamino-the-next-chapter/864",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Kamino Forum – 최근 글 목록",
+      "url": "https://gov.kamino.finance/latest",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Solana Compass – Kamino CEO Michael Weisz says KMNO is Kamino's only token, commits at least $20M (서한 2026-11-02)",
+      "url": "https://solanacompass.com/news/kamino-ceo-michael-weisz-says-kmno-is-kaminos-only-token-and-commits-at-least-20m-in-first-letter-to-holders",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Crypto Briefing – Kamino CEO Michael Weisz lays out the case for the KMNO token (2026-11-03)",
+      "url": "https://cryptobriefing.com/kamino-ceo-weisz-kmno-token-vision/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "TokenPost – Kamino Ties Most Team KMNO Unlocks to $1B-$10B FDV Milestones (2026-11-02)",
+      "url": "https://www.tokenpost.com/news/business/47253",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Solana Compass – Kamino unveils Omni, Kamino ONE and new app (Breakpoint 2026-11-16)",
+      "url": "https://solanacompass.com/news/kamino-unveils-omni-a-platform-for-tokenized-onchain-portfolios-with-pilots-targeted-for-q1-2027",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "yieldwire – Kamino Lend Security Review (2026-07-24)",
+      "url": "https://yieldwire.xyz/blog/kamino-lend-security-review",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "블록미디어 – 업비트, 카미노파이낸스 원화 마켓 신규 상장 (2026-08-07)",
+      "url": "https://www.blockmedia.co.kr/archives/1125209",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "CoinChapter – Kamino Finance KMNO lists on Bithumb (2025-09-19)",
+      "url": "https://coinchapter.com/kamino-finance-kmno-lists-on-bithumb-price-pops-then-cools-below-0-10/",
+      "accessed": "2026-12-02"
+    }
+  ]
+}
