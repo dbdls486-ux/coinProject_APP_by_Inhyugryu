@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:59:09+09:00",
+  "updatedAt": "2026-12-02T08:47:25+09:00",
   "sources": [
     {
       "id": "tiger",
@@ -7,9 +7,9 @@
       "home": "https://reports.tiger-research.com/s/korean/archive",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-01",
-      "note": "한국어 아카이브 12건 정상 읽음(11/24 이후 신규 없음). 검색으로 과거 글 1건 추가(상세 확인, 2025-12-26).",
-      "count": 62
+      "lastOk": "2026-12-02",
+      "note": "아카이브 목록은 승인 미응답(PROVENANCE_REQUIRED)으로 미조회. 도메인 검색 + 상세 1건 열어 12/1 보험업 토큰화 글 추가.",
+      "count": 63
     },
     {
       "id": "xangle",
@@ -17,19 +17,19 @@
       "home": "https://xangle.io/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-01",
-      "note": "목록·sitemap은 차단. 저자 페이지(쟁글 리서치팀) 1페이지 + 상세 5건 열어 Weekly Xangle 과거분 5건 추가. 11/27 이후 신규 글 없음(관련 리서치 최고 id 2603).",
-      "count": 99
+      "lastOk": "2026-12-02",
+      "note": "목록·2603 상세는 승인 미응답으로 미조회. 도메인 검색 + 상세 4건 열어 과거 쟁글 오리지널 4건 추가(2412·2304·2171·1803). 11/27 이후 신규 글은 확인 못 함.",
+      "count": 103
     },
     {
       "id": "despread",
       "name": "디스프레드 리서치",
       "home": "https://research.despread.io/ko/",
       "method": "page",
-      "status": "stale",
-      "lastOk": "2026-11-20",
-      "note": "/ko/ 는 robots 조회 실패(ROBOTS_UNREACHABLE)로 차단. 검색 결과는 모두 기수록.",
-      "count": 21
+      "status": "ok",
+      "lastOk": "2026-12-02",
+      "note": "/ko/ 목록·태그 페이지는 ROBOTS_UNREACHABLE. 검색 결과 상세 2건(story·di-03) 열어 추가, 본문 한국어 확인. 2건은 같은 오류로 미확인.",
+      "count": 23
     },
     {
       "id": "fourpillars",
@@ -37,9 +37,9 @@
       "home": "https://research.4pillars.io/ko/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-01",
-      "note": "/ko/research 목록 1~2페이지 정상 읽음. 12/1 FP Weekly 49 1건 추가(글 열어 확인). /ko/data/ 데이터 코멘트는 대상 외.",
-      "count": 101
+      "lastOk": "2026-12-02",
+      "note": "/ko/research 목록은 승인 미응답으로 미조회. 도메인 검색 + 상세 5건 열어 과거 글 5건 추가(날짜·리드 확인).",
+      "count": 106
     },
     {
       "id": "digitalx",
@@ -57,8 +57,8 @@
       "home": "https://hashedopenresearch.com/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-01",
-      "note": "/research 목록 정상 읽음(한국어 31건), 11~12월 신규 보고서 없음. 미수집 과거 한국어 글 9건은 상세 승인 미응답(PROVENANCE_REQUIRED)으로 날짜 확인 불가해 보류.",
+      "lastOk": "2026-12-02",
+      "note": "/research 목록 정상 읽음(67건, 한국어 31건), 신규 보고서 없음. 미수집 과거 한국어 9건은 상세 승인 미응답으로 날짜 확인 불가해 보류.",
       "count": 22
     },
     {
@@ -66,10 +66,10 @@
       "name": "업비트 투자자보호센터",
       "home": "https://upbitcare.com/academy/research",
       "method": "page",
-      "status": "stale",
-      "lastOk": "2026-11-24",
-      "note": "조사·연구 목록은 클라이언트 렌더링으로 비어 있음. 검색에서 1090 이후 신규 조사·연구 글 없음.",
-      "count": 18
+      "status": "ok",
+      "lastOk": "2026-12-02",
+      "note": "1090 상세는 승인 미응답으로 이전·다음 링크 미확인. 검색 결과 상세 5건 열어 조사·연구 3건 추가(721·901·902), 교육성 글(903 DCA)과 해외 보고서 요약(632)은 제외.",
+      "count": 21
     },
     {
       "id": "kcmi",
@@ -77,9 +77,9 @@
       "home": "https://www.kcmi.re.kr/report/report_list",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-01",
-      "note": "발간물 목록(11/23 OPINION)과 토큰화 검색 결과 읽음. 디지털자산 관련 신규 보고서 없음(모두 기수록). 11/12 토큰증권의 미래 심포지엄은 세미나라 대상 외.",
-      "count": 32
+      "lastOk": "2026-12-02",
+      "note": "보고서·발간물 목록은 승인 미응답으로 미조회. 검색 결과 상세 1건 열어 2022 ICO·STO 이슈보고서 추가.",
+      "count": 33
     },
     {
       "id": "kif",
@@ -98,7 +98,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "list.do 미조회, 검색 결과 12건은 모두 기수록(이슈해설 영상·지급결제보고서는 대상 외). 신규 후보 없음.",
+      "note": "list.do 미조회. 검색 결과는 기수록분이거나 국외사무소 현지정보(첨부만 있어 요약·날짜 미확인)라 신규 없음.",
       "count": 12
     },
     {
@@ -106,9 +106,9 @@
       "name": "증권사 리서치",
       "home": "https://consensus.hankyung.com/analysis/list?search_text=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0",
       "method": "pdf",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-12-01",
-      "note": "한경컨센서스 미조회. 검색 결과의 미래에셋 디지털자산 Bi-weekly PDF 2건은 기수록, 키움 갤럭시 디지털(GLXY) 분석 1건 추가(원문 PDF 확인). 키움 12월 Monthly는 검색에 미노출.",
+      "note": "한경컨센서스·iM증권 목록은 승인 미응답, 삼성 12/1 Weekly PDF는 client_error. 미래에셋 2141838은 CES 참관기라 대상 외. 신규 없음.",
       "count": 64
     }
   ],
@@ -121,6 +121,16 @@
       "publishedAt": "2026-12-01",
       "summary": "지난주 주요 소식을 살펴봅니다.",
       "collectedAt": "2026-12-01T08:59:09+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "tiger:why-insurers-are-keeping-their-kor",
+      "source": "tiger",
+      "title": "왜 유독 보험업은 토큰화 시장과 거리가 멀까?",
+      "url": "https://reports.tiger-research.com/p/why-insurers-are-keeping-their-kor",
+      "publishedAt": "2026-12-01",
+      "summary": "글로벌 자산 토큰화 시장의 성장을 주도하는 주체는 대부분 주요 글로벌 은행과 증권사들이다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     },
     {
@@ -3174,6 +3184,16 @@
       "lang": "ko"
     },
     {
+      "id": "fourpillars:hype-purr-pypd-anatomy-of-39-points",
+      "source": "fourpillars",
+      "title": "HYPE, PURR, HYPD: 같은 HYPE DAT여도 가격 퍼포먼스가 차이나는 이유",
+      "url": "https://research.4pillars.io/ko/research/hype-purr-pypd-anatomy-of-39-points",
+      "publishedAt": "2026-03-10",
+      "summary": "HYPD와 PURR 둘 다 HYPE DAT임에도 주가 수익률이 최근 3개월 동안 39포인트 벌어졌다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "kcmi:pub-6727",
       "source": "kcmi",
       "title": "엔화 스테이블코인의 제도화와 지급결제 시장의 전환",
@@ -3389,6 +3409,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2412",
+      "source": "xangle",
+      "title": "폴리곤, 금융의 기본 레일이 되다",
+      "url": "https://xangle.io/research/detail/2412",
+      "publishedAt": "2026-02-02",
+      "summary": "크립토는 전통 금융을 대체하고자 하는 내러티브에서 출발했지만, 현재 크립토와 전통 금융에 들어간 자본의 크기를 비교하면 여전히 전통 금융의 영향력은 압도적이다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "kif:358633",
       "source": "kif",
       "title": "지급결제수단으로서의 스테이블코인 활용 동향 및 시사점",
@@ -3572,6 +3602,16 @@
       "lang": "ko"
     },
     {
+      "id": "fourpillars:where-you-at-x402",
+      "source": "fourpillars",
+      "title": "x402는 지금 어디에 서 있는가",
+      "url": "https://research.4pillars.io/ko/research/where-you-at-x402",
+      "publishedAt": "2026-01-13",
+      "summary": "단순 토큰 발행에서 에이전트 자율 경제로. 트랜잭션의 질적 변화와 베이스와 솔라나의 경쟁이 돋보이는 지금, x402가 그리는 2026년 크립토의 핵심은 결국 'A2A 결제'다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "xangle:2402",
       "source": "xangle",
       "title": "ETHGas, 이더리움을 실시간으로 만들다",
@@ -3695,6 +3735,26 @@
       "summary": "포필러스 스티브의 2026년도 관점에 대해 소개합니다.",
       "collectedAt": "2026-11-29T09:04:24+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:zeroos-the-layer-zero-for-verifiable-computing-era",
+      "source": "fourpillars",
+      "title": "ZeroOS: 검증 가능한 컴퓨팅 시대를 위한 \"레이어 제로\"",
+      "url": "https://research.4pillars.io/ko/research/zeroos-the-layer-zero-for-verifiable-computing-era",
+      "publishedAt": "2025-12-12",
+      "summary": "레이어제로가 최근 발표한 ZeroOS의 구조와 의의에 대해 알아봅니다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:2026-outlook-restructuring-jays-perspective",
+      "source": "fourpillars",
+      "title": "2026 Outlook: Restructuring - 제이의 관점",
+      "url": "https://research.4pillars.io/ko/research/2026-outlook-restructuring-jays-perspective",
+      "publishedAt": "2025-12-12",
+      "summary": "포필러스 제이의 2026년도 관점에 대해 소개합니다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     },
     {
@@ -4327,6 +4387,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2304",
+      "source": "xangle",
+      "title": "폴리곤(POL)의 반격이 시작됐다",
+      "url": "https://xangle.io/research/detail/2304",
+      "publishedAt": "2025-09-10",
+      "summary": "폴리곤(Polygon)은 2022~2023년 ‘매스 어돕션(Mass Adoption)’과 엔터프라이즈 확장을 전면에 내세우며 투자자들의 관심을 끌었다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "kif:352762",
       "source": "kif",
       "title": "스테이블코인 제도화에 따른 규제 이슈",
@@ -4906,6 +4976,15 @@
       "lang": "ko"
     },
     {
+      "id": "despread:story",
+      "source": "despread",
+      "title": "당신이 알아야 할 스토리의 모든 것",
+      "url": "https://research.despread.io/ko/story/",
+      "publishedAt": "2025-02-25",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "despread:report-story",
       "source": "despread",
       "title": "스토리 (Story) — IP를 다시 위대하게",
@@ -4964,6 +5043,16 @@
       "publishedAt": "2025-02-17",
       "summary": "알로라의 구조와 비전을 중심으로",
       "collectedAt": "2026-11-11T09:09:30+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2171",
+      "source": "xangle",
+      "title": "소폰(Sophon), AI와 엔터테인먼트를 위한 차세대 컨슈머 L2",
+      "url": "https://xangle.io/research/detail/2171",
+      "publishedAt": "2025-02-17",
+      "summary": "지난 몇 년간 블록체인 업계는 확장성과 보안성을 동시에 만족하는 인프라를 구축하는 데 몰두했다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     },
     {
@@ -5047,6 +5136,16 @@
       "summary": "예금토큰은 은행예금에 디지털 지급결제 수단이 내재화됨으로써 그 자체로 준화폐적 기능을 수행하게 되며, 향후 지급결제 분야에 혁신적 영향을 미칠 것으로 예상됨. 트럼프 정부는 CBDC 도입에 부정적이나 이는 주로 범용 CBDC와 관련되어 있으며, 우리나라는 글로벌 추세에 맞추어 예금토큰 실험을 진행하고 규제체제도 정비하는 등 예금토큰 도입을 준비할 필요가 있음.",
       "collectedAt": "2026-11-11T10:00:00+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:solana-s-ai-surge-begins-hackathon-highlights",
+      "source": "fourpillars",
+      "title": "솔라나 AI 혁신의 시작: 해커톤 하이라이트",
+      "url": "https://research.4pillars.io/ko/research/solana-s-ai-surge-begins-hackathon-highlights",
+      "publishedAt": "2025-01-10",
+      "summary": "이 아티클에서는 지난 12월에 개최된 솔라나 AI 해커톤을 간략히 소개하며, 각 트랙에서 주목할 만한 프로젝트들을 살펴봅니다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     },
     {
@@ -5249,6 +5348,26 @@
       "summary": "RWA는 본래 ‘현실세계자산(Real World Assets)’을 의미하지만, ‘자산의 토큰화’ 또는 ‘토큰화한 온체인 상의 자산’으로 통용되곤 한다. RWA는 자산을 디지털 형태로 표현할 뿐만 아니라, 그 자산의 권리와 소유권을 관리하고 이전할 수 있는 방식을 혁신할 수 있다. 또한 상호운용성, 발행 및 거래 비용 절감, 분할 소유, 24시간 거래 등의 이점이 있기 때문에 금융 기관은 운영 효율성과 유동성을 높이는 한편, 혁신적인 사용 사례를 통해 새로운 수익 기회를 창출할 수 있다. 이에 본 리포트에서는 현재 RWA 도입 현황과",
       "collectedAt": "2026-11-11T09:55:00+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "upbitcare:901",
+      "source": "upbitcare",
+      "title": "[캐디] 240812 2024년 상반기는 어떤 섹터가 가장 많이 상승했을까?",
+      "url": "https://m.upbitcare.com/academy/research/901",
+      "publishedAt": "2024-08-12",
+      "summary": "갈수록 복잡해지는 디지털 자산 생태계를 파악하기 위해서는 세분화된 프레임워크가 필요하다. 이에 업비트 디지털 자산 분류체계는 디지털 자산 시장을 크게 대분류 5개, 중분류 15개, 소분류 31개로 분류했다. 15개의 중분류 중 2024년 상반기 가장 높은 상승률을 기록한 섹터는 이더리움을 중심으로 한 '모듈러 블록체인' 섹터였으며, 비트코인을 중심으로 한 지급결제 인프라가 그 뒤를 이었다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "upbitcare:902",
+      "source": "upbitcare",
+      "title": "[인뎁스] 섹터를 알아야 디지털 자산 시장이 보인다",
+      "url": "https://upbitcare.com/academy/research/902",
+      "publishedAt": "2024-08-12",
+      "summary": "UBMI로 본 디지털 자산 시장은 2017년 대비 2024년 7년만에 약 14배 성장을 이루어내었다. 그동안 많은 사건 사고가 있었음에도 불구하고, 제도적 보완과 기술적 발전이 맞물리며 하방 리스크에 대한 대응력이 강화되었으며, 미국 SEC의 비트코인 현물 ETF 승인으로 제도권 금융에 편입되는 등 새로운 헷지 수단으로 자리매김 하고있다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     },
     {
@@ -5467,6 +5586,26 @@
       "summary": "최근 BIS에서는 스테이블코인 68종을 준거자산의 유형에 따라 4가지로 분류한 후 유형별 발행?유통 현황 및 가치 안정성(stability) 관련 시계열 데이터를 분석하였음. 스테이블코인은 일반적인 가상자산에 비해 변동성이 낮은 것으로 나타났지만 준거자산의 가치변동성에 일치되는 스테이블코인은 없으며, 사용자가 보유한 스테이블코인에 대해 즉시 상환을 보장하는 사례도 없는 것으로 나타남. 이에 따라 스테이블코인이 안정적인 가치저장 수단 및 실물경제에서의 신뢰성 있는 교환수단으로 이용되기에는 미흡한 것으로 평가됨. 가상자산의 높은 가격변",
       "collectedAt": "2026-11-11T10:00:00+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "upbitcare:721",
+      "source": "upbitcare",
+      "title": "[커넥팅랩] 가상자산이용자보호법 시행령 발표 이후 무엇이 바뀌게 될까?",
+      "url": "https://m.upbitcare.com/academy/research/721",
+      "publishedAt": "2024-01-29",
+      "summary": "금융당국의 가상자산이용자보호법 시행령 & 감독규정 발표 금융위원회는 지난 23년 12월에 「가상자산이용자보호법 시행령 및 감독규정」에 대한 입법예고를 실시하였습니다. 이는 같은 해 6월에 제정된 '가상자산이용자보호법'의 후속 조치로, 법률에서 상세하게 기술하지 않고 하위규정으로 위임한 세부 내용을 규정하기 위함입니다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:1803",
+      "source": "xangle",
+      "title": "2024년, 이제는 ZK Stack과 L3에 주목하자",
+      "url": "https://xangle.io/research/detail/1803",
+      "publishedAt": "2024-01-18",
+      "summary": "2023년 암호화폐 시장의 주요 골자는 L2 생태계를 둘러싼 혁신에 있다는 것에 모두가 공감할 것이다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     },
     {
@@ -6192,6 +6331,16 @@
       "lang": "ko"
     },
     {
+      "id": "kcmi:report-1495",
+      "source": "kcmi",
+      "title": "국내 ICO 시장과 STO 시장의 당면 과제와 발전 방향",
+      "url": "https://www.kcmi.re.kr/report/report_view?report_no=1495",
+      "publishedAt": "2022-07-28",
+      "summary": "전 세계적으로 급속히 진행되는 자산시장의 디지털화에 대응하여, 우리나라는 디지털자산산업의 국제적 경쟁력을 높임과 동시에 디지털자산시장의 투자자 신뢰성을 확보해야 하는 이중 과제를 안고 있다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "digitalx:28",
       "source": "digitalx",
       "title": "크립토 게임에 대한 낙관론과 비관론",
@@ -6482,6 +6631,15 @@
       "summary": "키움증권 · 음악 산업의 지속적인 성장이 기대되는 가운데, 국내는 음악 조각투자 플랫폼 뮤직카우 존재.",
       "collectedAt": "2026-11-30T09:11:09+09:00",
       "pdf": true,
+      "lang": "ko"
+    },
+    {
+      "id": "despread:di-03",
+      "source": "despread",
+      "title": "DI - 03: 한국 크립토 커뮤니티",
+      "url": "https://research.despread.io/ko/di-03/",
+      "summary": "크립토 프로젝트의 커뮤니티는 단순히 사용자나 투자자들의 집합이 아닌, 프로젝트의 성패를 좌우하는 핵심 요소로 자리 잡았습니다.",
+      "collectedAt": "2026-12-02T08:47:25+09:00",
       "lang": "ko"
     }
   ]
