@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:06Z",
+ "updatedAt": "2026-12-02T11:06Z",
  "today": "2026-12-02",
  "startedAt": "2026-11-11",
  "initialCash": 10000.0,
@@ -8,7 +8,7 @@
  "returnPct": 0.0,
  "mdd": 0.0,
  "exposure": 0.0,
- "btcReturnPct": -0.19420057236966437,
+ "btcReturnPct": -0.19274764437484815,
  "playbookAsof": "2026-11-11",
  "market": {
   "date": "2026-12-01",
