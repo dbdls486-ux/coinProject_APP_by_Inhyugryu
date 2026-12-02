@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:47:25+09:00",
+  "updatedAt": "2026-12-03T08:42:45+09:00",
   "sources": [
     {
       "id": "tiger",
@@ -7,9 +7,9 @@
       "home": "https://reports.tiger-research.com/s/korean/archive",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-02",
-      "note": "아카이브 목록은 승인 미응답(PROVENANCE_REQUIRED)으로 미조회. 도메인 검색 + 상세 1건 열어 12/1 보험업 토큰화 글 추가.",
-      "count": 63
+      "lastOk": "2026-12-03",
+      "note": "아카이브·피드는 승인 미응답(PROVENANCE_REQUIRED)으로 미조회. 도메인 검색으로 과거 1건(7/2 RWA 국외 토큰화) 확인 후 추가. 12/1 이후 신규 글은 검색에 없음.",
+      "count": 64
     },
     {
       "id": "xangle",
@@ -17,18 +17,18 @@
       "home": "https://xangle.io/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-02",
-      "note": "목록·2603 상세는 승인 미응답으로 미조회. 도메인 검색 + 상세 4건 열어 과거 쟁글 오리지널 4건 추가(2412·2304·2171·1803). 11/27 이후 신규 글은 확인 못 함.",
-      "count": 103
+      "lastOk": "2026-12-03",
+      "note": "/research 목록은 승인 미응답. 저자 페이지(/research/author/46) 1쪽 20건은 전부 기수록. 검색으로 과거 Weekly 3건(2452·2465·2376) 상세 확인 후 추가. 11/27 이후 신규 글은 확인 못 함.",
+      "count": 106
     },
     {
       "id": "despread",
       "name": "디스프레드 리서치",
       "home": "https://research.despread.io/ko/",
       "method": "page",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-12-02",
-      "note": "/ko/ 목록·태그 페이지는 ROBOTS_UNREACHABLE. 검색 결과 상세 2건(story·di-03) 열어 추가, 본문 한국어 확인. 2건은 같은 오류로 미확인.",
+      "note": "/ko/ 목록은 승인 미응답, 검색 결과 상세(market-commentary-12-21)는 ROBOTS_UNREACHABLE. 신규 없음, 기존 항목 유지.",
       "count": 23
     },
     {
@@ -37,9 +37,9 @@
       "home": "https://research.4pillars.io/ko/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-02",
-      "note": "/ko/research 목록은 승인 미응답으로 미조회. 도메인 검색 + 상세 5건 열어 과거 글 5건 추가(날짜·리드 확인).",
-      "count": 106
+      "lastOk": "2026-12-03",
+      "note": "/ko/research 목록 1쪽 12건 정상 읽음. 12/1~12/2 신규 3건(XRPL·거래유의·ASA News #37)과 검색으로 찾은 과거 2건(라이도 CM V2·캡 리뷰) 상세 확인 후 추가. /ko/data/content 글은 대상 외.",
+      "count": 111
     },
     {
       "id": "digitalx",
@@ -57,8 +57,8 @@
       "home": "https://hashedopenresearch.com/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-02",
-      "note": "/research 목록 정상 읽음(67건, 한국어 31건), 신규 보고서 없음. 미수집 과거 한국어 9건은 상세 승인 미응답으로 날짜 확인 불가해 보류.",
+      "lastOk": "2026-12-03",
+      "note": "/research 목록 67건 정상 읽음, 한국어 신규 없음. 미수집 과거 한국어 9건은 상세가 승인 미응답이라 날짜 확인 불가해 보류.",
       "count": 22
     },
     {
@@ -66,9 +66,9 @@
       "name": "업비트 투자자보호센터",
       "home": "https://upbitcare.com/academy/research",
       "method": "page",
-      "status": "ok",
+      "status": "stale",
       "lastOk": "2026-12-02",
-      "note": "1090 상세는 승인 미응답으로 이전·다음 링크 미확인. 검색 결과 상세 5건 열어 조사·연구 3건 추가(721·901·902), 교육성 글(903 DCA)과 해외 보고서 요약(632)은 제외.",
+      "note": "목록은 클라이언트 렌더링, 검색 결과는 전부 기수록(396)이거나 셀럽의 조언·교육 글이라 대상 외. 신규 없음.",
       "count": 21
     },
     {
@@ -77,9 +77,9 @@
       "home": "https://www.kcmi.re.kr/report/report_list",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-02",
-      "note": "보고서·발간물 목록은 승인 미응답으로 미조회. 검색 결과 상세 1건 열어 2022 ICO·STO 이슈보고서 추가.",
-      "count": 33
+      "lastOk": "2026-12-03",
+      "note": "보고서·발간물 목록은 승인 미응답. 검색 결과 상세 1건(2025-10호 Composer X) 열어 추가.",
+      "count": 34
     },
     {
       "id": "kif",
@@ -98,7 +98,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-11-28",
-      "note": "list.do 미조회. 검색 결과는 기수록분이거나 국외사무소 현지정보(첨부만 있어 요약·날짜 미확인)라 신규 없음.",
+      "note": "list.do 승인 미응답. 검색 결과는 전부 기수록분(10094188·10093370·10068651·10049812)이거나 연간 지급결제보고서라 대상 외.",
       "count": 12
     },
     {
@@ -108,11 +108,31 @@
       "method": "pdf",
       "status": "stale",
       "lastOk": "2026-12-01",
-      "note": "한경컨센서스·iM증권 목록은 승인 미응답, 삼성 12/1 Weekly PDF는 client_error. 미래에셋 2141838은 CES 참관기라 대상 외. 신규 없음.",
+      "note": "한경컨센서스 3개 검색 목록 모두 승인 미응답. 도메인 검색 결과(삼성 Weekly·iM증권·키움)는 전부 기수록. 신규 없음.",
       "count": 64
     }
   ],
   "items": [
+    {
+      "id": "fourpillars:the-agentic-economy-on-xrpl-and-t54s-contribution",
+      "source": "fourpillars",
+      "title": "XRPL의 에이전틱 경제와 t54의 역할",
+      "url": "https://research.4pillars.io/ko/research/the-agentic-economy-on-xrpl-and-t54s-contribution",
+      "publishedAt": "2026-12-02",
+      "summary": "리플의 전략적 투자를 받은 t54는 AI 에이전트가 XRP 레저(XRPL)에서 데이터와 AI 모델 이용료를 XRP 또는 RLUSD로 결제할 수 있도록 지원합니다.",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:do-trading-caution-designations-on-korean-crypto-exchanges-really-protect-traders",
+      "source": "fourpillars",
+      "title": "한국 거래소의 거래 유의 지정은 과연 거래자를 보호해 줄까?",
+      "url": "https://research.4pillars.io/ko/research/do-trading-caution-designations-on-korean-crypto-exchanges-really-protect-traders",
+      "publishedAt": "2026-12-02",
+      "summary": "업비트가 거래 유의 종목으로 지정한 자산은 거래대금이 늘고 가격 변동폭도 커지는 경향이 있습니다.",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
+      "lang": "ko"
+    },
     {
       "id": "fourpillars:asia-takes-the-stage-fp-weekly-49",
       "source": "fourpillars",
@@ -131,6 +151,16 @@
       "publishedAt": "2026-12-01",
       "summary": "글로벌 자산 토큰화 시장의 성장을 주도하는 주체는 대부분 주요 글로벌 은행과 증권사들이다.",
       "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:koreas-digital-asset-basic-act-reaches-the-national-assembly-asa-news-37",
+      "source": "fourpillars",
+      "title": "한국 디지털자산기본법, 국회에 발의 (ASA News #37)",
+      "url": "https://research.4pillars.io/ko/research/koreas-digital-asset-basic-act-reaches-the-national-assembly-asa-news-37",
+      "publishedAt": "2026-12-01",
+      "summary": "한국의 디지털자산기본법이 11월 26일 마침내 국회에 발의됐다.",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
       "lang": "ko"
     },
     {
@@ -1993,6 +2023,16 @@
       "lang": "ko"
     },
     {
+      "id": "tiger:take-rwa-tokenization-offshore-first-kor",
+      "source": "tiger",
+      "title": "RWA 토큰화 국외에서 먼저 시작하라",
+      "url": "https://reports.tiger-research.com/p/take-rwa-tokenization-offshore-first-kor",
+      "publishedAt": "2026-07-02",
+      "summary": "RWA 시장은 급성장 중이나 다수의 지역이 규제 미비라는 난관에 직면해 있어",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "brokers:kiwoom-rfBC1381",
       "source": "brokers",
       "title": "Digital Asset Monthly: 6월 비트코인, 연저점 경신",
@@ -2043,6 +2083,16 @@
       "summary": "삼성증권 · 국내 디지털 자산 인프라 구축 시작: 국내에서도 증권사와 은행들이 스테이블코인와 토큰 증권을 기존 금융 시스템에 접목시키기 위한 준비를 본격화하고 있습니다.",
       "collectedAt": "2026-11-10T02:30:00+09:00",
       "pdf": true,
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:a-six-month-review-of-cap-from-stablecoin-to-credit-market",
+      "source": "fourpillars",
+      "title": "캡 6개월 리뷰: 스테이블코인에서 신용시장으로",
+      "url": "https://research.4pillars.io/ko/research/a-six-month-review-of-cap-from-stablecoin-to-credit-market",
+      "publishedAt": "2026-06-30",
+      "summary": "검증 가능한 수익형 스테이블코인 프로젝트 캡(Cap)이 지난 6개월간 보증자의 기관화, 준비금 구성의 역전, $CAP 토큰 출시를 거치며",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
       "lang": "ko"
     },
     {
@@ -2629,6 +2679,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2465",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 종전 기대와 물가 경계가 교차하며 제한적 위험선호 지속",
+      "url": "https://xangle.io/research/detail/2465",
+      "publishedAt": "2026-05-08",
+      "summary": "2026년 5월 첫째 주 가상자산 시장은 자산별로 엇갈린 흐름을 보였다.",
+      "pdf": false,
+      "collectedAt": "2026-12-03T08:42:45+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "brokers:im-260565",
       "source": "brokers",
       "title": "Digital Asset Weekly: 스테이블코인 절충안 문구 확정, Clarity Act 통과 가능성 확대",
@@ -2941,6 +3002,17 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2452",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 휴전 합의 속 가상자산 반등",
+      "url": "https://xangle.io/research/detail/2452",
+      "publishedAt": "2026-04-10",
+      "summary": "2026년 4월 둘째 주 가상자산 시장은 중동 휴전 합의 소식에 반등했다.",
+      "pdf": false,
+      "collectedAt": "2026-12-03T08:42:45+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "tiger:2026-korea-crypto-industry-guide-kor",
       "source": "tiger",
       "title": "2026 한국 암호화폐 산업 가이드",
@@ -3191,6 +3263,16 @@
       "publishedAt": "2026-03-10",
       "summary": "HYPD와 PURR 둘 다 HYPE DAT임에도 주가 수익률이 최근 3개월 동안 39포인트 벌어졌다.",
       "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "fourpillars:lido-curated-module-v2",
+      "source": "fourpillars",
+      "title": "라이도 큐레이티드 모듈 V2: 이더리움 밸리데이터 시장의 재설계",
+      "url": "https://research.4pillars.io/ko/research/lido-curated-module-v2",
+      "publishedAt": "2026-03-10",
+      "summary": "라이도가 큐레이티드 모듈 V2를 계획하게 된 배경과 V2에서의 세부적인 변경사항, 그리고 적용 이후 미칠 영향에 대해 폭넓게 다룹니다.",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
       "lang": "ko"
     },
     {
@@ -3820,6 +3902,17 @@
       "summary": "2025년 12월 1일, 블랙록 CEO 래리 핑크는 이코노미스트 기고문에서 \"토큰화(Tokenisation)가 금융 시스템을 근본적으로 재편할 것\"이라고 강조했다.",
       "collectedAt": "2026-11-12T09:14:27+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2376",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 연준의 QT 종료와 BOJ 긴축 리스크 속 제한적 반등",
+      "url": "https://xangle.io/research/detail/2376",
+      "publishedAt": "2025-12-05",
+      "summary": "2025년 12월 첫째 주 가상자산 시장은 미국 연준의 QT(양적긴축) 종료 발표와 일본은행(BOJ)의 기준금리 인상 가능성이",
+      "pdf": false,
+      "collectedAt": "2026-12-03T08:42:45+09:00",
       "lang": "ko"
     },
     {
@@ -4785,6 +4878,16 @@
       "summary": "법인 투자자는 자산 운용, 회계, 리스크 관리 등 내부 통제 기준뿐 아니라 거래소와 은행 등 거래 상대방에 대해서도 높은 수준의 안정성과 규제 준수 등 제도권 금융과의 정합성을 요구한다. 이는 기존 개인 투자자 중심 가상자산 거래 생태계와는 전혀 다른 수준의 신뢰성과 투명성이 요구되는 환경이며, 거래소는 물론 자금 이체, 결제 기능을 담당하는 은행 역시 이에 부합하는 구조적 요건을 갖춰야 한다. 이에 따라 본 보고서는 해외에서 가상자산의 법인 투자 환경을 선도한 주요 사례—은행(SVB, DBS)과 거래소(Coinbase, FTX)—",
       "collectedAt": "2026-11-11T09:55:00+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "kcmi:pub-6538",
+      "source": "kcmi",
+      "title": "미국 중앙증권예탁기관의 탈중앙화 플랫폼 Composer X에 대한 분석 및 시사점",
+      "url": "https://www.kcmi.re.kr/publications/pub_detail_view?syear=2025&zcd=002001016&zno=1846&cno=6538",
+      "publishedAt": "2025-05-12",
+      "summary": "2025년 2월 4일 미국의 중앙증권예탁기관인 DTCC는 디지털자산의 전체 라이프사이클을 통합 관리하는 종합 플랫폼인 ‘Composer X’를 공식 출시하였다.",
+      "collectedAt": "2026-12-03T08:42:45+09:00",
       "lang": "ko"
     },
     {
