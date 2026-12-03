@@ -1,0 +1,1017 @@
+{
+  "id": "2026-12-04-sky",
+  "date": "2026-12-04",
+  "slot": "top100",
+  "project": "Sky",
+  "ticker": "SKY",
+  "question": "SKY를 담보로 빌려 간 USDS가 돌아오지 않으면, 그 손실은 stUSDS 예치자와 SKY 보유자 중 누가 떠안을까?",
+  "oneLiner": "Sky는 담보를 받고 달러 스테이블코인 USDS를 발행하는 옛 MakerDAO이고, SKY 담보 대출의 재원과 손실은 stUSDS라는 별도 예치 풀에 가두어 두었다. 2026년 11월 그 풀의 절반을 빌린 창업자 대출이 출금을 막았고, 손실 위험은 USDS 보유자가 아니라 stUSDS 예치자에게 먼저 간다.",
+  "meta": {
+    "sector": "Stablecoin Issuer · CDP Lending · Segregated Risk Capital (Ethereum)",
+    "krwMarkets": [
+      "업비트 2026-03-31 (KRW·USDT)",
+      "빗썸 (상장일 미확인) · 업비트·빗썸·코인원 2026-11-23 거래유의 지정·입금 중단"
+    ],
+    "rank": "CoinMarketCap #50 · 시총 약 10.9억 달러 (2026-12-04) / DefiLlama #75 · 12.4억 달러 (2026-11-17)",
+    "launched": "MakerDAO의 후속 프로토콜 · stUSDS 온보딩 실행 투표 2025-09-04 · 청산 계약 정지 배포 2025-09-08"
+  },
+  "tldr": [
+    "SKY 담보 대출이 못 갚히면 손실은 stUSDS 예치자의 교환비율에서 먼저 깎이고, USDS·sUSDS 보유자와 SKY 보유자에게는 가지 않는다.",
+    "stUSDS 풀 1.58억 달러 중 약 0.77억 달러를 창업자 회사 한 곳이 빌렸고 청산은 2025년 9월부터 꺼져 있어, 돈은 상환해야만 돌아온다.",
+    "11월 30일 Galaxy가 SKY 32.27억 개를 사 준 돈으로 0.69억 달러가 상환됐고, 남은 부채 0.9억 달러와 청산 재가동 여부가 판단을 바꾼다."
+  ],
+  "who": {
+    "lead": "USDS를 가진 사람은 저축 이자를 받으려고 sUSDS에 맡기고, 더 높은 이자를 원하는 사람은 SKY 담보 대출의 재원이 되는 stUSDS에 맡기며, SKY를 가진 사람은 팔지 않고 USDS를 빌리려고 스테이킹 엔진을 쓴다.",
+    "glossary": [
+      {
+        "term": "USDS",
+        "meaning": "Sky가 담보를 받고 발행하는 1달러 추종 스테이블코인. DAI의 후속이며 둘은 1:1로 바꿀 수 있다"
+      },
+      {
+        "term": "sUSDS",
+        "meaning": "USDS를 저축 모듈에 맡기고 받는 토큰. Sky 저축 금리를 받으며 SKY 담보 대출과는 분리되어 있다"
+      },
+      {
+        "term": "stUSDS",
+        "meaning": "USDS를 SKY 담보 대출 전용 풀에 맡기고 받는 토큰. 대출 이자를 받는 대신 그 대출의 손실을 가장 먼저 떠안는다"
+      },
+      {
+        "term": "SKY",
+        "meaning": "Sky의 거버넌스 토큰. MKR 1개가 SKY 24,000개로 바뀌었고, 스테이킹하면 보상을 받고 USDS를 빌릴 수 있다"
+      }
+    ],
+    "body": [
+      "가장 많은 사용자는 달러 스테이블코인이 필요한 사람이다. Sky는 ETH 같은 암호자산과 USDC, 국채 같은 실물자산을 담보로 USDS를 발행하고, 2026년 3분기 말 USDS 발행량은 97.0억 달러, 담보는 114.1억 달러였다. 이 USDS를 저축 모듈에 맡기면 sUSDS를 받고 Sky 저축 금리를 받는데, 11월 말 기준 연 3.80%였다.",
+      "두 번째 사용자는 SKY를 팔지 않고 현금을 쓰고 싶은 보유자다. 스테이킹 엔진에 SKY를 넣으면 스테이킹 보상과 투표권을 유지한 채 USDS를 빌릴 수 있다. 그 대출의 재원은 프로토콜의 일반 자금이 아니라 세 번째 사용자가 따로 맡긴 stUSDS 풀이다.",
+      "세 번째 사용자는 저축 금리보다 높은 이자를 원하는 예치자다. stUSDS에 USDS를 맡기면 SKY 차입자가 내는 이자를 받는데, 2026년 11월 말에는 연 50%까지 올랐다. 높은 이자의 대가로 이 예치자는 SKY 담보 대출에서 생기는 손실을 가장 먼저 떠안고, 빌려 나간 돈이 돌아오기 전에는 출금할 수 없다."
+    ]
+  },
+  "money": {
+    "lead": "USDS 발행과 저축은 프로토콜 전체 담보가 뒷받침하지만, SKY 담보 대출만은 stUSDS 풀 하나가 재원과 손실을 모두 맡는 격리 구조이고, 그 풀의 청산 장치는 가동된 적이 없다.",
+    "overview": [
+      "온체인에는 세 층이 있다. 첫째는 MakerDAO 때부터 쓰던 담보 금고 체계로, 담보별 금고에 담보를 넣고 USDS를 발행하며 안정화 수수료라는 이자를 낸다. 둘째는 Spark, Grove 같은 에이전트가 운용하는 대형 금고로, 프로토콜이 USDS를 배정하면 에이전트가 대출과 실물자산에 운용해 수익을 돌려준다. 셋째가 이번 글의 중심인 stUSDS 모듈로, SKY를 담보로 USDS를 빌리는 LSEV2-SKY-A 금고 하나에만 돈을 대고 그 손실도 혼자 받는다.",
+      "이자와 수익은 프로토콜 잉여금으로 모인다. 잉여금은 2026년 4월 개편 뒤 보안·유지비, 지급능력 준비금, 스마트 번 엔진의 SKY 매입, 스테이커 보상의 네 갈래로 나뉜다. 3분기에는 총수익 9,929만 달러 가운데 순수익 3,719만 달러가 남았고 준비금은 8,508만 달러까지 쌓였다.",
+      "오프체인에는 재단과 운영사가 있다. Sky Frontier Foundation은 케이맨 재단으로 약 27.8억 SKY를 잠가 두고 보조금을 받아 개발과 보안 비용을 지불하며, 창업자 회사에 담보 대출도 해 주었다. Sky.money 앱은 Skybase International이 운영하고, 금리 조정은 거버넌스가 지정한 2-of-3 멀티시그가, 긴급 중단은 Mom 긴급 모듈이 맡는다. 최종 권한은 SKY 보유자의 투표이고 실행까지 48시간 GSM 지연이 붙는다."
+    ],
+    "userFlow": {
+      "title": "stUSDS 예치자: USDS를 맡기고 SKY 차입자의 이자를 받는 과정",
+      "steps": [
+        {
+          "text": "USDS를 stUSDS 계약에 맡기고 ERC-4626 지분 토큰 stUSDS를 받는다. 예치 총액에는 상한이 있다.",
+          "detail": "stUSDS 프록시 0x99CD4Ec3f88A45940936F469E4bB72A2A701EEB9, 구현 0x7A61B7adCFD493f7CF0F86dFCECB94b72c227F22. deposit과 mint에는 uint16 referral 인자를 받는 변형이 있다. 예치 상한 cap은 StUsdsRateSetter가 거버넌스 한도 안에서 정하며 2026-09-27 기준 2.15억 USDS, 2026-12-01 보도 기준 1.21억 USDS였다."
+        },
+        {
+          "text": "맡긴 USDS가 SKY 차입자에게 나가 있는 동안은 SKY 차입 금리를, 놀고 있는 동안은 Sky 저축 금리를 받는다.",
+          "detail": "stUSDS 공급 금리 str과 LSEV2-SKY-A 차입 금리 duty는 StUsdsRateSetter의 file() 호출로 따로 설정된다. 2026-09-27 기준 str 약 5.11%, duty 약 6.15%였고, 11월 말 가동률 100%에서 두 금리 모두 상한 50%에 닿았다. 차입자가 낸 이자와 예치자가 받는 이자의 차이는 프로토콜 몫이다."
+        },
+        {
+          "text": "돌려받을 때는 풀 안에 빌려 나가지 않은 USDS만큼만 꺼낼 수 있다. 가동률이 100%면 출금은 0이다.",
+          "detail": "README 기준 출금 가능액 = 풀 총가치 − 스테이킹 엔진 미상환 부채 − 경매 중인 USDS. 2026-11-26 대시보드 기준 자산 1.5848억 달러에 출금 가능액 3,270달러였다. 2026-11-30 상환 뒤 가동률 83.77%, 출금 가능액 1,740만 달러로 풀렸다."
+        },
+        {
+          "text": "SKY 담보 경매에서 부채를 다 못 건지면 모자란 금액만큼 모든 stUSDS의 교환비율이 깎인다.",
+          "detail": "LockstakeClipper가 경매 종료 시 stUSDS.cut()을 호출해 부족분을 USDS로 Vow에 보내고 chi를 영구 하향한다. 별도 보험 기금이나 완충 자본은 없고, 거버넌스도 cut()을 직접 호출할 수 있다. 2026-09-27 기준 교환비율 약 1.065 USDS/stUSDS."
+        },
+        {
+          "text": "바로 현금이 필요하면 Curve에서 팔거나 Morpho에서 stUSDS를 담보로 USDS·USDC를 빌릴 수 있지만, 출금이 막히면 시장가가 장부가 아래로 떨어진다.",
+          "detail": "Morpho 시장의 LLTV 86%. 2026-11-23 DefiLlama 기준 stUSDS 시장가 약 0.85달러로 온체인 가치 1.09 USDS보다 22% 낮았고, Curve 풀은 약 200만 달러 규모에 90% 이상이 stUSDS로 쏠려 있었다. 11월 말 Morpho의 여러 stUSDS 시장도 대출 가능 유동성이 0이었다."
+        }
+      ]
+    },
+    "issuerFlow": {
+      "title": "SKY 차입자와 거버넌스: 담보를 넣고 빌리고, 멈추고, 갚는 과정",
+      "steps": [
+        {
+          "text": "SKY 보유자가 스테이킹 엔진에 SKY를 넣어 개인 금고를 열고 보상 수령과 위임을 선택한다.",
+          "detail": "LockstakeEngine 0xCe01C90dE7FD1bcFa39e237FE6D8D9F569e8A6a3. 금고 urn은 다른 주소로 이전할 수 없고, 엔진이 LSSKY 잔고를 보상 계약에 대신 넣는다. 사용자는 LSSKY를 직접 다루지 못한다."
+        },
+        {
+          "text": "담보 가치의 83.33%까지 USDS를 빌린다. 이때 담보 가격은 시장가가 아니라 거버넌스가 정한 상한 0.025달러와 시장가 중 낮은 쪽이다.",
+          "detail": "LSEV2-SKY-A 최소 담보비율 mat 120%, 청산 벌금 chop 13%. 가격 피드는 Chronicle SKY/USD 13개 피드 쿼럼 → OSM 1시간 지연 → LockstakeCappedOsmWrapper로 min(OSM, 0.025달러). 2026-09-27 기준 OSM 가격 0.0749달러. 부채 하한 3만 USDS, 금고 전체 부채 한도 line 1.91억 RAD."
+        },
+        {
+          "text": "담보비율이 120% 아래로 떨어지면 누구나 청산을 걸 수 있게 설계됐지만, 청산 계약은 배포 때부터 정지 상태이고 한 번도 켜진 적이 없다.",
+          "detail": "Dog.bark가 LockstakeClipper 0x836F56750517b1528B5078Cba4Ac4B94fBE4A399의 kick을 부르는 더치 경매 구조. stopped=3이 2025-09-08부터 유지되어 kick·redo·take가 모두 막혀 있고 kicks 값도 0이다. 재가동에는 PauseProxy 스펠과 48시간 지연이 필요하다. 감사 보고서도 신규 클리퍼는 정지 상태로 배포하고 enableLiquidations로 켠다고 적었다."
+        },
+        {
+          "text": "거버넌스가 지정한 금리 조정자가 상한 50% 안에서 공급·차입 금리를 올리고 내리며, 한 번에 15%p까지만 16시간 간격으로 바꿀 수 있다.",
+          "detail": "StUsdsRateSetter 0x30784615252B13E1DbE2bDf598627eaC297Bf4C5. bud로 등록된 2-of-3 Safe 0xBB865F94B8A92E57f79fCc89Dfd4dcf0D3fDEA16가 2026-07-23~09-27에 set()을 12회 호출했다. str 2~50%, duty 2.1~50%, 최대 step 1,500bp, tau 57,600초. 서명자 신원은 공개되지 않았다."
+        },
+        {
+          "text": "위기가 오면 Mom 긴급 모듈이 48시간 지연 없이 예치 상한과 부채 한도를 0으로 내려 신규 예치·대출을 막을 수 있고, 2026년 11월 30일 실제로 부채 한도가 0이 됐다.",
+          "detail": "StUsdsMom 0x99159d0b885CC6633daC7CD4d82e4247A834b89A. RateSetter 정지, cap·line 0 설정, bud 해제가 가능하다. 11월 30일 리스크 자문사 권고로 line을 0으로 내려 신규 차입이 중단됐고 기존 포지션은 상환·관리만 가능하다. 12월 1일에는 예치가 1.21억 USDS 상한에 닿아 신규 예치도 막혔다."
+        },
+        {
+          "text": "창업자 회사 Calteram의 부채 약 0.77억 달러는 청산이 아니라 SKY 매각으로 갚았다. 재단이 Galaxy 컨소시엄에 SKY 32.27억 개를 35% 할인해 팔아 1.03억 달러를 만들었다.",
+          "detail": "2026-11-30 5개 온체인 트랜치로 결제. 약 6,940만 달러가 stUSDS 부채 상환, 약 3,360만 달러가 Sky Frontier Foundation이 Calteram에 해 준 담보 대출 전액 상환에 쓰였다. 매수 SKY는 2027-08-31까지 매도 금지 뒤 2027-09-01~2028-02-01 6회 균등 해제, 그동안 스테이킹·위임 유지. 상환 뒤 Calteram 잔여 SKY 약 3.51억 개, 잔여 부채 약 556만 USDS."
+        }
+      ]
+    },
+    "example": [
+      "가령 stUSDS 풀에 USDS 100이 있고 그중 95가 SKY 차입자에게 나가 있으면, 예치자 전체가 당장 꺼낼 수 있는 돈은 5다. 예치자 열 명이 각각 10을 맡겼다면 먼저 온 한 명이 5를 꺼내고 나머지는 차입자가 갚을 때까지 기다린다. 2026년 11월 26일의 실제 수치는 풀 1.5848억 달러에 출금 가능액 3,270달러였으니 비율로는 0.002%다.",
+      "가령 그 95 가운데 한 차입자가 빌린 45가 영영 돌아오지 않고 담보 SKY를 경매해 30만 건졌다면, 모자란 15는 stUSDS 교환비율에서 빠진다. 풀 가치 100이 85가 되어 stUSDS 1개로 돌려받는 USDS가 15% 줄고, 이 손실은 먼저 출금한 사람이 아니라 남아 있는 예치자가 나눠 진다. USDS와 sUSDS 보유자, 그리고 SKY를 그냥 들고 있는 사람의 장부에는 변화가 없다. 다만 지금은 경매 자체가 꺼져 있어, 담보를 팔아 30을 건지는 단계조차 거버넌스가 청산을 켜야만 일어난다."
+    ],
+    "mix": {
+      "asOf": "2026-12-01",
+      "source": "Yearn Curation stUSDS 리포트 (블록 26069994, 2026-09-27) / Pharos.watch stUSDS (2026-10-27·11-24·11-30 검토) / TokenPost·Bitcoin Foundation (Sky 대시보드 2026-11-26) / Bankless·Unchained (2026-12-01) / sky.money 위젯 (2026-12-04)",
+      "headers": [
+        "기준일",
+        "항목",
+        "값"
+      ],
+      "rows": [
+        [
+          "2026-09-27",
+          "stUSDS 가동률 · 출금 가능액",
+          "77.1% · 약 4,730만 달러"
+        ],
+        [
+          "2026-09-27",
+          "예치 상한 cap · 부채 한도 line",
+          "2.15억 USDS (96.3% 사용) · 1.91억"
+        ],
+        [
+          "2026-09-27",
+          "공급 금리 str · 차입 금리 duty",
+          "약 5.11% · 약 6.15%"
+        ],
+        [
+          "2026-10-27",
+          "풀 보유 USDS · 전략 운용",
+          "1.7954억 USDS · 0.1% 미만"
+        ],
+        [
+          "2026-11-19",
+          "풀 TVL · 가동률 · 창업자 연계 부채",
+          "약 1.62억 달러 · 100% · 약 0.77억 달러 (48%)"
+        ],
+        [
+          "2026-11-26",
+          "풀 자산 · 출금 가능액 · 금리",
+          "1.5848억 달러 · 3,270달러 · 50%"
+        ],
+        [
+          "2026-11-30",
+          "상환 후 가동률 · 출금 가능액",
+          "83.77% · 1,740만 달러"
+        ],
+        [
+          "2026-12-01",
+          "하루 유입 · 예치 상한 · 잔여 총부채",
+          "약 1.37억 달러 · 1.21억 USDS 도달 · 약 0.899억 달러"
+        ],
+        [
+          "2026-12-04",
+          "stUSDS 공급량 · 표시 금리 · SKY 차입 금리",
+          "1.7253억 · 30.00% · 45.78%"
+        ]
+      ]
+    },
+    "trust": [
+      "SKY 보유자 투표가 최종 권한이다. Chief 계약에 SKY를 넣어 실행 제안을 지지하면 48시간 GSM 지연 뒤 집행되며, 이 권한으로 담보 가격 상한 0.025달러와 청산 정지를 정했다. 그 결정이 틀리면 손실은 투표한 SKY 보유자가 아니라 stUSDS 예치자가 본다. 2026년 11월 30일부터는 Galaxy 컨소시엄의 SKY가 위임 한 곳에 몰려 Chief 안 SKY의 약 34%를 차지한다는 분석이 있다.",
+      "금리 조정자인 2-of-3 멀티시그는 서명자가 공개되지 않았다. 이 지갑이 금리를 50%까지 올려 예치를 끌어들였고, 내릴 때는 16시간마다 최대 5%p씩 내린다. Mom 긴급 모듈은 지연 없이 예치와 대출을 멈출 수 있어, 위기 때 누가 먼저 출금하느냐를 사실상 이 두 장치의 타이밍이 정한다.",
+      "오라클은 Chronicle 13개 피드와 1시간 지연 OSM 위에 거버넌스 상한이 덮여 있다. 상한 덕에 SKY 시세가 올라도 차입 한도가 늘지 않지만, 시세가 상한 아래로 내려가도 청산이 꺼져 있으면 아무 일도 일어나지 않는다. 담보가 부족해지는 순간 그 차이는 경매가 아니라 차입자의 자발적 상환에만 기댄다.",
+      "Sky Frontier Foundation은 케이맨 재단으로 프로토콜을 통제하지 않는다고 밝히지만, 창업자 회사에 연 15% 담보 대출을 해 주고 그 회사의 SKY 매각을 주선했다. 창업자는 2026년 12월 3일 재단 이사직에서 물러나 자문으로 남았다. 긴급 집행은 Core Facilitator가 정규 투표 전에 올릴 수 있으며 25M USDS 이전안이 그 예다."
+    ],
+    "security": [
+      "stUSDS 계약은 ChainSecurity가 2025년 8월과 2026년 4월 두 차례, Cantina가 2025년 8월 감사했고, 긴급 모듈 StUsdsMom은 Cantina가 2026년 5월 4일 감사했다. 어느 보고서도 치명·높음 등급 발견을 공개하지 않았다.",
+      "스테이킹 엔진과 청산 계약은 ChainSecurity가 2025년 8월 18일 감사해 치명·높음·중간 등급 발견이 0건, 낮음 2건이었다. 지적된 낮음 1건은 부실 부채를 cut으로 깎을 때 한도가 잠시 과소 계산되는 문제였고 코드로 고쳤다. 감사 보고서는 거버넌스를 전적으로 신뢰하는 모델이며 SKY와 USDS 가격이 함께 움직일 수 있어 담보 파라미터를 신중히 정하라고 적었다.",
+      "이번 사태는 해킹이 아니라 유동성 사고다. 2026년 11월 10일 하루 출금 약 1,420만 달러가 몰리면서 가동률이 100%에 닿았고, 같은 달 19일 보도가 Peg Stability Module을 거친 5.18억 달러의 불법 연계 자금을 지적하자 USDS 공급이 52.4억 달러에서 31.7억 달러로 줄었다. 창업자는 의심 거래가 PSM 거래량의 0.03%라고 반박했다.",
+      "별개로 2026년 4월 KelpDAO 해킹 여파로 Sky TVL이 9.76% 줄었다는 보도가 있고, Immunefi 버그 바운티는 2022년 2월부터 운영 중이다.",
+      "국내에서는 업비트·빗썸·코인원이 2026년 11월 23일 SKY와 USDS를 거래유의 종목으로 지정하고 입금을 막았으며, 12월 넷째 주에 연장·해제·상장폐지를 결정한다. 지정 당일 업비트의 USDS 시세는 달러 가치의 5.8배인 7,800원까지 올랐다."
+    ],
+    "body": [
+      "Aave 같은 일반 대출 시장에서는 예치자가 여러 담보와 여러 차입자에 분산되고, 부실이 나면 공동 안전 모듈이나 준비금이 먼저 손실을 받는다. Sky는 반대로 SKY 담보 대출만 떼어 내 stUSDS 풀에 가두고, 그 풀에는 준비금이 없으며 예치자가 곧 보험층이다. 덕분에 USDS와 sUSDS는 이번 사태에서 장부상 흔들리지 않았지만, 한 차입자가 풀의 절반을 빌린 집중과 청산 정지가 겹치자 격리된 풀 안에서는 출금 불능이 그대로 일어났다.",
+      "같은 Sky 안에서도 sUSDS와 stUSDS는 선순위와 후순위 관계다. 둘 다 USDS를 맡기지만 sUSDS는 프로토콜 전체 담보와 준비금 8,508만 달러의 보호를 받고, stUSDS는 SKY 한 종류의 담보와 차입자의 상환 의지에만 기댄다. 금리 차이는 그 위험의 값이다."
+    ]
+  },
+  "usage": {
+    "lead": "프로토콜 전체는 분기 순수익 3,719만 달러를 내며 SKY를 사서 태우고 있지만, 그 돈은 stUSDS 풀의 구멍을 메우는 데 쓰이지 않는다.",
+    "usageMetrics": [
+      {
+        "label": "Sky 담보 TVL",
+        "value": "37.62억 달러 (2026-11-17) · 30일 −35.6%",
+        "source": "DefiLlama · Sky (페이지 기준일 2026-11-17)",
+        "meaning": "프로토콜 계약에 잠긴 담보의 달러 가치다. 2026년 3분기 말 재단 집계 114.1억 달러와 집계 기준이 다르고, 11월 19일 이후 USDS 상환이 몰리면서 한 달 사이 3분의 1 넘게 줄었다."
+      },
+      {
+        "label": "USDS 공급량",
+        "value": "97.0억 달러 (2026-09-30 재단 집계) → 약 31.7억 달러, 2026-11-19 DefiLlama 인용 보도",
+        "source": "Sky Ecosystem Q3 2026 Quarterly Report / CryptoTicker·CoinDesk 2026-11-19 보도",
+        "meaning": "USDS가 얼마나 쓰이는지 보여 주는 가장 직접적인 수치다. 불법 자금 보도 당일 하루 만에 40% 가까이 줄었고, 공급이 줄면 안정화 수수료와 순수익도 따라 준다."
+      },
+      {
+        "label": "stUSDS 공급량",
+        "value": "1.7253억 stUSDS (2026-12-04) · 고점 약 2.09억 달러",
+        "source": "sky.money/stusds 위젯 · TokenPost 2026-11-30",
+        "meaning": "SKY 담보 대출에 재원을 댄 예치자 자본의 크기다. 전체 USDS의 5% 안팎인 이 풀이 이번 사태의 전부였고, 12월 1일 하루 1.37억 달러가 다시 들어와 상한에 닿았다."
+      },
+      {
+        "label": "스테이킹된 SKY",
+        "value": "5.48억 달러 (2026-11-17, 시총의 44.07%) · 재단 보유 27.8억 SKY 별도",
+        "source": "DefiLlama · Sky / SFF Q2-Q3 2026 Transparency Report",
+        "meaning": "스테이킹 엔진에 들어와 보상을 받고 차입 담보가 될 수 있는 SKY다. 재단이 잠근 27.8억 개는 투표하지 않고, Galaxy 컨소시엄의 32.27억 개는 위임 상태로 잠겨 있다."
+      }
+    ],
+    "revenueMetrics": [
+      {
+        "label": "3분기 총수익 · 순수익",
+        "value": "9,929만 · 3,719만 달러 (2026-07-01~09-30)",
+        "source": "Sky Ecosystem Q3 2026 Quarterly Report (2026-10-29)",
+        "meaning": "총수익은 안정화 수수료와 에이전트 운용 수익, 순수익은 거기서 저축 금리와 비용을 뺀 것이다. 6분기 연속 흑자이며 순수익률은 37.5%다."
+      },
+      {
+        "label": "최근 30일 수수료 · 프로토콜 매출 · 보유자 몫",
+        "value": "2,682만 · 1,418만 · 1,109만 달러 (2026-12-01)",
+        "source": "DefiLlama · Sky Lending (페이지 기준일 2026-12-01)",
+        "meaning": "매출은 수수료에서 DSR·sUSDS·stUSDS 예치자에게 준 이자를 뺀 금액이고, 보유자 몫은 SKY 바이백과 스테이커 보상의 합이다. 11월에는 매출의 78%가 보유자에게 갔는데 특별 바이백 525만 USDS가 들어간 달이다."
+      },
+      {
+        "label": "Sky 준비금",
+        "value": "8,508만 달러 (2026-09-30) · 목표 1.5억 달러",
+        "source": "Sky Ecosystem Q3 2026 Quarterly Report",
+        "meaning": "프로토콜 전체의 지급능력 준비금으로 3분기에 2,847만 달러가 더해졌다. 이 돈은 USDS 담보 부실에 쓰는 것이지 stUSDS 풀의 손실을 메우는 용도가 아니다."
+      },
+      {
+        "label": "stUSDS 창업자 부채 상환",
+        "value": "300만 + 6,940만 USDS 상환, 잔여 약 556만 USDS (2026-12-01)",
+        "source": "Unchained·Bankless 2026-12-01 / The Block 2026-12-03",
+        "meaning": "풀의 47~48%를 차지하던 부채가 SKY 매각 대금으로 돌아온 규모다. 풀 전체 잔여 부채는 약 0.899억 달러로, 다른 차입자 몫은 아직 남아 있다."
+      }
+    ],
+    "valueQuestion": "USDS 발행과 SKY 담보 대출이 늘면 SKY 보유자에게도 돈이 돌아가나?",
+    "valueAnswer": [
+      "예치자가 받는 몫부터 보면, sUSDS 예치자는 Sky 저축 금리 연 3.80%를, stUSDS 예치자는 SKY 차입자가 내는 차입 금리를 받는다. 차입 금리와 공급 금리의 차이만 프로토콜에 남으며, 9월 말 기준 그 차이는 약 1%p였다.",
+      "프로토콜에 남는 돈은 분기 순수익 3,719만 달러 규모이고, 2026년 8월 13일 승인된 바이백 2단계 틀에 따라 준비금 적립, 스마트 번 엔진의 SKY 매입, 스테이커에 대한 USDS 보상, SKY 소각으로 나뉜다. 첫 소각은 같은 해 9월 13일 286만 SKY였고, DefiLlama 집계로 최근 30일 보유자 몫은 1,109만 달러다.",
+      "토큰에 혜택이 돌아오는 조건은 두 가지다. 매입과 소각은 공급을 줄이므로 모든 SKY 보유자에게 간접적으로 가고, USDS 보상은 스테이킹 엔진에 넣은 보유자에게만 직접 간다. 반대로 stUSDS 풀에서 손실이 나도 SKY 보유자의 돈으로 메우지 않으며, 이번 사태에서 프로토콜이 쓴 돈은 특별 바이백 525만 USDS와 재단에 보내려는 2,500만 USDS 이전안이다. 이전안은 재단이 예치자 풀에서 빌린 돈을 갚는 용도이지 손실 보전이 아니다."
+    ],
+    "policies": [
+      {
+        "name": "SKY 담보 가격 상한 0.025달러와 stUSDS 청산비율 조정",
+        "approved": "2025년 12월 11일 실행 투표",
+        "executed": "집행 중 — 2026년 9월 27일 기준 가격 피드 min(OSM, 0.025달러), mat 120%",
+        "note": "창업자가 2025년 포럼에서 제안한 상한이다. 투표 페이지 원문은 이번 실행에서 열지 못했고 수치는 Yearn·Pharos의 온체인 판독을 따랐다."
+      },
+      {
+        "name": "LSEV2-SKY-A 청산 가동",
+        "approved": "미승인 — 청산 계약은 2025년 9월 8일 정지 상태로 배포",
+        "executed": "미집행 — 2026년 11월 24일 검토에서도 stopped=3, kicks()=0",
+        "note": "켜려면 PauseProxy 스펠과 48시간 지연이 필요하다. 꺼져 있는 한 부실 담보는 경매되지 않고 상환만 기다린다."
+      },
+      {
+        "name": "바이백 2단계 틀 (순수익에서 매입·스테이커 USDS 보상·소각)",
+        "approved": "2026년 8월 13일 실행 투표",
+        "executed": "집행 — 2026년 9월 13일 첫 소각 286만 SKY, 3분기 스테이커 USDS 보상 지급 시작",
+        "note": "갈래별 비율은 투표 페이지 원문을 열지 못해 확인하지 못했다."
+      },
+      {
+        "name": "특별 바이백 525만 USDS (7일간 하루 75만 USDS, 전량 소각)",
+        "approved": "2026년 11월 20일 Core Council 공지, 스마트 번 엔진 기존 권한 안에서 집행",
+        "executed": "집행 공지 — 온체인 완료 내역은 확인하지 못함",
+        "note": "실행 투표 없이 재무 설정 변경으로 집행하며 7일 뒤 원래 설정으로 복귀한다."
+      },
+      {
+        "name": "stUSDS 신규 차입 중단 (부채 한도 0)",
+        "approved": "2026년 11월 30일 리스크 자문사 권고",
+        "executed": "집행 — 신규 대출 금지, 기존 포지션 상환·관리만 허용, 재개 시점 미정",
+        "note": "12월 1일 예치 상한 1.21억 USDS 도달로 신규 예치도 막혔다."
+      },
+      {
+        "name": "25M USDS를 Sky Frontier Foundation으로 이전해 부채 상환",
+        "approved": "2026년 11월 26일 Core Facilitator의 긴급 실행 투표 상정",
+        "executed": "미집행 — 12월 1일 기준 통과 전, 지지 13.1억 SKY",
+        "note": "Amatsu 600만, Ozone 400만, Core Council Executor Agent 1 1,500만 USDS를 재단으로 보낸다. 30일 안에 통과하지 못하면 만료된다."
+      },
+      {
+        "name": "Galaxy 컨소시엄 SKY 매각 1.03억 달러",
+        "approved": "2026년 11월 30일 재단 발표 · 프로토콜 투표 사항 아님",
+        "executed": "집행 — 같은 날 5개 트랜치 결제 완료, 6,940만 달러 stUSDS 상환, 3,360만 달러 재단 대출 상환",
+        "note": "창업자는 당시 재단 이사였으나 결정에 참여하지 않았다고 재단이 밝혔고, 12월 3일 이사직에서 물러났다."
+      }
+    ],
+    "tokenomics": {
+      "circulating": "유통 232.7억 / 최대 234.6억 SKY, 유통률 약 99%, CoinMarketCap 2026년 12월 4일 기준 · 시총 약 10.9억 달러, 고점 0.1014달러 대비 −53.8%. 신규 발행은 영구 중단됐고 MKR 1개는 SKY 24,000개로 바뀌며 2026년 6월부터 지연 전환 벌금 4%가 붙는다.",
+      "nextUnlock": "베스팅 언락은 없다. 대신 Galaxy 컨소시엄이 산 32.27억 SKY가 2027년 8월 31일까지 매도 금지된 뒤 이듬해 2월까지 6회 균등 해제되며, 유통량의 약 13.9%다(계산). 재단 보유 27.8억 SKY는 매각 대상이 아니라고 밝혔다.",
+      "valuePath": "순수익이 준비금·스마트 번 엔진 매입·스테이커 USDS 보상·소각으로 나뉘어 보유자에게 직접 간다. 최근 30일 보유자 몫 1,109만 달러. stUSDS 손실은 이 경로를 거치지 않는다.",
+      "valueCapture": "direct"
+    }
+  },
+  "risks": {
+    "lead": "격리 구조는 USDS를 지켰지만, 청산이 꺼진 채 한 차입자에게 몰린 풀은 상환 의지 하나에 기대고 있고, 국내 거래 지원과 USDS 수요가 같은 달에 흔들렸다.",
+    "items": [
+      {
+        "risk": "stUSDS 출금 재동결",
+        "why": "잔여 부채 0.9억 달러가 남은 상태에서 예치 1.37억 달러가 50% 금리를 보고 들어왔다. 금리가 16시간마다 5%p씩 내려가면 새 예치가 빠져나가며 가동률이 다시 100%에 닿을 수 있고, 그때 기다리는 쪽은 늦게 온 예치자다.",
+        "indicator": "info.skyeco.com/stusds의 가동률과 출금 가능액, 금리 조정자의 set() 호출 기록"
+      },
+      {
+        "risk": "청산 없는 담보 부실",
+        "why": "LSEV2-SKY-A의 청산이 2025년 9월부터 꺼져 있어 SKY가 상한 0.025달러 아래로 떨어져도 담보는 경매되지 않는다. 차입자가 갚지 않으면 손실은 확정되지 않은 채 stUSDS 교환비율에 잠재하고, 거버넌스가 청산을 켜는 순간 한꺼번에 cut()으로 반영된다.",
+        "indicator": "LockstakeClipper 0x836F…A399의 stopped 값과 kicks(), SKY 시세와 0.025달러의 거리"
+      },
+      {
+        "risk": "차입자 집중",
+        "why": "한 회사가 풀의 47~48%를 빌리는 동안 아무도 막지 않았다. 신규 차입이 재개되면 같은 일이 되풀이될 수 있고, 손실을 지는 쪽은 그 차입자를 고르지 않은 예치자다.",
+        "indicator": "LockstakeEngine 금고별 부채 상위 주소의 점유율, 부채 한도 line 재설정 여부"
+      },
+      {
+        "risk": "거버넌스 집중과 재단의 이해충돌",
+        "why": "Galaxy 컨소시엄 SKY가 위임 한 곳에 몰려 Chief 안 SKY의 약 34%를 차지하고, 재단은 창업자 회사에 연 15% 대출을 해 준 뒤 매각을 주선했다. 투표 결과가 특정 보유자에게 유리하게 기울면 그 비용은 소수 보유자와 예치자가 진다.",
+        "indicator": "vote.sky.money 위임자별 SKY 비중, SFF 투명성 보고서의 관계자 대출 잔액"
+      },
+      {
+        "risk": "USDS 수요 위축과 국내 상장폐지",
+        "why": "불법 자금 보도 뒤 USDS 공급이 하루 만에 40% 가까이 줄었고, 공급이 줄면 안정화 수수료와 바이백 재원이 함께 준다. 업비트·빗썸·코인원이 12월 21일부터 24일 사이 거래 지원 종료를 결정하면 국내 보유자는 출금 경로가 좁아진다.",
+        "indicator": "DefiLlama USDS 공급량 추이, 거래소 거래유의 종목 공지의 연장·해제·종료 결정"
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "indicator": "stUSDS 가동률과 출금 가능액",
+      "why": "예치자가 당장 꺼낼 수 있는 돈이고, 100%에 닿는 순간 출금이 멈춘다",
+      "signal": "가동률이 90% 목표를 넘어 95% 위로 올라가거나 출금 가능액이 1,000만 달러 아래로 내려갈 때"
+    },
+    {
+      "indicator": "LSEV2-SKY-A 잔여 부채와 창업자 잔여 556만 USDS",
+      "why": "풀의 돈이 실제로 돌아오는 속도이며, 신규 차입 재개의 전제다",
+      "signal": "총부채 0.899억 달러가 줄지 않거나, 부채 한도 line이 0에서 다시 올라갈 때"
+    },
+    {
+      "indicator": "청산 계약 stopped 값과 담보 가격 상한",
+      "why": "부실이 경매로 처리되는지, 상환만 기다리는지를 가른다",
+      "signal": "stopped가 3에서 0으로 바뀌거나 상한 0.025달러가 조정되는 실행 투표가 올라올 때"
+    },
+    {
+      "indicator": "USDS 공급량과 30일 프로토콜 매출",
+      "why": "바이백과 스테이커 보상의 재원이며 준비금 목표 1.5억 달러 달성 속도를 정한다",
+      "signal": "USDS 공급이 31.7억 달러 아래로 더 줄거나 30일 매출이 1,418만 달러에서 줄어들 때"
+    },
+    {
+      "indicator": "국내 거래소 거래유의 종목 결정",
+      "why": "국내 KRW 시장의 출금·매도 경로가 남는지 정한다",
+      "signal": "12월 21일부터 24일 사이 업비트·빗썸이 연장이 아닌 거래 지원 종료를 공지할 때"
+    }
+  ],
+  "verdict": "SKY를 담보로 빌려 간 USDS가 돌아오지 않으면 손실은 stUSDS 예치자가 교환비율 하락으로 먼저 떠안고, USDS·sUSDS 보유자와 SKY 보유자의 장부에는 가지 않는다. 다만 청산이 꺼진 지금은 그 손실조차 확정되지 않고 차입자의 상환에만 기대며, 11월 30일의 상환도 경매가 아니라 재단이 주선한 SKY 매각으로 이루어졌다. 거버넌스가 청산을 켜고 신규 차입에 집중 한도를 두는지가 이 판단을 바꾸는 조건이다.",
+  "terms": [
+    {
+      "term": "스테이킹 엔진",
+      "key": "staking-engine",
+      "aliases": [
+        "Staking Engine",
+        "LockstakeEngine",
+        "Lockstake Engine",
+        "록스테이크 엔진"
+      ],
+      "meaning": "토큰을 넣어 보상·투표권을 유지한 채 담보 대출까지 받을 수 있게 하는 계약",
+      "role": "Sky에서 SKY 보유자가 SKY를 넣어 개인 금고를 열고 보상 수령, 위임, USDS 차입을 선택하는 계약이다. 이 금고의 차입 재원이 stUSDS 풀이다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Sky Developers – Staking Engine (LockStake Engine)",
+          "url": "https://developers.skyeco.com/protocol/rewards/staking-engine/"
+        },
+        {
+          "title": "Sky.money – Stake SKY",
+          "url": "https://sky.money/stake-sky"
+        }
+      ]
+    },
+    {
+      "term": "LSEV2-SKY-A",
+      "key": "staked-collateral-vault",
+      "aliases": [
+        "LSEV2 SKY A",
+        "SKY 담보 금고"
+      ],
+      "meaning": "담보 종류별로 금리·담보비율·한도를 따로 두는 프로토콜의 담보 금고 유형 식별자",
+      "role": "스테이킹된 SKY를 담보로 USDS를 빌리는 금고 유형이다. 최소 담보비율 120%, 청산 벌금 13%이며 stUSDS 풀이 돈을 대는 유일한 금고다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Yearn Curation – Sky stUSDS",
+          "url": "https://curation.yearn.fi/report/sky-stusds/"
+        },
+        {
+          "title": "Pharos.watch – stUSDS",
+          "url": "https://pharos.watch/stablecoin/stusds-sky/"
+        }
+      ]
+    },
+    {
+      "term": "가동률",
+      "key": "utilization",
+      "aliases": [
+        "utilization",
+        "이용률",
+        "Utilization Rate"
+      ],
+      "meaning": "예치된 돈 가운데 차입자에게 빌려 나간 비율",
+      "role": "stUSDS 풀의 가동률이 곧 출금 가능 여부다. 목표는 90%이고 100%에 닿으면 출금이 0이 되며, 2026년 11월 26일 출금 가능액은 3,270달러였다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Sky.money – stUSDS",
+          "url": "https://sky.money/stusds"
+        },
+        {
+          "title": "TokenPost – Sky Opens Emergency Vote to Deploy $25 Million for stUSDS Debt",
+          "url": "https://www.tokenpost.com/news/technology/63965"
+        }
+      ]
+    },
+    {
+      "term": "cut",
+      "key": "haircut-slash",
+      "aliases": [
+        "cut()",
+        "슬래싱",
+        "교환비율 하향"
+      ],
+      "meaning": "부실이 확정됐을 때 예치자 전체의 지분 가치를 비율로 깎아 손실을 분담시키는 함수",
+      "role": "LockstakeClipper가 SKY 경매 뒤 모자란 부채만큼 stUSDS.cut()을 불러 chi를 영구 하향한다. 거버넌스도 직접 호출할 수 있고, 이것이 stUSDS 예치자가 첫 손실을 지는 경로다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "GitHub – sky-ecosystem/stusds README",
+          "url": "https://github.com/sky-ecosystem/stusds"
+        },
+        {
+          "title": "ChainSecurity – Code Assessment of the Lockstake Smart Contracts (2025-08-18)",
+          "url": "https://cdn.prod.website-files.com/65d35b01a4034b72499019e8/68ac56b1fda7d40184841882_ChainSecurity_Sky_Lockstake_audit%202.pdf"
+        }
+      ]
+    },
+    {
+      "term": "ERC-4626",
+      "key": "erc-4626",
+      "aliases": [
+        "ERC 4626",
+        "EIP-4626",
+        "4626"
+      ],
+      "meaning": "예치 금고의 지분 토큰 발행·상환 함수를 통일한 이더리움 토큰 표준",
+      "role": "stUSDS는 USDS를 맡기면 지분 토큰을 주고 교환비율이 오르내리는 ERC-4626 금고다. 같은 표준이라 Morpho 같은 외부 시장이 담보로 바로 받는다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Sky Developers – stUSDS (Staked USDS)",
+          "url": "https://developers.skyeco.com/protocol/tokens/stusds/"
+        },
+        {
+          "title": "Sky.money – stUSDS",
+          "url": "https://sky.money/stusds"
+        }
+      ]
+    },
+    {
+      "term": "청산 계약",
+      "key": "clipper-auction",
+      "aliases": [
+        "LockstakeClipper",
+        "Clipper",
+        "클리퍼",
+        "더치 경매"
+      ],
+      "meaning": "담보비율이 무너진 포지션의 담보를 값을 내려 가며 파는 경매 계약",
+      "role": "LSEV2-SKY-A의 SKY 담보를 경매하는 계약이지만 2025년 9월 8일부터 stopped=3으로 정지되어 한 번도 가동되지 않았다. 켜려면 PauseProxy 스펠과 48시간 지연이 필요하다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Yearn Curation – Sky stUSDS",
+          "url": "https://curation.yearn.fi/report/sky-stusds/"
+        },
+        {
+          "title": "ChainSecurity – Code Assessment of the Lockstake Smart Contracts (2025-08-18)",
+          "url": "https://cdn.prod.website-files.com/65d35b01a4034b72499019e8/68ac56b1fda7d40184841882_ChainSecurity_Sky_Lockstake_audit%202.pdf"
+        }
+      ]
+    },
+    {
+      "term": "가격 상한",
+      "key": "capped-osm",
+      "aliases": [
+        "Capped OSM",
+        "LockstakeCappedOsmWrapper",
+        "담보 가격 상한",
+        "캡"
+      ],
+      "meaning": "오라클 시세와 거버넌스가 정한 상한 중 낮은 값을 담보 가격으로 쓰는 장치",
+      "role": "SKY 담보 가격을 min(OSM, 0.025달러)로 잡아 시세가 올라도 차입 한도가 늘지 않게 한다. 2025년 12월 11일 투표로 조정됐고 창업자가 제안했다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Pharos.watch – stUSDS",
+          "url": "https://pharos.watch/stablecoin/stusds-sky/"
+        },
+        {
+          "title": "Crypto Briefing – Wallet tied to Rune Christensen owes roughly half of Sky's stUSDS lending pool",
+          "url": "https://cryptobriefing.com/rune-christensen-wallet-sky-stusds-pool/"
+        }
+      ]
+    },
+    {
+      "term": "금리 조정자",
+      "key": "rate-setter",
+      "aliases": [
+        "StUsdsRateSetter",
+        "Rate Setter",
+        "레이트 세터"
+      ],
+      "meaning": "거버넌스가 정한 범위 안에서 운영자가 투표 없이 금리를 바꿀 수 있게 하는 계약",
+      "role": "stUSDS 공급 금리와 SKY 차입 금리를 2~50% 안에서 한 번에 15%p까지 16시간 간격으로 바꾼다. bud로 등록된 2-of-3 멀티시그가 호출하며 서명자는 비공개다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "GitHub – sky-ecosystem/stusds README",
+          "url": "https://github.com/sky-ecosystem/stusds"
+        },
+        {
+          "title": "Yearn Curation – Sky stUSDS",
+          "url": "https://curation.yearn.fi/report/sky-stusds/"
+        }
+      ]
+    },
+    {
+      "term": "Mom 긴급 모듈",
+      "key": "mom-emergency-module",
+      "aliases": [
+        "StUsdsMom",
+        "Mom",
+        "긴급 모듈"
+      ],
+      "meaning": "거버넌스 지연을 건너뛰고 특정 모듈을 즉시 멈추거나 한도를 0으로 내릴 수 있는 계약",
+      "role": "StUsdsMom은 금리 조정자 정지, 예치 상한과 부채 한도 0 설정, bud 해제를 48시간 지연 없이 할 수 있다. 2026년 11월 30일 신규 차입 중단이 이 경로의 사용례다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Yearn Curation – Sky stUSDS",
+          "url": "https://curation.yearn.fi/report/sky-stusds/"
+        },
+        {
+          "title": "Bankless – Sky's stUSDS Crunch Eases After $69M Repayment",
+          "url": "https://www.bankless.com/read/news/skys-stusds-crunch-eases-after-69m-repayment"
+        }
+      ]
+    },
+    {
+      "term": "부채 한도",
+      "key": "debt-ceiling",
+      "aliases": [
+        "line",
+        "debt ceiling",
+        "데트 실링"
+      ],
+      "meaning": "한 담보 금고 유형이 발행할 수 있는 스테이블코인의 최대 금액",
+      "role": "LSEV2-SKY-A의 부채 한도는 stUSDS 예치량에 따라 움직이며, 2026년 11월 30일 0으로 내려 신규 차입이 중단됐다. 다시 올리는 결정이 차입 재개의 신호다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "GitHub – sky-ecosystem/stusds README",
+          "url": "https://github.com/sky-ecosystem/stusds"
+        },
+        {
+          "title": "EconoTimes – Sky Sets stUSDS Debt Ceiling to Zero After $69.4 Million Repayments",
+          "url": "https://econotimes.com/Sky-Sets-stUSDS-Debt-Ceiling-to-Zero-After-69-4-Million-Repayments-1781916"
+        }
+      ]
+    },
+    {
+      "term": "스마트 번 엔진",
+      "key": "smart-burn-engine",
+      "aliases": [
+        "Smart Burn Engine",
+        "SBE",
+        "번 엔진"
+      ],
+      "meaning": "프로토콜 잉여금으로 자체 토큰을 시장에서 사들여 태우거나 나눠 주는 자동 장치",
+      "role": "Sky 순수익으로 SKY를 사서 소각하거나 스테이커 보상으로 돌린다. 2026년 11월 20일 특별 바이백 525만 USDS도 이 장치의 기존 권한 안에서 집행됐다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Sky.money – Understanding the SKY Token",
+          "url": "https://sky.money/blog/understanding-the-sky-token"
+        },
+        {
+          "title": "KuCoin News – Sky Announces a One-Time $5.25M SKY Buyback Over 7 Days",
+          "url": "https://www.kucoin.com/news/flash/sky-announces-one-time-5-25m-sky-buyback-over-7-days"
+        }
+      ]
+    },
+    {
+      "term": "Sky Frontier Foundation",
+      "key": "frontier-foundation",
+      "aliases": [
+        "SFF",
+        "스카이 프런티어 재단",
+        "재단"
+      ],
+      "meaning": "프로토콜과 별개 법인으로 토큰을 보유하고 보조금을 받아 개발·보안을 맡는 재단",
+      "role": "케이맨 재단으로 약 27.8억 SKY를 잠가 두고, 창업자 회사 Calteram에 연 15% 담보 대출을 해 주었으며, Galaxy 컨소시엄에 대한 SKY 매각을 주선했다. 25M USDS 이전안의 수취처다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "SFF Q2 & Q3 2026 Transparency Report",
+          "url": "https://insights.skyeco.com/insights/sff-q2-q3-2026-transparency-report"
+        },
+        {
+          "title": "CoinDesk – Galaxy Digital leads $103 million SKY deal",
+          "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool"
+        }
+      ]
+    },
+    {
+      "term": "GSM 지연",
+      "key": "timelock",
+      "aliases": [
+        "GSM Pause Delay",
+        "타임락",
+        "48시간 지연",
+        "timelock"
+      ],
+      "meaning": "거버넌스가 통과시킨 변경이 실제로 적용되기까지 강제로 두는 대기 시간",
+      "role": "Sky의 실행 투표는 통과 뒤 48시간 지연을 거쳐 집행된다. 청산 재가동과 상한 변경이 이 지연을 받고, Mom 긴급 모듈만 예외다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Sky Governance – Out-of-Schedule Spell - SFF Transfer - November 26, 2026",
+          "url": "https://vote.sky.money/executive/template-executive-vote-out-of-schedule-spell-sff-transfer-november-26-2026"
+        },
+        {
+          "title": "Yearn Curation – Sky stUSDS",
+          "url": "https://curation.yearn.fi/report/sky-stusds/"
+        }
+      ]
+    },
+    {
+      "term": "긴급 실행 투표",
+      "key": "out-of-schedule-vote",
+      "aliases": [
+        "Out-of-Schedule Spell",
+        "out-of-schedule executive vote",
+        "긴급 거버넌스"
+      ],
+      "meaning": "정규 일정 밖에서 운영자가 올리는 실행 제안으로, 통과하면 같은 지연을 거쳐 집행된다",
+      "role": "Core Facilitator와 Dewiz·Sidestream이 2026년 11월 26일 올린 25M USDS 재단 이전안이다. Amatsu·Ozone·Core Council Executor Agent 1의 서브프록시에서 돈을 꺼내며 30일 안에 통과해야 한다.",
+      "inline": true,
+      "sources": [
+        {
+          "title": "Sky Governance – Out-of-Schedule Spell - SFF Transfer - November 26, 2026",
+          "url": "https://vote.sky.money/executive/template-executive-vote-out-of-schedule-spell-sff-transfer-november-26-2026"
+        }
+      ]
+    },
+    {
+      "term": "멀티시그",
+      "key": "multisig",
+      "aliases": [
+        "multisig",
+        "Safe",
+        "다중서명"
+      ],
+      "meaning": "정해진 수 이상의 서명자가 동의해야 거래가 실행되는 지갑",
+      "role": "stUSDS 금리를 바꾸는 bud는 2-of-3 Safe이며 서명자는 비공개다. 이 지갑이 금리를 50%까지 올렸다가 내리는 속도가 예치 유입과 이탈을 좌우한다.",
+      "inline": false,
+      "sources": [
+        {
+          "title": "Yearn Curation – Sky stUSDS",
+          "url": "https://curation.yearn.fi/report/sky-stusds/"
+        }
+      ]
+    },
+    {
+      "term": "에이전트",
+      "key": "star-agent",
+      "aliases": [
+        "Agent",
+        "Star",
+        "스타",
+        "Sky Agent"
+      ],
+      "meaning": "프로토콜이 자금을 배정하고 운용을 맡기는 독립 운영 단위",
+      "role": "Spark·Grove 같은 에이전트가 USDS를 배정받아 대출과 실물자산에 운용하고 수익을 돌려준다. Skybase International도 앱을 운영하는 에이전트로 분류된다.",
+      "inline": false,
+      "sources": [
+        {
+          "title": "Sky Ecosystem Q3 2026 Quarterly Report",
+          "url": "https://insights.skyeco.com/insights/sky-ecosystem-q3-2026-quarterly-report"
+        },
+        {
+          "title": "Sky.money – stUSDS",
+          "url": "https://sky.money/stusds"
+        }
+      ]
+    },
+    {
+      "term": "지급능력 준비금",
+      "key": "solvency-reserve",
+      "aliases": [
+        "Sky Reserves",
+        "Solvency Reserve",
+        "준비금"
+      ],
+      "meaning": "담보 부실에 대비해 프로토콜이 순수익에서 따로 쌓아 두는 완충 자금",
+      "role": "2026년 3분기 말 8,508만 달러이고 목표는 1.5억 달러다. USDS 담보 부실에 쓰는 돈이며 stUSDS 풀의 손실을 메우지 않는다.",
+      "inline": false,
+      "sources": [
+        {
+          "title": "Sky Ecosystem Q3 2026 Quarterly Report",
+          "url": "https://insights.skyeco.com/insights/sky-ecosystem-q3-2026-quarterly-report"
+        }
+      ]
+    },
+    {
+      "term": "OSM",
+      "key": "oracle",
+      "aliases": [
+        "오라클",
+        "Oracle Security Module",
+        "Chronicle"
+      ],
+      "meaning": "외부 가격을 지연을 두고 체인에 올려 담보 평가에 쓰는 장치",
+      "role": "SKY 가격은 Chronicle 13개 피드를 거쳐 1시간 지연 OSM에 올라오고, 그 위에 0.025달러 상한이 덮인다.",
+      "inline": false,
+      "sources": [
+        {
+          "title": "Pharos.watch – stUSDS",
+          "url": "https://pharos.watch/stablecoin/stusds-sky/"
+        }
+      ]
+    },
+    {
+      "term": "PSM",
+      "key": "psm",
+      "aliases": [
+        "Peg Stability Module",
+        "페그 안정화 모듈"
+      ],
+      "meaning": "스테이블코인을 USDC 같은 다른 스테이블코인과 1:1로 바꿔 주는 모듈",
+      "role": "2026년 11월 19일 보도가 이 모듈을 거친 5.18억 달러의 불법 연계 자금을 지적했고, 그날 USDS 공급이 크게 줄었다.",
+      "inline": false,
+      "sources": [
+        {
+          "title": "Crypto Briefing – Upbit and Bithumb flag SKY and USDS as trading caution assets",
+          "url": "https://cryptobriefing.com/upbit-bithumb-flag-sky-usds-caution/"
+        }
+      ]
+    },
+    {
+      "term": "TVL",
+      "key": "tvl",
+      "aliases": [
+        "Total Value Locked",
+        "총예치가치"
+      ],
+      "meaning": "프로토콜 계약에 잠긴 자산의 달러 가치 합계",
+      "inline": false,
+      "sources": [
+        {
+          "title": "DefiLlama – Sky",
+          "url": "https://defillama.com/protocol/sky"
+        }
+      ]
+    }
+  ],
+  "openItems": [
+    {
+      "item": "2025년 12월 11일 실행 투표의 stUSDS 청산비율·가격 상한·BEAM 단계 변경 전후 값",
+      "status": "접근 실패",
+      "tried": "vote.sky.money와 vote.makerdao.com의 해당 투표 페이지는 URL 길이 초과로 열리지 않았다. 값은 Yearn·Pharos의 온체인 판독으로 대체했다.",
+      "howToVerify": "vote.sky.money/executive 목록에서 해당 제안을 열거나, MCD_SPOT의 ilks(LSEV2-SKY-A).mat과 LockstakeCappedOsmWrapper의 cap 값을 읽는다.",
+      "matters": "상한 0.025달러와 담보비율이 창업자 포지션의 담보 충족 여부를 정한다."
+    },
+    {
+      "item": "25M USDS 재단 이전 긴급 실행 투표의 통과·집행 여부",
+      "status": "온체인 확인 대기",
+      "tried": "vote.sky.money 집행 목록은 11월 26일 기준 미통과·지지 13.1억 SKY만 보여 주었고, 12월 1일 보도도 통과 전이라고 썼다. 포럼 선언문은 이번 실행에서 열지 못했다.",
+      "howToVerify": "스펠 0xCFFa0aeA62794b883c20F2463ECdB0E20099106B의 done() 값과 Chief 0x929d9A1435662357F54AdcF64DcEE4d6b867a6f9의 hat, SFF 주소 0xca5183FB9997046fbd9bA8113139bf5a5Af122A0의 USDS 입금 로그.",
+      "matters": "재단이 예치자 풀에서 빌린 돈을 갚는 데 프로토콜 자금이 쓰이는지가 보유자 몫에 영향을 준다."
+    },
+    {
+      "item": "2026년 8월 13일 바이백 2단계 틀의 순수익 배분 비율",
+      "status": "접근 실패",
+      "tried": "vote.sky.money의 8월 13일 실행 투표 페이지는 URL 길이 초과로 열리지 않았다. 분기 보고서는 갈래만 적고 비율은 없다.",
+      "howToVerify": "해당 실행 투표 페이지의 'Increase Buybacks'·'SBE BEAM' 항목 또는 sky-atlas.io의 재무 관리 조항.",
+      "matters": "순수익 중 몇 %가 소각·보상으로 가는지가 valueCapture의 크기다."
+    },
+    {
+      "item": "창업자 회사 포지션의 실제 담보 SKY 수량과 상한 가격 기준 담보비율",
+      "status": "온체인 확인 대기",
+      "tried": "보도는 시장가 담보 약 1.85억 달러, 부채 약 0.77억 달러라고 썼고 한 보도는 내부 기준으로 담보 부족이라고 했으나 수량은 어디에도 없다.",
+      "howToVerify": "LockstakeEngine 0xCe01C90dE7FD1bcFa39e237FE6D8D9F569e8A6a3에서 rune.eth 연계 urn의 ink·art 값을 Vat 0x35D1b3F3D7966A1DFe207aa4514C12a259A0492B에서 읽는다.",
+      "matters": "청산이 켜졌다면 손실이 났을지, 아니면 유동성 문제만이었는지를 가른다."
+    },
+    {
+      "item": "특별 바이백 525만 USDS의 온체인 집행 완료 여부와 소각 수량",
+      "status": "온체인 확인 대기",
+      "tried": "11월 20일 공지 보도만 확인했고 완료 공지나 소각 트랜잭션은 찾지 못했다.",
+      "howToVerify": "스마트 번 엔진 계약의 7일간 USDS 지출과 SKY 소각 이벤트, 또는 DefiLlama Sky Lending의 일별 보유자 몫.",
+      "matters": "11월 보유자 몫 1,109만 달러 중 실제 소각된 몫을 확정한다."
+    },
+    {
+      "item": "빗썸의 SKY·USDS KRW 상장일",
+      "status": "접근 실패",
+      "tried": "검색으로 업비트 2026년 3월 31일 상장 기사만 찾았고, 빗썸 공지와 상장일은 찾지 못했다. 네이트 기사 두 건은 robots 차단으로 열리지 않았다.",
+      "howToVerify": "빗썸 공지사항의 SKY·USDS 원화마켓 추가 공지."
+    },
+    {
+      "item": "stUSDS 금리 조정 멀티시그의 서명자",
+      "status": "미공시",
+      "tried": "stUSDS README, Yearn 리포트, Pharos 모두 2-of-3 Safe 주소만 적고 서명자 신원은 없다.",
+      "howToVerify": "Safe 0xBB865F94B8A92E57f79fCc89Dfd4dcf0D3fDEA16의 getOwners()와 Sky 포럼의 운영자 지정 글."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinMarketCap – Sky (SKY)",
+      "url": "https://coinmarketcap.com/currencies/sky/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "DefiLlama – Sky (페이지 기준일 2026-11-17)",
+      "url": "https://defillama.com/protocol/sky",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "DefiLlama – Sky Lending (페이지 기준일 2026-12-01)",
+      "url": "https://defillama.com/protocol/sky-lending",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky.money – stUSDS: High-Performance Risk Capital",
+      "url": "https://sky.money/stusds",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky.money – Stake SKY",
+      "url": "https://sky.money/stake-sky",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky.money – Understanding the SKY Token (2026-08-18)",
+      "url": "https://sky.money/blog/understanding-the-sky-token",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky Developers – stUSDS (Staked USDS)",
+      "url": "https://developers.skyeco.com/protocol/tokens/stusds/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky Developers – Staking Engine (LockStake Engine)",
+      "url": "https://developers.skyeco.com/protocol/rewards/staking-engine/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "GitHub – sky-ecosystem/stusds README",
+      "url": "https://github.com/sky-ecosystem/stusds",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "ChainSecurity – Sky stUSDS Audit (2026-04-10)",
+      "url": "https://www.chainsecurity.com/security-audit/sky-stusds/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "ChainSecurity – Code Assessment of the Lockstake Smart Contracts (2025-08-18)",
+      "url": "https://cdn.prod.website-files.com/65d35b01a4034b72499019e8/68ac56b1fda7d40184841882_ChainSecurity_Sky_Lockstake_audit%202.pdf",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Yearn Curation – Sky stUSDS (2026-09-27)",
+      "url": "https://curation.yearn.fi/report/sky-stusds/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Pharos.watch – stUSDS Safety Score & Risk Profile",
+      "url": "https://pharos.watch/stablecoin/stusds-sky/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky Governance – Executive Proposals",
+      "url": "https://vote.sky.money/executive",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky Governance – Out-of-Schedule Spell - SFF Transfer - November 26, 2026",
+      "url": "https://vote.sky.money/executive/template-executive-vote-out-of-schedule-spell-sff-transfer-november-26-2026",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky Ecosystem Q3 2026 Quarterly Report (2026-10-29)",
+      "url": "https://insights.skyeco.com/insights/sky-ecosystem-q3-2026-quarterly-report",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "SFF Q2 & Q3 2026 Transparency Report (2026-11-05)",
+      "url": "https://insights.skyeco.com/insights/sff-q2-q3-2026-transparency-report",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Sky Insights – Sky Protocol and Galaxy Digital Strategic Partnership (2026-09)",
+      "url": "https://insights.skyeco.com/insights/galaxy-adds-100-million-in-skys-susds-to-treasury-buys-sky-token-as-firms-deepen-lending-ties",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "CoinDesk – Galaxy Digital leads $103 million SKY deal to help unfreeze Sky's stUSDS lending pool (2026-11-30)",
+      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Unchained – Sky Co-Founder Rune Christensen Repays $69.4 Million Loan as Galaxy's Token Deal Settles (2026-12-01)",
+      "url": "https://unchainedcrypto.com/sky-co-founder-rune-christensen-repays-69-4-million-loan-as-galaxys-token-deal-settles/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Bankless – Sky's stUSDS Crunch Eases After $69M Repayment (2026-12-01)",
+      "url": "https://www.bankless.com/read/news/skys-stusds-crunch-eases-after-69m-repayment",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "The Block – Sky co-founder Rune Christensen resigns from foundation board (2026-12-03)",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Crypto Briefing – Wallet tied to Rune Christensen owes roughly half of Sky's stUSDS lending pool (2026-11-19)",
+      "url": "https://cryptobriefing.com/rune-christensen-wallet-sky-stusds-pool/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Crypto Briefing – Upbit and Bithumb flag SKY and USDS as trading caution assets (2026-11-23)",
+      "url": "https://cryptobriefing.com/upbit-bithumb-flag-sky-usds-caution/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "TokenPost – Sky Co-Founder Repays $3 Million as stUSDS Withdrawals Stay Frozen (2026-11-26)",
+      "url": "https://www.tokenpost.com/news/investing/62622",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "TokenPost – Sky Opens Emergency Vote to Deploy $25 Million for stUSDS Debt (2026-11-27)",
+      "url": "https://www.tokenpost.com/news/technology/63965",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "TokenPost – Sky Halts New stUSDS Borrowing After $69.4 Million Repayments (2026-11-30)",
+      "url": "https://www.tokenpost.com/news/technology/65428",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "EconoTimes – Sky Sets stUSDS Debt Ceiling to Zero After $69.4 Million Repayments (2026-11-30)",
+      "url": "https://econotimes.com/Sky-Sets-stUSDS-Debt-Ceiling-to-Zero-After-69-4-Million-Repayments-1781916",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Bitcoin Foundation – Sky falls as Sky proposes $25M emergency transfer to repay debt (2026-11-29)",
+      "url": "https://bitcoinfoundation.org/news/altcoins/sky-falls-as-sky-proposes-25m-emergency-transfer-to-repay-debt/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "CryptoTicker – stUSDS withdrawals frozen: why $150m is stuck at Sky (2026-11-29)",
+      "url": "https://cryptoticker.io/en/stusds-withdrawals-frozen-sky-usds/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "FinScans – Sky Protocol Proposes $50M Buyback to Address stUSDS (2026-11-24)",
+      "url": "https://finscans.com/news/2026/11/24/sky-protocol-proposes-50m-buyback-to-address-stusds",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "KuCoin News – Sky Announces a One-Time $5.25M SKY Buyback Over 7 Days (2026-11-20)",
+      "url": "https://www.kucoin.com/news/flash/sky-announces-one-time-5-25m-sky-buyback-over-7-days",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "FinanceFeeds – SKY Price Forecast: What Reduced Buybacks Mean (2026-05-12)",
+      "url": "https://financefeeds.com/sky-price-forecast-what-reduced-buybacks-mean/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "코인리더스 – 업비트, 스카이프로토콜(SKY)·유에스디에스(USDS) 거래 유의 지정…입금 중단 (2026-11-23)",
+      "url": "https://www.coinreaders.com/272655",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "블록미디어 – '1달러' USDS, 업비트서 7800원까지 폭등 (2026-11-24)",
+      "url": "https://www.blockmedia.co.kr/archives/1169812",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "디지털애셋 – 스카이 창업자, 국내 거래소 USDS 입금 중단 후 대출금 일부 상환 (2026-11-24)",
+      "url": "https://www.digitalasset.works/news/articleView.html?idxno=44502",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "블록미디어 – 업비트, 스카이프로토콜(SKY)·유에스디에스(USDS) 원화 및 USDT 마켓 신규 상장 (2026-03-31)",
+      "url": "https://www.blockmedia.co.kr/archives/1071129",
+      "accessed": "2026-12-04"
+    },
+    {
+      "title": "Coinspeaker Korea – 업비트, 스카이프로토콜(SKY)·USDS 동시 상장 (2026-03-31)",
+      "url": "https://www.coinspeaker.com/kr/upbit-lists-sky-protocol-usds-stablecoin-march-2026-listing-analysis/",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

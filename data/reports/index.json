@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-04-sky",
+    "date": "2026-12-04",
+    "slot": "top100",
+    "project": "Sky",
+    "ticker": "SKY",
+    "question": "SKY를 담보로 빌려 간 USDS가 돌아오지 않으면, 그 손실은 stUSDS 예치자와 SKY 보유자 중 누가 떠안을까?",
+    "oneLiner": "Sky는 담보를 받고 달러 스테이블코인 USDS를 발행하는 옛 MakerDAO이고, SKY 담보 대출의 재원과 손실은 stUSDS라는 별도 예치 풀에 가두어 두었다. 2026년 11월 그 풀의 절반을 빌린 창업자 대출이 출금을 막았고, 손실 위험은 USDS 보유자가 아니라 stUSDS 예치자에게 먼저 간다.",
+    "sector": "Stablecoin Issuer · CDP Lending · Segregated Risk Capital (Ethereum)"
+  },
+  {
     "id": "2026-12-02-kmno",
     "date": "2026-12-02",
     "slot": "outside_top100",
