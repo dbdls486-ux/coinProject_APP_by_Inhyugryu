@@ -58,23 +58,23 @@
       "steps": [
         {
           "text": "USDS를 stUSDS 계약에 맡기고 ERC-4626 지분 토큰 stUSDS를 받는다. 예치 총액에는 상한이 있다.",
-          "detail": "stUSDS 프록시 0x99CD4Ec3f88A45940936F469E4bB72A2A701EEB9, 구현 0x7A61B7adCFD493f7CF0F86dFCECB94b72c227F22. deposit과 mint에는 uint16 referral 인자를 받는 변형이 있다. 예치 상한 cap은 StUsdsRateSetter가 거버넌스 한도 안에서 정하며 2026-09-27 기준 2.15억 USDS, 2026-12-01 보도 기준 1.21억 USDS였다."
+          "detail": "stUSDS 프록시 0x99CD4Ec3f88A45940936F469E4bB72A2A701EEB9, 구현 0x7A61B7adCFD493f7CF0F86dFCECB94b72c227F22. deposit과 mint에는 uint16 referral 인자를 받는 변형이 있다. 예치 상한 cap은 StUsdsRateSetter가 거버넌스 한도 안에서 정하며 2026년 9월 27일 기준 2.15억 USDS, 2026년 12월 1일 보도 기준 1.21억 USDS였다."
         },
         {
           "text": "맡긴 USDS가 SKY 차입자에게 나가 있는 동안은 SKY 차입 금리를, 놀고 있는 동안은 Sky 저축 금리를 받는다.",
-          "detail": "stUSDS 공급 금리 str과 LSEV2-SKY-A 차입 금리 duty는 StUsdsRateSetter의 file() 호출로 따로 설정된다. 2026-09-27 기준 str 약 5.11%, duty 약 6.15%였고, 11월 말 가동률 100%에서 두 금리 모두 상한 50%에 닿았다. 차입자가 낸 이자와 예치자가 받는 이자의 차이는 프로토콜 몫이다."
+          "detail": "stUSDS 공급 금리 str과 LSEV2-SKY-A 차입 금리 duty는 StUsdsRateSetter의 file() 호출로 따로 설정된다. 2026년 9월 27일 기준 str 약 5.11%, duty 약 6.15%였고, 11월 말 가동률 100%에서 두 금리 모두 상한 50%에 닿았다. 차입자가 낸 이자와 예치자가 받는 이자의 차이는 프로토콜 몫이다."
         },
         {
           "text": "돌려받을 때는 풀 안에 빌려 나가지 않은 USDS만큼만 꺼낼 수 있다. 가동률이 100%면 출금은 0이다.",
-          "detail": "README 기준 출금 가능액 = 풀 총가치 − 스테이킹 엔진 미상환 부채 − 경매 중인 USDS. 2026-11-26 대시보드 기준 자산 1.5848억 달러에 출금 가능액 3,270달러였다. 2026-11-30 상환 뒤 가동률 83.77%, 출금 가능액 1,740만 달러로 풀렸다."
+          "detail": "README 기준 출금 가능액 = 풀 총가치 − 스테이킹 엔진 미상환 부채 − 경매 중인 USDS. 2026년 11월 26일 대시보드 기준 자산 1.5848억 달러에 출금 가능액 3,270달러였다. 2026년 11월 30일 상환 뒤 가동률 83.77%, 출금 가능액 1,740만 달러로 풀렸다."
         },
         {
           "text": "SKY 담보 경매에서 부채를 다 못 건지면 모자란 금액만큼 모든 stUSDS의 교환비율이 깎인다.",
-          "detail": "LockstakeClipper가 경매 종료 시 stUSDS.cut()을 호출해 부족분을 USDS로 Vow에 보내고 chi를 영구 하향한다. 별도 보험 기금이나 완충 자본은 없고, 거버넌스도 cut()을 직접 호출할 수 있다. 2026-09-27 기준 교환비율 약 1.065 USDS/stUSDS."
+          "detail": "LockstakeClipper가 경매 종료 시 stUSDS.cut()을 호출해 부족분을 USDS로 Vow에 보내고 chi를 영구 하향한다. 별도 보험 기금이나 완충 자본은 없고, 거버넌스도 cut()을 직접 호출할 수 있다. 2026년 9월 27일 기준 교환비율 약 1.065 USDS/stUSDS."
         },
         {
           "text": "바로 현금이 필요하면 Curve에서 팔거나 Morpho에서 stUSDS를 담보로 USDS·USDC를 빌릴 수 있지만, 출금이 막히면 시장가가 장부가 아래로 떨어진다.",
-          "detail": "Morpho 시장의 LLTV 86%. 2026-11-23 DefiLlama 기준 stUSDS 시장가 약 0.85달러로 온체인 가치 1.09 USDS보다 22% 낮았고, Curve 풀은 약 200만 달러 규모에 90% 이상이 stUSDS로 쏠려 있었다. 11월 말 Morpho의 여러 stUSDS 시장도 대출 가능 유동성이 0이었다."
+          "detail": "Morpho 시장의 LLTV 86%. 2026년 11월 23일 DefiLlama 기준 stUSDS 시장가 약 0.85달러로 온체인 가치 1.09 USDS보다 22% 낮았고, Curve 풀은 약 200만 달러 규모에 90% 이상이 stUSDS로 쏠려 있었다. 11월 말 Morpho의 여러 stUSDS 시장도 대출 가능 유동성이 0이었다."
         }
       ]
     },
@@ -87,15 +87,15 @@
         },
         {
           "text": "담보 가치의 83.33%까지 USDS를 빌린다. 이때 담보 가격은 시장가가 아니라 거버넌스가 정한 상한 0.025달러와 시장가 중 낮은 쪽이다.",
-          "detail": "LSEV2-SKY-A 최소 담보비율 mat 120%, 청산 벌금 chop 13%. 가격 피드는 Chronicle SKY/USD 13개 피드 쿼럼 → OSM 1시간 지연 → LockstakeCappedOsmWrapper로 min(OSM, 0.025달러). 2026-09-27 기준 OSM 가격 0.0749달러. 부채 하한 3만 USDS, 금고 전체 부채 한도 line 1.91억 RAD."
+          "detail": "LSEV2-SKY-A 최소 담보비율 mat 120%, 청산 벌금 chop 13%. 가격 피드는 Chronicle SKY/USD 13개 피드 쿼럼 → OSM 1시간 지연 → LockstakeCappedOsmWrapper로 min(OSM, 0.025달러). 2026년 9월 27일 기준 OSM 가격 0.0749달러. 부채 하한 3만 USDS, 금고 전체 부채 한도 line 1.91억 RAD."
         },
         {
           "text": "담보비율이 120% 아래로 떨어지면 누구나 청산을 걸 수 있게 설계됐지만, 청산 계약은 배포 때부터 정지 상태이고 한 번도 켜진 적이 없다.",
-          "detail": "Dog.bark가 LockstakeClipper 0x836F56750517b1528B5078Cba4Ac4B94fBE4A399의 kick을 부르는 더치 경매 구조. stopped=3이 2025-09-08부터 유지되어 kick·redo·take가 모두 막혀 있고 kicks 값도 0이다. 재가동에는 PauseProxy 스펠과 48시간 지연이 필요하다. 감사 보고서도 신규 클리퍼는 정지 상태로 배포하고 enableLiquidations로 켠다고 적었다."
+          "detail": "Dog.bark가 LockstakeClipper 0x836F56750517b1528B5078Cba4Ac4B94fBE4A399의 kick을 부르는 더치 경매 구조. stopped=3이 2025년 9월 8일부터 유지되어 kick·redo·take가 모두 막혀 있고 kicks 값도 0이다. 재가동에는 PauseProxy 스펠과 48시간 지연이 필요하다. 감사 보고서도 신규 클리퍼는 정지 상태로 배포하고 enableLiquidations로 켠다고 적었다."
         },
         {
           "text": "거버넌스가 지정한 금리 조정자가 상한 50% 안에서 공급·차입 금리를 올리고 내리며, 한 번에 15%p까지만 16시간 간격으로 바꿀 수 있다.",
-          "detail": "StUsdsRateSetter 0x30784615252B13E1DbE2bDf598627eaC297Bf4C5. bud로 등록된 2-of-3 Safe 0xBB865F94B8A92E57f79fCc89Dfd4dcf0D3fDEA16가 2026-07-23~09-27에 set()을 12회 호출했다. str 2~50%, duty 2.1~50%, 최대 step 1,500bp, tau 57,600초. 서명자 신원은 공개되지 않았다."
+          "detail": "StUsdsRateSetter 0x30784615252B13E1DbE2bDf598627eaC297Bf4C5. bud로 등록된 2-of-3 Safe 0xBB865F94B8A92E57f79fCc89Dfd4dcf0D3fDEA16가 2026년 7월 23일~9월 27일에 set()을 12회 호출했다. str 2~50%, duty 2.1~50%, 최대 step 1,500bp, tau 57,600초. 서명자 신원은 공개되지 않았다."
         },
         {
           "text": "위기가 오면 Mom 긴급 모듈이 48시간 지연 없이 예치 상한과 부채 한도를 0으로 내려 신규 예치·대출을 막을 수 있고, 2026년 11월 30일 실제로 부채 한도가 0이 됐다.",
@@ -103,7 +103,7 @@
         },
         {
           "text": "창업자 회사 Calteram의 부채 약 0.77억 달러는 청산이 아니라 SKY 매각으로 갚았다. 재단이 Galaxy 컨소시엄에 SKY 32.27억 개를 35% 할인해 팔아 1.03억 달러를 만들었다.",
-          "detail": "2026-11-30 5개 온체인 트랜치로 결제. 약 6,940만 달러가 stUSDS 부채 상환, 약 3,360만 달러가 Sky Frontier Foundation이 Calteram에 해 준 담보 대출 전액 상환에 쓰였다. 매수 SKY는 2027-08-31까지 매도 금지 뒤 2027-09-01~2028-02-01 6회 균등 해제, 그동안 스테이킹·위임 유지. 상환 뒤 Calteram 잔여 SKY 약 3.51억 개, 잔여 부채 약 556만 USDS."
+          "detail": "2026년 11월 30일 5개 온체인 트랜치로 결제. 약 6,940만 달러가 stUSDS 부채 상환, 약 3,360만 달러가 Sky Frontier Foundation이 Calteram에 해 준 담보 대출 전액 상환에 쓰였다. 매수 SKY는 2027년 8월 31일까지 매도 금지 뒤 2027년 9월 1일~2028년 2월 1일 6회 균등 해제, 그동안 스테이킹·위임 유지. 상환 뒤 Calteram 잔여 SKY 약 3.51억 개, 잔여 부채 약 556만 USDS."
         }
       ]
     },
