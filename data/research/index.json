@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:42:45+09:00",
+  "updatedAt": "2026-12-04T09:05:25+09:00",
   "sources": [
     {
       "id": "tiger",
@@ -7,9 +7,9 @@
       "home": "https://reports.tiger-research.com/s/korean/archive",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-03",
-      "note": "아카이브·피드는 승인 미응답(PROVENANCE_REQUIRED)으로 미조회. 도메인 검색으로 과거 1건(7/2 RWA 국외 토큰화) 확인 후 추가. 12/1 이후 신규 글은 검색에 없음.",
-      "count": 64
+      "lastOk": "2026-12-04",
+      "note": "목록은 JS 셸이라 비어 있음. 도메인 검색 결과로 신규 2건(12/3 양자 패닉셀·플레어)과 과거 2건 상세 확인 후 추가.",
+      "count": 68
     },
     {
       "id": "xangle",
@@ -17,19 +17,19 @@
       "home": "https://xangle.io/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-03",
-      "note": "/research 목록은 승인 미응답. 저자 페이지(/research/author/46) 1쪽 20건은 전부 기수록. 검색으로 과거 Weekly 3건(2452·2465·2376) 상세 확인 후 추가. 11/27 이후 신규 글은 확인 못 함.",
-      "count": 106
+      "lastOk": "2026-12-04",
+      "note": "/research 목록은 승인 미응답. 저자 페이지(/research/author/46)와 상세 '연관 리서치'로 12/3 Xangle Comment 1건, 검색으로 과거 2건 확인 후 추가. 12/4 Weekly 미게시.",
+      "count": 109
     },
     {
       "id": "despread",
       "name": "디스프레드 리서치",
       "home": "https://research.despread.io/ko/",
       "method": "page",
-      "status": "stale",
-      "lastOk": "2026-12-02",
-      "note": "/ko/ 목록은 승인 미응답, 검색 결과 상세(market-commentary-12-21)는 ROBOTS_UNREACHABLE. 신규 없음, 기존 항목 유지.",
-      "count": 23
+      "status": "ok",
+      "lastOk": "2026-12-04",
+      "note": "/ko/ 목록·Market Commentary 상세는 승인 미응답·ROBOTS_UNREACHABLE. 검색 결과 상세 1건(스테이블코인의 진화) 본문 확인 후 추가, 날짜는 본문에 없어 생략.",
+      "count": 24
     },
     {
       "id": "fourpillars",
@@ -37,9 +37,9 @@
       "home": "https://research.4pillars.io/ko/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-03",
-      "note": "/ko/research 목록 1쪽 12건 정상 읽음. 12/1~12/2 신규 3건(XRPL·거래유의·ASA News #37)과 검색으로 찾은 과거 2건(라이도 CM V2·캡 리뷰) 상세 확인 후 추가. /ko/data/content 글은 대상 외.",
-      "count": 111
+      "lastOk": "2026-12-04",
+      "note": "/ko/research 목록 1쪽 12건 정상 읽음. 12/4 신규 1건(우리가 알던 BTC는 끝났다)과 과거 1건(토큰화의 현주소) 상세 확인 후 추가.",
+      "count": 113
     },
     {
       "id": "digitalx",
@@ -57,8 +57,8 @@
       "home": "https://hashedopenresearch.com/research",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-03",
-      "note": "/research 목록 67건 정상 읽음, 한국어 신규 없음. 미수집 과거 한국어 9건은 상세가 승인 미응답이라 날짜 확인 불가해 보류.",
+      "lastOk": "2026-12-04",
+      "note": "/research 목록 67건 정상 읽음, 한국어 신규 없음(디파이와 전통금융은 기수록). 미수집 과거 한국어 9건은 상세가 승인 미응답이라 날짜 확인 불가해 보류.",
       "count": 22
     },
     {
@@ -68,7 +68,7 @@
       "method": "page",
       "status": "stale",
       "lastOk": "2026-12-02",
-      "note": "목록은 클라이언트 렌더링, 검색 결과는 전부 기수록(396)이거나 셀럽의 조언·교육 글이라 대상 외. 신규 없음.",
+      "note": "조사·연구 목록은 클라이언트 렌더링(빈 페이지), 상세(1090)는 승인 미응답. 검색 결과는 셀럽의 조언·교육 글뿐이라 대상 외. 신규 없음.",
       "count": 21
     },
     {
@@ -77,9 +77,9 @@
       "home": "https://www.kcmi.re.kr/report/report_list",
       "method": "page",
       "status": "ok",
-      "lastOk": "2026-12-03",
-      "note": "보고서·발간물 목록은 승인 미응답. 검색 결과 상세 1건(2025-10호 Composer X) 열어 추가.",
-      "count": 34
+      "lastOk": "2026-12-04",
+      "note": "최신보고서 목록 4건은 디지털자산 무관. 검색 결과로 자본시장포커스 과세 보고서 1건과 이슈보고서 22-28 PDF 1건 확인 후 추가, 발행일은 페이지·표지에서 확인 불가해 생략.",
+      "count": 36
     },
     {
       "id": "kif",
@@ -96,10 +96,10 @@
       "name": "한국은행",
       "home": "https://www.bok.or.kr/portal/bbs/B0000232/list.do?menuNo=200706",
       "method": "page",
-      "status": "stale",
-      "lastOk": "2026-11-28",
-      "note": "list.do 승인 미응답. 검색 결과는 전부 기수록분(10094188·10093370·10068651·10049812)이거나 연간 지급결제보고서라 대상 외.",
-      "count": 12
+      "status": "ok",
+      "lastOk": "2026-12-04",
+      "note": "list.do 미조회. 검색으로 BOK 이슈노트 2026-22호(달러 스테이블코인과 외환시장, 9/3) 상세 확인 후 추가.",
+      "count": 13
     },
     {
       "id": "brokers",
@@ -108,11 +108,51 @@
       "method": "pdf",
       "status": "stale",
       "lastOk": "2026-12-01",
-      "note": "한경컨센서스 3개 검색 목록 모두 승인 미응답. 도메인 검색 결과(삼성 Weekly·iM증권·키움)는 전부 기수록. 신규 없음.",
+      "note": "한경컨센서스 미조회. 도메인 검색 결과는 전부 기수록이거나 유료 자료안, 삼성 2025-12-01 Weekly는 client_error·하나 PDF는 robots 차단으로 미확인. 신규 없음.",
       "count": 64
     }
   ],
   "items": [
+    {
+      "id": "fourpillars:btc-as-we-know-it-is-dead",
+      "source": "fourpillars",
+      "title": "우리가 알던 BTC는 끝났다",
+      "url": "https://research.4pillars.io/ko/research/btc-as-we-know-it-is-dead",
+      "publishedAt": "2026-12-04",
+      "summary": "AI가 비트코인의 암호체계를 뚫을 필요는 없습니다. 그럴 수 있다는 가능성만으로도 우리가 알던 BTC의 시대는 끝났을지 모릅니다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "tiger:bitcoin-at-50000-selling-on-quantum-kor",
+      "source": "tiger",
+      "title": "비트코인 5만 달러, 양자 위협 매도는 패닉셀이다",
+      "url": "https://reports.tiger-research.com/p/bitcoin-at-50000-selling-on-quantum-kor",
+      "publishedAt": "2026-12-03",
+      "summary": "비트코인 가격이 단 며칠 만에 5만 달러 선까지 급락했다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "tiger:flare-breathes-life-into-dormant-xrp-kor",
+      "source": "tiger",
+      "title": "플레어: XRP에 숨을 불어넣다.",
+      "url": "https://reports.tiger-research.com/p/flare-breathes-life-into-dormant-xrp-kor",
+      "publishedAt": "2026-12-03",
+      "summary": "그동안 XRP는 자체 네트워크인 XRPL(XRP Ledger)을 기반으로 신속한 결제와 국경 간 송금, 기본적인 자산 교환 기능을 지원해 왔다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2606",
+      "source": "xangle",
+      "title": "[Xangle Comment] Alpaca, 토큰화 증권 수탁·청산 승인 등",
+      "url": "https://xangle.io/research/detail/2606",
+      "publishedAt": "2026-12-03",
+      "summary": "Alpaca Securities는 Ondo·xStocks 등 토큰화 주식 사업자들의 기초주식을 수탁하고, 청산과 결제를 지원해 왔다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
     {
       "id": "fourpillars:the-agentic-economy-on-xrpl-and-t54s-contribution",
       "source": "fourpillars",
@@ -1317,6 +1357,16 @@
       "summary": "2026년 9월 첫째 주 가상자산 시장은 상승 흐름을 보였다.",
       "collectedAt": "2026-11-30T09:11:09+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "bok:11064416",
+      "source": "bok",
+      "title": "[제2026-22호] 달러 스테이블코인과 외환시장 간 연계성: 글로벌 거래소의 역할을 중심으로",
+      "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=11064416",
+      "publishedAt": "2026-09-03",
+      "summary": "달러 스테이블코인의 발행 규모와 활용 범위가 확대되면서, 달러 스테이블코인 시장과 기존 외환시장 간 연계성에 대한 정책적 관심이 높아지고 있다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
       "lang": "ko"
     },
     {
@@ -2537,6 +2587,16 @@
       "lang": "ko"
     },
     {
+      "id": "fourpillars:state-of-tokenization",
+      "source": "fourpillars",
+      "title": "토큰화의 현주소",
+      "url": "https://research.4pillars.io/ko/research/state-of-tokenization",
+      "publishedAt": "2026-05-20",
+      "summary": "3,206억 달러 규모의 토큰화 시장에서 593개 자산 추적. 토큰화(Tokenization)는 2026년 기관 암호화폐 시장의 핵심 화두다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "brokers:samsung-2026051810291443K_02_02",
       "source": "brokers",
       "title": "디지털 자산 Weekly: 미국 상원 은행위원회, Clarity Act 통과",
@@ -3348,6 +3408,16 @@
       "publishedAt": "2026-02-26",
       "summary": "블록체인 기반 암호화 자산의 국경간 거래는 전통적 금융 인프라를 보완ㆍ대체하는 방향으로 확장되고 있다. IMF 추정에 따르면 국경간 암호화 자산 거래 규모는 2024년 기준 약 2.5조 달러 수준에 이르며, 2021년 급격한 확장 이후 조정 국면을 거친 뒤 스테이블코인 중심으로 재성장 국면에 진입한 것으로 나타난다.",
       "collectedAt": "2026-11-10T03:55:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "xangle:2422",
+      "source": "xangle",
+      "title": "x402와 SKALE: 에이전트 결제를 위한 프라이빗 실행 레이어",
+      "url": "https://xangle.io/research/detail/2422",
+      "publishedAt": "2026-02-26",
+      "summary": "AI 에이전트 시대가 본격화되면서 인터넷 경제의 주체가 인간에서 AI 에이전트로 빠르게 이동하고 있다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
       "lang": "ko"
     },
     {
@@ -4891,6 +4961,16 @@
       "lang": "ko"
     },
     {
+      "id": "tiger:onchain-odyssey-eth-q1-2025-kor",
+      "source": "tiger",
+      "title": "온체인 오딧세이: 이더리움 인 코리아 Q1 2025",
+      "url": "https://reports.tiger-research.com/p/onchain-odyssey-eth-q1-2025-kor",
+      "publishedAt": "2025-05-11",
+      "summary": "한국 암호화폐 사용자의 이더리움 생태계 활동 분석",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "kif:348479",
       "source": "kif",
       "title": "EU의 MiCA 시행에 따른 테더(USDT)와 써클(USDC)의 대응 전략 및 시사점",
@@ -5273,6 +5353,16 @@
       "lang": "ko"
     },
     {
+      "id": "xangle:2145",
+      "source": "xangle",
+      "title": "[Weekly Xangle] 파월 오빠…우리 좋았자나…이럴거면 그 때 왜 나한테 잘해준거야?",
+      "url": "https://xangle.io/research/detail/2145",
+      "publishedAt": "2024-12-20",
+      "summary": "12월 셋째 주 가상자산 시장은 미국 FOMC의 금리 인하에도 불구하고 파월 연준의장의 매파적 발언으로 하락세를 보였다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
       "id": "digitalx:113",
       "source": "digitalx",
       "title": "코빗 리서치센터 2025년 가상자산 시장 전망",
@@ -5302,6 +5392,16 @@
       "summary": "홍콩의 비트코인 지수가 어떻게 시장에 새로운 바람을 불러올까?",
       "collectedAt": "2026-11-28T14:33:37+09:00",
       "pdf": false,
+      "lang": "ko"
+    },
+    {
+      "id": "tiger:crypto-card-kor",
+      "source": "tiger",
+      "title": "가상자산 활용 결제의 대중화, 크립토 카드",
+      "url": "https://reports.tiger-research.com/p/crypto-card-kor",
+      "publishedAt": "2024-12-05",
+      "summary": "가상자산의 실생활 활용을 위한 현실적인 대안",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
       "lang": "ko"
     },
     {
@@ -6743,6 +6843,34 @@
       "url": "https://research.despread.io/ko/di-03/",
       "summary": "크립토 프로젝트의 커뮤니티는 단순히 사용자나 투자자들의 집합이 아닌, 프로젝트의 성패를 좌우하는 핵심 요소로 자리 잡았습니다.",
       "collectedAt": "2026-12-02T08:47:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "despread:stablecoin-evolution",
+      "source": "despread",
+      "title": "스테이블코인의 진화: 새로운 기회와 우려",
+      "url": "https://research.despread.io/ko/stablecoin-evolution/",
+      "summary": "지난 글에서는 주요 스테이블코인(USDT, USDC, DAI)의 특징, 실패한 스테이블코인 사례와 이유, 빠르게 발전 중인 스테이블코인의 국가별 규제 상황에 대해 알아보았습니다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "kcmi:5787",
+      "source": "kcmi",
+      "title": "글로벌 가상자산 과세 현황 및 국내 시사점",
+      "url": "https://www.kcmi.re.kr/publications/pub_dt_view?cno=5787&syear=",
+      "summary": "전 세계적으로 가상자산의 시장규모가 크게 확대되면서 관련 규제와 함께 과세의 필요성도 강조되고 있는 추세",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "lang": "ko"
+    },
+    {
+      "id": "kcmi:25763",
+      "source": "kcmi",
+      "title": "스테이블 코인의 리스크와 정책 과제 (이슈보고서 22-28)",
+      "url": "https://www.kcmi.re.kr/common/downloadw?fid=25763&fgu=002002&fty=004003",
+      "summary": "테라의 붕괴는 스테이블 코인의 안정성에 대한 믿음이 근본적으로 흔들리는 계기가 되었다.",
+      "collectedAt": "2026-12-04T09:05:25+09:00",
+      "pdf": true,
       "lang": "ko"
     }
   ]
