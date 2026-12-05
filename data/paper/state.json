@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T23:08Z",
- "today": "2026-12-04",
+ "updatedAt": "2026-12-05T00:06Z",
+ "today": "2026-12-05",
  "startedAt": "2026-11-11",
  "initialCash": 10000.0,
  "equity": 10000.0,
@@ -8,83 +8,22 @@
  "returnPct": 0.0,
  "mdd": 0.0,
  "exposure": 0.0,
- "btcReturnPct": -0.405357056076028,
+ "btcReturnPct": -0.3903393720132833,
  "playbookAsof": "2026-11-11",
  "market": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "state": "DOWN",
-  "btc_rsi": 18.0,
-  "btc_d50": -0.2601,
+  "btc_rsi": 12.6,
+  "btc_d50": -0.3564,
   "mkt_brk": 0.0,
-  "names": 165,
+  "names": 171,
   "stateLabel": "BTC 50일선 아래",
   "note": "BTC 종가가 50일선 아래"
  },
  "positions": [],
  "majors": [],
  "pending": [],
- "decisions": [
-  {
-   "sym": "ALGO",
-   "type": "BRK_CALM",
-   "state": "DOWN",
-   "flagged": 1,
-   "n": 479,
-   "meanR": -0.23013776226351718,
-   "lb": -0.3062140631866961,
-   "level": "칸",
-   "grade": null,
-   "decision": "관찰만",
-   "why": "과거 성적이 플러스라고 보기 어려움",
-   "typeLabel": "거래량 동반 20일 고점 돌파",
-   "stateLabel": "BTC 50일선 아래"
-  },
-  {
-   "sym": "NEAR",
-   "type": "TURN",
-   "state": "DOWN",
-   "flagged": 1,
-   "n": 210,
-   "meanR": -0.05109253544095582,
-   "lb": -0.17010150652213324,
-   "level": "칸",
-   "grade": null,
-   "decision": "관찰만",
-   "why": "과거 성적이 플러스라고 보기 어려움",
-   "typeLabel": "하락 구조 전환 뒤 직전 고점 돌파",
-   "stateLabel": "BTC 50일선 아래"
-  },
-  {
-   "sym": "STRK",
-   "type": "STAIR",
-   "state": "DOWN",
-   "flagged": 1,
-   "n": 319,
-   "meanR": -0.32995200270338126,
-   "lb": -0.41741164222465754,
-   "level": "칸",
-   "grade": null,
-   "decision": "관찰만",
-   "why": "과거 성적이 플러스라고 보기 어려움",
-   "typeLabel": "계단식 하락 뒤 거래량 돌파",
-   "stateLabel": "BTC 50일선 아래"
-  },
-  {
-   "sym": "ZEC",
-   "type": "STAIR",
-   "state": "DOWN",
-   "flagged": 1,
-   "n": 319,
-   "meanR": -0.32995200270338126,
-   "lb": -0.41741164222465754,
-   "level": "칸",
-   "grade": null,
-   "decision": "관찰만",
-   "why": "과거 성적이 플러스라고 보기 어려움",
-   "typeLabel": "계단식 하락 뒤 거래량 돌파",
-   "stateLabel": "BTC 50일선 아래"
-  }
- ],
+ "decisions": [],
  "stats": {
   "trades": 0,
   "altTrades": 0,
@@ -101,8 +40,8 @@
   "positions": [],
   "majors": {},
   "pending": [],
-  "openDone": "2026-12-04",
-  "closeDone": "2026-12-03",
+  "openDone": "2026-12-05",
+  "closeDone": "2026-12-04",
   "equity": [
    [
     "2026-11-11",
@@ -287,73 +226,28 @@
     0,
     0,
     0.0
+   ],
+   [
+    "2026-12-04",
+    10000.0,
+    10000.0,
+    0,
+    0,
+    0.0
    ]
   ],
   "trades": [],
   "seq": 0,
   "lastEquity": 10000.0,
   "peak": 10000.0,
-  "decisions": [
-   {
-    "sym": "ALGO",
-    "type": "BRK_CALM",
-    "state": "DOWN",
-    "flagged": 1,
-    "n": 479,
-    "meanR": -0.23013776226351718,
-    "lb": -0.3062140631866961,
-    "level": "칸",
-    "grade": null,
-    "decision": "관찰만",
-    "why": "과거 성적이 플러스라고 보기 어려움"
-   },
-   {
-    "sym": "NEAR",
-    "type": "TURN",
-    "state": "DOWN",
-    "flagged": 1,
-    "n": 210,
-    "meanR": -0.05109253544095582,
-    "lb": -0.17010150652213324,
-    "level": "칸",
-    "grade": null,
-    "decision": "관찰만",
-    "why": "과거 성적이 플러스라고 보기 어려움"
-   },
-   {
-    "sym": "STRK",
-    "type": "STAIR",
-    "state": "DOWN",
-    "flagged": 1,
-    "n": 319,
-    "meanR": -0.32995200270338126,
-    "lb": -0.41741164222465754,
-    "level": "칸",
-    "grade": null,
-    "decision": "관찰만",
-    "why": "과거 성적이 플러스라고 보기 어려움"
-   },
-   {
-    "sym": "ZEC",
-    "type": "STAIR",
-    "state": "DOWN",
-    "flagged": 1,
-    "n": 319,
-    "meanR": -0.32995200270338126,
-    "lb": -0.41741164222465754,
-    "level": "칸",
-    "grade": null,
-    "decision": "관찰만",
-    "why": "과거 성적이 플러스라고 보기 어려움"
-   }
-  ],
+  "decisions": [],
   "market": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "state": "DOWN",
-   "btc_rsi": 18.0,
-   "btc_d50": -0.2601,
+   "btc_rsi": 12.6,
+   "btc_d50": -0.3564,
    "mkt_brk": 0.0,
-   "names": 165
+   "names": 171
   },
   "bench": {
    "btc0": 74078.0
